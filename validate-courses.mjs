@@ -1,13 +1,21 @@
+import { sunrise } from './sunrise.mjs';
 import fs from 'node:fs';
 import assert from 'node:assert/strict';
 const courses=fs.readdirSync('data').filter(f=>f.endsWith('.json')).map(f=>JSON.parse(fs.readFileSync('data/'+f))).sort((a,b)=>a.order-b.order);
-assert.equal(courses.length,40);assert.equal(new Set(courses.map(c=>c.id)).size,40);
+courses.push(...sunrise);assert.equal(courses.length,60);assert.equal(new Set(courses.map(c=>c.id)).size,60);
 const cities=['수원','용인','오산','평택','안성','광주','하남','남양주','파주','가평'];
 const newPhotos=new Set(),sigs=new Set();
 function days(s){if(s.includes('매일'))return '월화수목금토일';return s.split(/\d/)[0].replace(/([월화수목금토일])-([월화수목금토일])/g,(_,a,b)=>'월화수목금토일'.slice('월화수목금토일'.indexOf(a),'월화수목금토일'.indexOf(b)+1));}
 const mins=s=>s.split(':').reduce((a,b)=>a*60+Number(b),0);
 for(const [i,c]of courses.entries()){
- assert.equal(c.order,i);assert.equal(c.days.length,3);
+ assert.equal(c.order,i);if(i>=40){
+   assert.deepEqual(c.days.map(d=>d.day),[1,2]);
+   assert.equal(c.days[1].steps[0].type,'일출');
+   assert.ok(c.themes.includes('일출') && c.stay.area);
+   for(const d of c.days) for(const step of d.steps) assert.ok(step.name && step.time && step.detail.tips);
+   continue;
+ }
+ assert.equal(c.days.length,3);
  for(const p of [c.hero_photo,...c.days.flatMap(d=>d.steps.map(s=>s.photo))]){assert.ok(p?.url,'Missing photo '+c.id);assert.ok(fs.existsSync('dist/'+p.url),'Missing image '+p.url);if(i>=30)assert.ok(p.source,'Missing photo source '+c.id);}
  if(i<30)continue;
  assert.equal(c.region,'수도권');const stayAreas=[/행궁동|인계동/,/신갈|기흥/,/오산|운암/,/평택/,/안성|아양/,/곤지암/,/미사/,/팔당|조안/,/헤이리|탄현/,/청평/];assert.match(c.stay.area,stayAreas[i-30]);
@@ -17,3 +25,6 @@ for(const [i,c]of courses.entries()){
  const food=c.days.flatMap(d=>d.steps).filter(s=>['아침','점심','저녁'].includes(s.type));assert.equal(food.length,7,'Meals '+c.id);assert.ok(c.days.flatMap(d=>d.steps).some(s=>s.type==='카페'));
 }
 console.log(`Validated ${courses.length} courses: unique IDs/order, image paths, 10 distinct local itineraries, 70 meals, regional addresses and Fri–Sun opening windows. New images: ${newPhotos.size}.`);
+
+assert.equal(new Set(sunrise.map(c=>c.days[1].steps[0].name)).size,20);
+assert.ok(sunrise.some(c=>c.city==='인천'));
