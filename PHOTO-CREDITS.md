@@ -3022,3 +3022,28 @@ Wikimedia Commons 사진은 각 파일의 저작자·라이선스를 따릅니�
 - 출처: [다이닝코드 · kelly02](https://www.diningcode.com/profile.php?rid=sxMCnTli8WiM)
 - 이용 조건: 원 게시자 권리 보유 · 별도 자유 이용 라이선스 미확인
 - 설명: 해당 매장 페이지에 게시된 방문 사진입니다. 촬영 시점에 따라 메뉴·공간이 현재와 다를 수 있어요.
+
+## 일출 1박 2일 코스 표지 20장
+
+Wikimedia Commons 원본 또는 제공 축소본입니다. 화면 비율에 따라 일부만 표시됩니다.
+
+- [무의도 하나개해수욕장](https://commons.wikimedia.org/wiki/File:Cabana_at_Hanagae_Beach%2C_Muuido.jpg) · Ken Eckert · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) · images/sunrise/01.jpg
+- [소래역사관](https://commons.wikimedia.org/wiki/File:Sorae_History_Museum_191124005.jpg) · Jjw · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) · images/sunrise/02.jpg
+- [두물머리](https://commons.wikimedia.org/wiki/File:%EB%91%90%EB%AC%BC%EB%A8%B8%EB%A6%AC_%2815%29.JPG) · Jocelyndurrey · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) · images/sunrise/03.jpg
+- [송지호](https://commons.wikimedia.org/wiki/File:Songji_Lake_D_5.jpg) · 끝짱맞짱 (http://trip365.co.kr) · [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) · images/sunrise/04.jpg
+- [영금정](https://commons.wikimedia.org/wiki/File:%EC%86%8D%EC%B4%88%EC%98%81%EA%B8%88%EC%A0%95.jpg) · Moonhayun · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) · images/sunrise/05.jpg
+- [낙산사](https://commons.wikimedia.org/wiki/File:%EC%96%91%EC%96%91_%EB%82%99%EC%82%B0%EC%82%AC_%EC%A0%84%EA%B2%BD.jpg) · Encyclopedia of Korean Culture · [KOGL Type 1](https://www.kogl.or.kr/info/licenseType1.do) · images/sunrise/06.jpg
+- [정동진해변](https://commons.wikimedia.org/wiki/File:Jeongdongjin_Beach.jpg) · Loewelad · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) · images/sunrise/07.jpg
+- [추암해수욕장](https://commons.wikimedia.org/wiki/File:%EC%B6%94%EC%95%94%ED%95%B4%EC%88%98%EC%9A%95%EC%9E%A5.jpg) · 산야바다 · [CC BY-SA 2.0 kr](https://creativecommons.org/licenses/by-sa/2.0/kr/deed.en) · images/sunrise/08.jpg
+- [죽서루와 오십천](https://commons.wikimedia.org/wiki/File:%EC%82%BC%EC%B2%99_%EC%A3%BD%EC%84%9C%EB%A3%A8%EC%99%80_%EC%98%A4%EC%8B%AD%EC%B2%9C-_%EA%B0%95%EC%9B%90%EB%8F%84%EC%B2%AD.jpg) · 강원도청 · [KOGL Type 1](https://www.kogl.or.kr/info/licenseType1.do) · images/sunrise/09.jpg
+- [성류굴](https://commons.wikimedia.org/wiki/File:%EC%84%B1%EB%A5%98%EA%B5%B4.jpg) · 기여자 · [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en) · images/sunrise/10.jpg
+- [강구항](https://commons.wikimedia.org/wiki/File:Gangguhang_Port.jpg) · Korea Tourism Organization, Lee Bumsu · [KOGL Type 1](https://www.kogl.or.kr/info/licenseType1.do) · images/sunrise/11.jpg
+- [호미곶](https://commons.wikimedia.org/wiki/File:Pohang_Homigot2.jpg) · Lswhandsome · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) · images/sunrise/12.jpg
+- [불국사](https://commons.wikimedia.org/wiki/File:Daeungjeon%2C_Bulguksa_02.jpg) · Bernard Gagnon · [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.en) · images/sunrise/13.jpg
+- [간절곶](https://commons.wikimedia.org/wiki/File:Ganjeolgot%2C_Ulsan_on_August_16th%2C_2018.jpg) · Choi2451 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) · images/sunrise/14.jpg
+- [해동용궁사](https://commons.wikimedia.org/wiki/File:Haedong_yonggungsa_temple_1.jpg) · Sgroey · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) · images/sunrise/15.jpg
+- [학동흑진주몽돌해변](https://commons.wikimedia.org/wiki/File:GJ-HDBeach.jpg) · Dittwjfsdgkvkdjg · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) · images/sunrise/16.jpg
+- [물건리 방조어부림](https://commons.wikimedia.org/wiki/File:%EB%82%A8%ED%95%B4_%EB%AC%BC%EA%B1%B4%EB%A6%AC_%EB%B0%A9%EC%A1%B0%EC%96%B4%EB%B6%80%EB%A6%BC.jpg) · 문화재청 (공공누리 제1유형) · [KOGL Type 1](https://www.kogl.or.kr/info/licenseType1.do) · images/sunrise/17.jpg
+- [돌산공원](https://commons.wikimedia.org/wiki/File:Dolsan_Park_20180929_001.jpg) · Mobius6 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) · images/sunrise/18.jpg
+- [고흥 거금대교 · 주변 풍경](https://commons.wikimedia.org/wiki/File:Geogum_Bridge.JPG) · Glabb · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) · images/sunrise/19.jpg
+- [삽교호 관광지](https://commons.wikimedia.org/wiki/File:Sapgyoho_amusement_park%2C_Dangjin%2C_South_Chungcheong_Province%2C_South_Korea.jpg) · 충청남도 (South Chungcheong Province) · [KOGL Type 1](https://www.kogl.or.kr/info/licenseType1.do) · images/sunrise/20.jpg

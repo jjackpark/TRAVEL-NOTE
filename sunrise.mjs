@@ -1,3 +1,5 @@
+import fs from 'node:fs';
+const photos=JSON.parse(fs.readFileSync(new URL('./sunrise-photos.json',import.meta.url),'utf8'));
 // 지역, 도시, 수원 출발 예상 시간, 일출 지점, 관람 팁, 첫날 두 곳, 숙박권, 저녁, 아침, 둘째 날 산책, 점심
 const routes = `
 수도권|인천|1–2|거잠포 선착장|매도랑의 상어 지느러미 모양을 찾아보세요. 작업 부두를 피해 해안도로 보행로에 머물러요.|을왕리해수욕장|마시안해변|영종도 용유역|조개구이|황태해장국|무의도 하나개해수욕장|바지락칼국수
@@ -34,7 +36,7 @@ export const sunrise = routes.map((row,i)=>{
     area+' 주변에서 '+food+' 메뉴를 찾아보세요.',type==='아침'?'새벽 산책 뒤 따뜻하게 쉬어 가요.':type==='저녁'?'숙소 가까이에서 저녁을 먹고 일찍 쉬어요.':'귀가 전 마지막으로 지역 음식을 맛봐요.',
     type==='아침'?'일찍 여는 식당이 적으면 전날 간편식을 준비하세요.':'지도에서 영업시간과 마지막 주문 시간을 확인하세요.',next,[food]);
   const visit=(time,name,why,next)=>step(time,'둘러보기',name,name+' 일대를 40~60분 정도 둘러봐요.',why,'방문일 운영 여부와 주차 위치를 지도에서 먼저 확인하세요.',next);
-  return {id:'sunrise-'+(i+1),order:40+i,region,city,drive:'약 '+hours+'시간',english:'SUNRISE',kicker:'SUNRISE / '+String(i+1).padStart(2,'0'),
+  return {hero_photo:photos[i],id:'sunrise-'+(i+1),order:40+i,region,city,drive:'약 '+hours+'시간',english:'SUNRISE',kicker:'SUNRISE / '+String(i+1).padStart(2,'0'),
     title:spot+' 일출',summary:a+'에서 시작해 '+base+'에서 하룻밤. 해돋이 뒤에는 '+walk+'까지.',
     themes:['일출',city==='양평'?'산책':'바다','맛집'],season:['사계절'],
     days:[

@@ -9,6 +9,8 @@ function days(s){if(s.includes('매일'))return '월화수목금토일';return s
 const mins=s=>s.split(':').reduce((a,b)=>a*60+Number(b),0);
 for(const [i,c]of courses.entries()){
  assert.equal(c.order,i);if(i>=40){
+   assert.ok(c.hero_photo.credit && c.hero_photo.license_url && c.hero_photo.source);
+   assert.ok(fs.existsSync('dist/'+c.hero_photo.url));
    assert.deepEqual(c.days.map(d=>d.day),[1,2]);
    assert.equal(c.days[1].steps[0].type,'일출');
    assert.ok(c.themes.includes('일출') && c.stay.area);
@@ -28,3 +30,5 @@ console.log(`Validated ${courses.length} courses: unique IDs/order, image paths,
 
 assert.equal(new Set(sunrise.map(c=>c.days[1].steps[0].name)).size,20);
 assert.ok(sunrise.some(c=>c.city==='인천'));
+
+assert.equal(new Set(courses.map(c=>c.hero_photo.url)).size,60);

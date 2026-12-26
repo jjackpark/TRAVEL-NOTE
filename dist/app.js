@@ -1,9 +1,20 @@
 const courses=JSON.parse(document.getElementById('course-data').textContent);
 document.documentElement.classList.add('js');
 const form=document.querySelector('.filters');
-function filter(){const f=new FormData(form);let n=0;courses.forEach(c=>{const show=(!f.get('region')||c.region===f.get('region'))&&(!f.get('season')||(c.season.includes(f.get('season'))||c.season.includes('사계절')))&&(!f.get('theme')||c.themes.includes(f.get('theme')));document.querySelector(`[data-course="${c.id}"]`).hidden=!show;if(show)n++});document.getElementById('count').textContent=n;document.getElementById('empty').hidden=n!==0;}
-form.addEventListener('change',filter);form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('reset',()=>setTimeout(filter));document.getElementById('reset-empty').addEventListener('click',()=>form.reset());
-function route(){const hash=location.hash.slice(1);if(hash==='sunrise'){form.reset();form.elements.theme.value='일출';filter();history.replaceState(null,'','#courses');document.getElementById('courses').hidden=false;requestAnimationFrame(()=>form.scrollIntoView());}const course=courses.find(c=>hash===c.id||hash.startsWith(c.id+'-day'));document.getElementById('courses').hidden=!!course;document.querySelectorAll('.course-detail').forEach(x=>x.classList.toggle('active',x.id===course?.id));document.title=course?`${course.title} — 먹고 걷고`:'먹고 걷고 — 우리 둘의 여행';if(course&&hash!==course.id){requestAnimationFrame(()=>document.getElementById(hash)?.scrollIntoView());}else window.scrollTo(0,0);}
+const tabs=document.querySelectorAll('[data-days]');
+let duration='';
+function selectDuration(value){
+  duration=value;
+  tabs.forEach(tab=>tab.setAttribute('aria-pressed',String(tab.dataset.days===value)));
+}
+tabs.forEach(tab=>tab.addEventListener('click',()=>{
+  form.reset();
+  selectDuration(tab.dataset.days);
+  filter();
+}));
+function filter(){const f=new FormData(form);let n=0;courses.forEach(c=>{const show=(!duration||String(c.days.length)===duration)&&(!f.get('region')||c.region===f.get('region'))&&(!f.get('season')||(c.season.includes(f.get('season'))||c.season.includes('사계절')))&&(!f.get('theme')||c.themes.includes(f.get('theme')));document.querySelector(`[data-course="${c.id}"]`).hidden=!show;if(show)n++});document.getElementById('count').textContent=n;document.getElementById('empty').hidden=n!==0;}
+form.addEventListener('change',event=>{if(event.target.name==='theme'&&event.target.value==='일출')selectDuration('2');filter()});form.addEventListener('submit',e=>e.preventDefault());form.addEventListener('reset',()=>{selectDuration('');setTimeout(filter)});document.getElementById('reset-empty').addEventListener('click',()=>form.reset());
+function route(){const hash=location.hash.slice(1);if(hash==='sunrise'){form.reset();selectDuration('2');filter();history.replaceState(null,'','#courses');document.getElementById('courses').hidden=false;requestAnimationFrame(()=>form.scrollIntoView());}const course=courses.find(c=>hash===c.id||hash.startsWith(c.id+'-day'));document.getElementById('courses').hidden=!!course;document.querySelectorAll('.course-detail').forEach(x=>x.classList.toggle('active',x.id===course?.id));document.title=course?`${course.title} — 먹고 걷고`:'먹고 걷고 — 우리 둘의 여행';if(course&&hash!==course.id){requestAnimationFrame(()=>document.getElementById(hash)?.scrollIntoView());}else window.scrollTo(0,0);}
 window.addEventListener('hashchange',route);route();
 const viewer=document.getElementById('photo-viewer');
 let photoTrigger=null;
