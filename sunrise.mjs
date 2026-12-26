@@ -1,3 +1,4 @@
+import { views } from './dawn.mjs';
 import fs from 'node:fs';
 const photos=JSON.parse(fs.readFileSync(new URL('./sunrise-photos.json',import.meta.url),'utf8'));
 // 지역, 도시, 수원 출발 예상 시간, 일출 지점, 관람 팁, 첫날 두 곳, 숙박권, 저녁, 아침, 둘째 날 산책, 점심
@@ -24,7 +25,7 @@ const routes = `
 충청|당진|1–2|왜목마을 해수욕장|동쪽 바다 건너 산자락과 장고항 방향의 바위 윤곽을 찾아요. 물때에 따라 반영이 달라져요.|삽교호 관광지|함상공원|왜목마을|조개찜|바지락죽|장고항|우럭매운탕
 `.trim().split('\n');
 
-const astronomy = 'https://astro.kasi.re.kr/life/pageView/6';
+const astronomy = 'https://astro.kasi.re.kr/kor/life/pageView/9';
 const map = name => 'https://map.naver.com/p/search/' + encodeURIComponent(name);
 function step(time,type,name,what,why,tips,next,menu=[]) {
   return {time,type,name,one_liner:why,walk_note:next,
@@ -36,8 +37,13 @@ export const sunrise = routes.map((row,i)=>{
     area+' 주변에서 '+food+' 메뉴를 찾아보세요.',type==='아침'?'새벽 산책 뒤 따뜻하게 쉬어 가요.':type==='저녁'?'숙소 가까이에서 저녁을 먹고 일찍 쉬어요.':'귀가 전 마지막으로 지역 음식을 맛봐요.',
     type==='아침'?'일찍 여는 식당이 적으면 전날 간편식을 준비하세요.':'지도에서 영업시간과 마지막 주문 시간을 확인하세요.',next,[food]);
   const visit=(time,name,why,next)=>step(time,'둘러보기',name,name+' 일대를 40~60분 정도 둘러봐요.',why,'방문일 운영 여부와 주차 위치를 지도에서 먼저 확인하세요.',next);
-  return {hero_photo:photos[i],id:'sunrise-'+(i+1),order:40+i,region,city,drive:'약 '+hours+'시간',english:'SUNRISE',kicker:'SUNRISE / '+String(i+1).padStart(2,'0'),
-    title:spot+' 일출',summary:a+'에서 시작해 '+base+'에서 하룻밤. 해돋이 뒤에는 '+walk+'까지.',
+  const onSite=[2,4,6,7,11,13,15].includes(i);
+  const scene=photos[i];
+  const photo=onSite?{...scene,caption:scene.alt+' · 현장 풍경',note:'일출 시각의 모습과 다를 수 있어요.'}:undefined;
+  const hero_photo=i===4?{url:'images/sunrise/sokcho.jpg',alt:'속초 일출 · 지역 참고 사진',source:'https://commons.wikimedia.org/wiki/File:Sunrise_in_Sokcho.jpg',credit:'Christophe95',license:'CC BY-SA 4.0',license_url:'https://creativecommons.org/licenses/by-sa/4.0/'}:photos[i];
+  const dawn={view:views[i],tip,spot,astronomy,map:map(city+' '+spot),parking:map(city+' '+spot+' 주차장'),label:i===4?'속초 일출':(onSite?'현장 풍경':'주변 풍경')+' · '+hero_photo.alt};
+  return {dawn,hero_photo,id:'sunrise-'+(i+1),order:40+i,region,city,drive:'약 '+hours+'시간',english:'SUNRISE',kicker:'SUNRISE / '+String(i+1).padStart(2,'0'),
+    title:spot+' 일출',summary:tip,
     themes:['일출',city==='양평'?'산책':'바다','맛집'],season:['사계절'],
     days:[
       {day:1,area:base,title:a+'부터 '+b+'까지',steps:[
@@ -45,7 +51,7 @@ export const sunrise = routes.map((row,i)=>{
         visit('16:00',b,'해 지기 전 마지막 오후 풍경을 즐겨요.',base+' 숙소에 체크인'),
         meal('18:00','저녁',base,dinner,'내일 일출 시각과 이동 경로 확인 후 취침')]},
       {day:2,area:spot,title:spot+'에서 맞는 아침',steps:[
-        step('일출 30분 전','일출',spot,'여명부터 해가 떠오를 때까지 약 1시간을 잡아요.',tip,tip,'숙소로 돌아가 짐 정리'),
+        {photo,...step('일출 30분 전','일출',spot,'여명부터 해가 떠오를 때까지 약 1시간을 잡아요.',views[i],tip,'숙소로 돌아가 짐 정리')},
         meal('09:00','아침',base,breakfast,'체크아웃 후 '+walk+' 이동'),
         visit('10:30',walk,'아침 햇살 아래 천천히 걸으며 여행을 마무리해요.',city+'에서 점심'),
         meal('12:30','점심',city,lunch,'수원으로 출발 · 졸리면 휴게소에서 쉬어요')]}

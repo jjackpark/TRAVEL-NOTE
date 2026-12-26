@@ -19,3 +19,10 @@
 .trip-tabs [aria-pressed=true]{background:var(--green);color:white}
 .photo-label{position:absolute;left:12px;bottom:16px;background:#102724bc;color:white;padding:5px 9px;font-size:12px;border-radius:6px;max-width:60%}
 .cover-link{background:#102724c9;padding:8px 12px;display:inline-block;font-size:13px;color:white;margin-top:12px;text-decoration:underline;text-underline-offset:4px}
+
+.dawn{background:#f9efdc;color:#413626;padding:clamp(18px,4vw,38px);margin:24px 0;border-radius:18px;line-height:1.75;word-break:keep-all;overflow-wrap:anywhere}
+.dawn h2{font-size:clamp(21px,3vw,30px);margin:6px 0;line-height:1.35}
+.dawn p{max-width:52em;margin:12px 0}
+.dawn nav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
+.dawn nav a{background:#285448;color:white;padding:10px 14px;border-radius:10px;font-size:14px}
+.dawn small a{text-decoration:underline}

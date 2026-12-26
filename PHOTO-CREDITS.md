@@ -3047,3 +3047,4 @@ Wikimedia Commons 원본 또는 제공 축소본입니다. 화면 비율에 따�
 - [돌산공원](https://commons.wikimedia.org/wiki/File:Dolsan_Park_20180929_001.jpg) · Mobius6 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0) · images/sunrise/18.jpg
 - [고흥 거금대교 · 주변 풍경](https://commons.wikimedia.org/wiki/File:Geogum_Bridge.JPG) · Glabb · [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) · images/sunrise/19.jpg
 - [삽교호 관광지](https://commons.wikimedia.org/wiki/File:Sapgyoho_amusement_park%2C_Dangjin%2C_South_Chungcheong_Province%2C_South_Korea.jpg) · 충청남도 (South Chungcheong Province) · [KOGL Type 1](https://www.kogl.or.kr/info/licenseType1.do) · images/sunrise/20.jpg
+- [속초 일출](https://commons.wikimedia.org/wiki/File:Sunrise_in_Sokcho.jpg) · Christophe95 · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) · images/sunrise/sokcho.jpg
