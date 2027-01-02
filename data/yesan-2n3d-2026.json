@@ -712,13 +712,14 @@
             "closed_weekdays": []
           },
           "photo": {
-            "url": "images/venues/YB7n9yZ8Eqoc.webp",
-            "alt": "60년전통예산장터국밥 매장 페이지에 게시된 사진",
-            "caption": "60년전통예산장터국밥 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=YB7n9yZ8Eqoc",
-            "credit": "다이닝코드 · 돼지팅",
-            "note": "해당 매장에 게시된 방문 사진이에요. 촬영 시점에 따라 메뉴·공간은 현재와 다를 수 있어요.",
-            "checked_at": "2026-09-18"
+            "url": "images/trips/2900136_image2_1.jpg",
+            "caption": "60년전통예산장터국밥",
+            "alt": "60년전통예산장터국밥",
+            "credit": "한국관광공사 · 60년전통예산장터국밥",
+            "source": "https://www.ktriptips.com/kor/food/2900145",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           }
         },
         {
@@ -739,12 +740,14 @@
           },
           "walk_note": "다음: 산마루가든 · 주소로 길찾기 확인 · 다른 권역은 차량 이동",
           "photo": {
-            "url": "images/scenic/tour-9c237de67d7d.jpg",
-            "alt": "예당호 출렁다리 주변 관광정보 사진",
-            "caption": "예당호 출렁다리 주변",
-            "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=ae0ab957-abb8-4ea6-a777-ec2d9e782d2e",
-            "credit": "한국관광공사 관광정보",
-            "note": "관광정보에 공개된 장소 사진이에요. 촬영 시점에 따라 현재 풍경과 다를 수 있어요."
+            "url": "images/trips/2611419_image2_1.jpg",
+            "caption": "예당호 출렁다리(음악분수)",
+            "alt": "예당호 출렁다리(음악분수)",
+            "credit": "한국관광공사 · 예당호 출렁다리(음악분수)",
+            "source": "https://www.ktriptips.com/kor/tourspot/2606199",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           }
         },
         {

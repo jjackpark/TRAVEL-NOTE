@@ -696,12 +696,14 @@
           },
           "walk_note": "다음: 공화춘수타손짜장 · 주소로 길찾기 확인 · 다른 권역은 차량 이동",
           "photo": {
-            "url": "images/scenic/tour-0b3a7ee6e5e3.jpg",
-            "alt": "무섬마을 관광정보 사진",
-            "caption": "무섬마을",
-            "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=2d40464f-d15a-4dfa-b0bb-318d71e5e9d4",
-            "credit": "한국관광공사 관광정보",
-            "note": "관광정보에 공개된 장소 사진이에요. 촬영 시점에 따라 현재 풍경과 다를 수 있어요."
+            "url": "images/trips/3513808_image2_1.jpg",
+            "caption": "영주 무섬마을",
+            "alt": "영주 무섬마을",
+            "credit": "한국관광공사 · 영주 무섬마을",
+            "source": "https://www.ktriptips.com/kor/tourspot/894087",
+            "license": "공공누리 제1유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           }
         },
         {

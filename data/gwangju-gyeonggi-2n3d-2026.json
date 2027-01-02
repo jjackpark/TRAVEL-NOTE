@@ -418,12 +418,14 @@
             "source": "https://www.hwadamsup.com/pc/ko/guide/tour"
           },
           "photo": {
-            "url": "images/nearby/d910e258-111d-43f1-8d29-80f4e80ca92a.jpg",
-            "alt": "화담숲 풍경",
+            "url": "images/trips/2436238_image2_1.jpg",
             "caption": "화담숲",
-            "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=d910e258-111d-43f1-8d29-80f4e80ca92a",
-            "credit": "한국관광공사 대한민국 구석구석",
-            "note": "해당 여행지 소개 사진입니다. 촬영 계절과 현재 풍경은 다를 수 있어요."
+            "alt": "화담숲",
+            "credit": "한국관광공사 · 화담숲",
+            "source": "https://www.ktriptips.com/kor/tourspot/2436233",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           },
           "walk_note": "숲 관람 약 2~3시간 후 차량 약 15~25분 · 계획용 추정"
         },
@@ -641,12 +643,15 @@
             ]
           },
           "photo": {
-            "url": "images/nearby/venue-FWe1TJXah6pn.webp",
-            "alt": "최미자 소머리국밥 1관 매장 게시 사진",
-            "caption": "최미자 소머리국밥 1관 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=FWe1TJXah6pn",
-            "credit": "다이닝코드 · LOCALS",
-            "note": "해당 매장 페이지에 게시된 방문 사진입니다. 촬영 시점에 따라 메뉴·공간이 현재와 다를 수 있어요."
+            "url": "images/trips/2900137_image2_1.jpg",
+            "caption": "메뉴 참고 · 60년전통예산장터국밥",
+            "alt": "메뉴 참고 · 60년전통예산장터국밥",
+            "credit": "한국관광공사 · 60년전통예산장터국밥",
+            "source": "https://www.ktriptips.com/kor/food/2900145",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "같은 종류의 음식을 담은 다른 식당의 사진입니다. 실제 상차림은 달라요.",
+            "kind": "menu"
           },
           "walk_note": "차량 약 5~15분 · 곤지암도자공원 · 계획용 추정"
         },
@@ -737,12 +742,15 @@
             ]
           },
           "photo": {
-            "url": "images/nearby/venue-O1BoT11qloaz.webp",
-            "alt": "봉천막국수 매장 게시 사진",
-            "caption": "봉천막국수 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=O1BoT11qloaz",
-            "credit": "다이닝코드 · 메아리",
-            "note": "해당 매장 페이지에 게시된 방문 사진입니다. 촬영 시점에 따라 메뉴·공간이 현재와 다를 수 있어요."
+            "url": "images/trips/2903353_image2_1.jpg",
+            "caption": "메뉴 참고 · 송정해변막국수",
+            "alt": "메뉴 참고 · 송정해변막국수",
+            "credit": "한국관광공사 · 송정해변막국수",
+            "source": "https://www.ktriptips.com/kor/food/2903367",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "같은 종류의 음식을 담은 다른 식당의 사진입니다. 실제 상차림은 달라요.",
+            "kind": "menu"
           },
           "walk_note": "식사 후 수원으로 귀가 · 도로 정체에 따라 출발 시간 조절"
         }

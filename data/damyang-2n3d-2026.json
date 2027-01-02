@@ -20,14 +20,14 @@
   "distance_from_suwon": "자차 약 3–4시간 · 계획용 추정치",
   "parking": "숙소 및 방문지 주차장 이용 · 가능 여부와 요금 미확인",
   "hero_photo": {
-    "url": "images/scenic/6a04564fb825.jpg",
-    "alt": "메타세쿼이아길 풍경",
-    "caption": "메타세쿼이아길",
-    "source": "https://commons.wikimedia.org/wiki/File:Damyang_Metasequoia_Road_2.JPG",
-    "credit": "hyolee2",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "note": "출처 사진의 촬영 시점과 방문 시기의 풍경은 다를 수 있어요."
+    "url": "images/trips/3340923_image2_1.jpg",
+    "caption": "담양 메타프로방스",
+    "alt": "담양 메타프로방스",
+    "credit": "한국관광공사 · 담양 메타프로방스",
+    "source": "https://www.ktriptips.com/kor/tourspot/2652577",
+    "license": "공공누리 제3유형",
+    "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+    "note": "한국관광공사 관광정보에 등록된 사진입니다."
   },
   "hotness": {
     "score": null,
@@ -669,13 +669,15 @@
             ]
           },
           "photo": {
-            "url": "images/venues/X2CmoIRyjH1d.webp",
-            "alt": "모란창평국밥 매장 페이지에 게시된 사진",
-            "caption": "모란창평국밥 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=X2CmoIRyjH1d",
-            "credit": "다이닝코드 · dico",
-            "note": "해당 매장에 게시된 방문 사진이에요. 촬영 시점에 따라 메뉴·공간은 현재와 다를 수 있어요.",
-            "checked_at": "2026-09-18"
+            "url": "images/trips/2914545_image2_1.jpg",
+            "caption": "메뉴 참고 · 천복순대국밥 궁동점",
+            "alt": "메뉴 참고 · 천복순대국밥 궁동점",
+            "credit": "한국관광공사 · 천복순대국밥 궁동점",
+            "source": "https://www.ktriptips.com/kor/food/2914558",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "같은 종류의 음식을 담은 다른 식당의 사진입니다. 실제 상차림은 달라요.",
+            "kind": "menu"
           }
         },
         {

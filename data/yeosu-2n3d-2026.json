@@ -21,12 +21,14 @@
   "distance_from_suwon": "차량 약 4–5시간 · 휴게·정체 시 추가",
   "parking": "숙소 주차 + 관광지 공영주차장 중심 · 실제 이용 가능 여부 미확인",
   "hero_photo": {
-    "url": "images/yeosu-hero.jpg",
-    "alt": "여수 오동도 산책로",
-    "caption": "여수 오동도 산책로",
-    "credit": "이트레블뉴스",
-    "source": "https://www.momonews.com/60194",
-    "note": "자료 사진으로 방문 시 풍경·메뉴 구성과 다를 수 있어요. 사진 출처에서 촬영 맥락을 확인할 수 있어요."
+    "url": "images/trips/2369132_image2_1.jpg",
+    "caption": "이순신광장",
+    "alt": "이순신광장",
+    "credit": "한국관광공사 · 이순신광장",
+    "source": "https://www.ktriptips.com/kor/tourspot/2612869",
+    "license": "공공누리 제3유형",
+    "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+    "note": "한국관광공사 관광정보에 등록된 사진입니다."
   },
   "hotness": {
     "score": null,
@@ -755,13 +757,15 @@
             ]
           },
           "photo": {
-            "url": "images/venues/hHoFtsfWkyf8.webp",
-            "alt": "로타리식당 매장 페이지에 게시된 사진",
-            "caption": "로타리식당 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=hHoFtsfWkyf8",
-            "credit": "다이닝코드 · 원밍",
-            "note": "해당 매장에 게시된 방문 사진이에요. 촬영 시점에 따라 메뉴·공간은 현재와 다를 수 있어요.",
-            "checked_at": "2026-09-18"
+            "url": "images/trips/2872447_image2_1.jpg",
+            "caption": "메뉴 참고 · 정동진밥집",
+            "alt": "메뉴 참고 · 정동진밥집",
+            "credit": "한국관광공사 · 정동진밥집",
+            "source": "https://www.ktriptips.com/kor/food/2872467",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "같은 종류의 음식을 담은 다른 식당의 사진입니다. 실제 상차림은 달라요.",
+            "kind": "menu"
           }
         },
         {
@@ -856,13 +860,15 @@
             "closed_weekdays": []
           },
           "photo": {
-            "url": "images/venues/C12jNXUyac6h.webp",
-            "alt": "순이네밥상 매장 페이지에 게시된 사진",
-            "caption": "순이네밥상 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=C12jNXUyac6h",
-            "credit": "다이닝코드 · 셩012",
-            "note": "해당 매장에 게시된 방문 사진이에요. 촬영 시점에 따라 메뉴·공간은 현재와 다를 수 있어요.",
-            "checked_at": "2026-09-18"
+            "url": "images/trips/4064434_image2_1.jpg",
+            "caption": "메뉴 참고 · 나래밥상",
+            "alt": "메뉴 참고 · 나래밥상",
+            "credit": "한국관광공사 · 나래밥상",
+            "source": "https://www.ktriptips.com/kor/food/2931082",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "같은 종류의 음식을 담은 다른 식당의 사진입니다. 실제 상차림은 달라요.",
+            "kind": "menu"
           }
         }
       ]

@@ -176,14 +176,14 @@
           },
           "walk_note": "다음: 수수 · 주소로 길찾기 확인 · 다른 권역은 차량 이동",
           "photo": {
-            "url": "images/scenic/0cb732fc3cb3.jpg",
-            "alt": "두물머리 풍경",
-            "caption": "두물머리",
-            "source": "https://commons.wikimedia.org/wiki/File:Yangpyeong_Dumulmeori_2019-11-11.jpg",
-            "credit": "Foxy1219",
-            "license": "CC BY-SA 4.0",
-            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-            "note": "출처 사진의 촬영 시점과 방문 시기의 풍경은 다를 수 있어요."
+            "url": "images/trips/1835998_image2_1.jpg",
+            "caption": "양평 두물머리",
+            "alt": "양평 두물머리",
+            "credit": "한국관광공사 · 양평 두물머리",
+            "source": "https://www.ktriptips.com/kor/tourspot/128918",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           }
         },
         {
@@ -397,13 +397,14 @@
             "closed_weekdays": []
           },
           "photo": {
-            "url": "images/venues/0WqUzMq6jAq8.webp",
-            "alt": "어무이맛양평해장국 매장 페이지에 게시된 사진",
-            "caption": "어무이맛양평해장국 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=0WqUzMq6jAq8",
-            "credit": "다이닝코드 · 병마개",
-            "note": "해당 매장에 게시된 방문 사진이에요. 촬영 시점에 따라 메뉴·공간은 현재와 다를 수 있어요.",
-            "checked_at": "2026-09-18"
+            "url": "images/trips/2836971_image2_1.jpeg",
+            "caption": "어무이맛양평해장국",
+            "alt": "어무이맛양평해장국",
+            "credit": "한국관광공사 · 어무이맛양평해장국",
+            "source": "https://www.ktriptips.com/kor/food/2836977",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           }
         },
         {
@@ -717,13 +718,14 @@
             "closed_weekdays": []
           },
           "photo": {
-            "url": "images/venues/0WqUzMq6jAq8.webp",
-            "alt": "어무이맛양평해장국 매장 페이지에 게시된 사진",
-            "caption": "어무이맛양평해장국 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=0WqUzMq6jAq8",
-            "credit": "다이닝코드 · 병마개",
-            "note": "해당 매장에 게시된 방문 사진이에요. 촬영 시점에 따라 메뉴·공간은 현재와 다를 수 있어요.",
-            "checked_at": "2026-09-18"
+            "url": "images/trips/2836972_image2_1.jpeg",
+            "caption": "어무이맛양평해장국",
+            "alt": "어무이맛양평해장국",
+            "credit": "한국관광공사 · 어무이맛양평해장국",
+            "source": "https://www.ktriptips.com/kor/food/2836977",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           }
         },
         {

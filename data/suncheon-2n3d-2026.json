@@ -420,14 +420,14 @@
           },
           "walk_note": "다음: 대대선창집 · 주소로 길찾기 확인 · 다른 권역은 차량 이동",
           "photo": {
-            "url": "images/scenic/4912ca1cb348.jpg",
-            "alt": "순천만습지 풍경",
-            "caption": "순천만습지",
-            "source": "https://commons.wikimedia.org/wiki/File:Suncheon_Ecological_Bay-_%EC%88%9C%EC%B2%9C%EB%A7%8C%EC%8A%B5%EC%A7%80.jpg",
-            "credit": "Joycekim77",
-            "license": "CC BY-SA 3.0",
-            "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-            "note": "출처 사진의 촬영 시점과 방문 시기의 풍경은 다를 수 있어요."
+            "url": "images/trips/4088614_image2_1.jpg",
+            "caption": "순천만습지 (구, 순천만자연생태공원)",
+            "alt": "순천만습지 (구, 순천만자연생태공원)",
+            "credit": "한국관광공사 · 순천만습지 (구, 순천만자연생태공원)",
+            "source": "https://www.ktriptips.com/kor/tourspot/126730",
+            "license": "공공누리 제1유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           }
         },
         {
@@ -674,13 +674,15 @@
             ]
           },
           "photo": {
-            "url": "images/venues/HkJ678yGZqRe.webp",
-            "alt": "향촌식당 매장 페이지에 게시된 사진",
-            "caption": "향촌식당 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=HkJ678yGZqRe",
-            "credit": "다이닝코드 · kelly02",
-            "note": "해당 매장에 게시된 방문 사진이에요. 촬영 시점에 따라 메뉴·공간은 현재와 다를 수 있어요.",
-            "checked_at": "2026-09-18"
+            "url": "images/trips/2914547_image2_1.jpg",
+            "caption": "메뉴 참고 · 천복순대국밥 궁동점",
+            "alt": "메뉴 참고 · 천복순대국밥 궁동점",
+            "credit": "한국관광공사 · 천복순대국밥 궁동점",
+            "source": "https://www.ktriptips.com/kor/food/2914558",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "같은 종류의 음식을 담은 다른 식당의 사진입니다. 실제 상차림은 달라요.",
+            "kind": "menu"
           }
         },
         {
@@ -701,14 +703,14 @@
           },
           "walk_note": "다음: 웃장가마솥국밥 · 주소로 길찾기 확인 · 다른 권역은 차량 이동",
           "photo": {
-            "url": "images/scenic/1a319cf7bc04.jpg",
-            "alt": "순천 시내 전경 · 산책 참고 풍경",
-            "caption": "순천 시내 전경 · 산책 참고 풍경",
-            "source": "https://commons.wikimedia.org/wiki/File:Downtown_Suncheon-si.jpg",
-            "credit": "en:User:ElCanguro",
-            "license": "CC BY-SA 3.0",
-            "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
-            "note": "출처 사진의 촬영 시점과 방문 시기의 풍경은 다를 수 있어요.",
+            "url": "images/trips/3573797_image2_1.jpg",
+            "caption": "여행지 풍경 · 순천만습지 (구, 순천만자연생태공원)",
+            "alt": "여행지 풍경 · 순천만습지 (구, 순천만자연생태공원)",
+            "credit": "한국관광공사 · 순천만습지 (구, 순천만자연생태공원)",
+            "source": "https://www.ktriptips.com/kor/tourspot/126730",
+            "license": "공공누리 제1유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "note": "이 코스에서 만나는 지역 풍경입니다. 해당 장소의 현장 사진과 구분해 주세요.",
             "kind": "area"
           }
         },

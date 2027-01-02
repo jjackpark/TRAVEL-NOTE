@@ -177,12 +177,14 @@
             "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=3940a6cb-dac0-437b-8b47-808dbdb1e05c"
           },
           "photo": {
-            "url": "images/nearby/3940a6cb-dac0-437b-8b47-808dbdb1e05c.jpg",
-            "alt": "평택국제중앙시장 풍경",
+            "url": "images/trips/1914755_image2_1.jpg",
             "caption": "평택국제중앙시장",
-            "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=3940a6cb-dac0-437b-8b47-808dbdb1e05c",
-            "credit": "한국관광공사 대한민국 구석구석",
-            "note": "해당 여행지 소개 사진입니다. 촬영 계절과 현재 풍경은 다를 수 있어요."
+            "alt": "평택국제중앙시장",
+            "credit": "한국관광공사 · 평택국제중앙시장",
+            "source": "https://www.ktriptips.com/kor/shopping/1914768",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           },
           "walk_note": "골목 산책과 자유시간 후 도보 이동 · 계획용 추정"
         },
@@ -731,12 +733,15 @@
             "closed_weekdays": []
           },
           "photo": {
-            "url": "images/nearby/venue-yAGaYU2y708G.webp",
-            "alt": "최네집 본점 매장 게시 사진",
-            "caption": "최네집 본점 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=yAGaYU2y708G",
-            "credit": "다이닝코드 · 요리하는고라니",
-            "note": "해당 매장 페이지에 게시된 방문 사진입니다. 촬영 시점에 따라 메뉴·공간이 현재와 다를 수 있어요."
+            "url": "images/trips/4064704_image2_1.jpg",
+            "caption": "메뉴 참고 · 의정부명물부대찌개본점",
+            "alt": "메뉴 참고 · 의정부명물부대찌개본점",
+            "credit": "한국관광공사 · 의정부명물부대찌개본점",
+            "source": "https://www.ktriptips.com/kor/food/4065875",
+            "license": "공공누리 제1유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "note": "같은 종류의 음식을 담은 다른 식당의 사진입니다. 실제 상차림은 달라요.",
+            "kind": "menu"
           },
           "walk_note": "식사 후 수원으로 귀가 · 도로 정체에 따라 출발 시간 조절"
         }

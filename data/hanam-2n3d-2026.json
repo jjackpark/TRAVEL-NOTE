@@ -179,12 +179,14 @@
             "source": "https://www.ksponco.or.kr/boatracepark/"
           },
           "photo": {
-            "url": "images/nearby/f7eaa306-8f87-4642-88ee-f633df074bec.jpg",
-            "alt": "미사경정공원 풍경",
-            "caption": "미사경정공원",
-            "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=f7eaa306-8f87-4642-88ee-f633df074bec",
-            "credit": "한국관광공사 대한민국 구석구석",
-            "note": "해당 여행지 소개 사진입니다. 촬영 계절과 현재 풍경은 다를 수 있어요."
+            "url": "images/trips/2019916_image2_1.JPG",
+            "caption": "미사리 경정공원",
+            "alt": "미사리 경정공원",
+            "credit": "한국관광공사 · 미사리 경정공원",
+            "source": "https://www.ktriptips.com/kor/leisure/282240",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           },
           "walk_note": "차량 약 10~20분 · 미사동 · 계획용 추정"
         },
@@ -638,12 +640,15 @@
             "closed_weekdays": []
           },
           "photo": {
-            "url": "images/nearby/venue-lANVP2FkOuE8.webp",
-            "alt": "고향옥 얼큰순대국 미사역점 매장 게시 사진",
-            "caption": "고향옥 얼큰순대국 미사역점 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=lANVP2FkOuE8",
-            "credit": "다이닝코드 · 픞픞프",
-            "note": "해당 매장 페이지에 게시된 방문 사진입니다. 촬영 시점에 따라 메뉴·공간이 현재와 다를 수 있어요."
+            "url": "images/trips/2914546_image2_1.jpg",
+            "caption": "메뉴 참고 · 천복순대국밥 궁동점",
+            "alt": "메뉴 참고 · 천복순대국밥 궁동점",
+            "credit": "한국관광공사 · 천복순대국밥 궁동점",
+            "source": "https://www.ktriptips.com/kor/food/2914558",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "같은 종류의 음식을 담은 다른 식당의 사진입니다. 실제 상차림은 달라요.",
+            "kind": "menu"
           },
           "walk_note": "차량 약 15~25분 · 덕풍동 · 계획용 추정"
         },

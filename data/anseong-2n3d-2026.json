@@ -423,12 +423,14 @@
             "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=01080495-d720-48ab-8c94-3a34a52da96f"
           },
           "photo": {
-            "url": "images/nearby/01080495-d720-48ab-8c94-3a34a52da96f.jpg",
-            "alt": "금광호수 풍경",
+            "url": "images/trips/3521781_image2_1.jpg",
             "caption": "금광호수",
-            "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=01080495-d720-48ab-8c94-3a34a52da96f",
-            "credit": "한국관광공사 대한민국 구석구석",
-            "note": "해당 여행지 소개 사진입니다. 촬영 계절과 현재 풍경은 다를 수 있어요."
+            "alt": "금광호수",
+            "credit": "한국관광공사 · 금광호수",
+            "source": "https://www.ktriptips.com/kor/tourspot/128275",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           },
           "walk_note": "호수 산책 후 식당 접근 · 배 운항·진입 방법 사전 문의 · 계획용 추정"
         },
@@ -565,12 +567,15 @@
             "closed_weekdays": []
           },
           "photo": {
-            "url": "images/nearby/venue-5KbFWkMqqma9.webp",
-            "alt": "안일옥 본점 매장 게시 사진",
-            "caption": "안일옥 본점 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=5KbFWkMqqma9",
-            "credit": "다이닝코드 · 떼굴이아부지",
-            "note": "해당 매장 페이지에 게시된 방문 사진입니다. 촬영 시점에 따라 메뉴·공간이 현재와 다를 수 있어요."
+            "url": "images/trips/3521775_image2_1.jpg",
+            "caption": "여행지 풍경 · 금광호수",
+            "alt": "여행지 풍경 · 금광호수",
+            "credit": "한국관광공사 · 금광호수",
+            "source": "https://www.ktriptips.com/kor/tourspot/128275",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "이 코스에서 만나는 지역 풍경입니다. 해당 장소의 현장 사진과 구분해 주세요.",
+            "kind": "area"
           },
           "walk_note": "식사 후 숙소에서 휴식 · 숙소는 개별 예약"
         }

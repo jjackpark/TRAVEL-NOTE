@@ -20,14 +20,14 @@
   "distance_from_suwon": "자차 약 2–3시간 · 계획용 추정치",
   "parking": "숙소 및 방문지 주차장 이용 · 가능 여부와 요금 미확인",
   "hero_photo": {
-    "url": "images/scenic/a33978354c08.jpg",
-    "alt": "청풍호 주변 풍경",
-    "caption": "청풍호 주변",
-    "source": "https://commons.wikimedia.org/wiki/File:Cheongpung_Lake_-_panoramio.jpg",
-    "credit": "dokaspar",
-    "license": "CC BY-SA 3.0",
-    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
-    "note": "출처 사진의 촬영 시점과 방문 시기의 풍경은 다를 수 있어요."
+    "url": "images/trips/4135343_image2_1.jpg",
+    "caption": "청풍호반케이블카",
+    "alt": "청풍호반케이블카",
+    "credit": "한국관광공사 · 청풍호반케이블카",
+    "source": "https://www.ktriptips.com/kor/tourspot/2606296",
+    "license": "공공누리 제1유형",
+    "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+    "note": "한국관광공사 관광정보에 등록된 사진입니다."
   },
   "hotness": {
     "score": null,
@@ -679,13 +679,14 @@
             ]
           },
           "photo": {
-            "url": "images/venues/e9MrVO4Cv8jE.webp",
-            "alt": "제천시락국 매장 페이지에 게시된 사진",
-            "caption": "제천시락국 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=e9MrVO4Cv8jE",
-            "credit": "다이닝코드 · 먹귀",
-            "note": "해당 매장에 게시된 방문 사진이에요. 촬영 시점에 따라 메뉴·공간은 현재와 다를 수 있어요.",
-            "checked_at": "2026-09-18"
+            "url": "images/trips/2868669_image2_1.jpg",
+            "caption": "제천시락국",
+            "alt": "제천시락국",
+            "credit": "한국관광공사 · 제천시락국",
+            "source": "https://www.ktriptips.com/kor/food/2868678",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           }
         },
         {

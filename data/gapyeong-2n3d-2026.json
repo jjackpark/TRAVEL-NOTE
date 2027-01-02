@@ -177,12 +177,14 @@
             "source": "https://pf.kakao.com/_pFVqu/113062587"
           },
           "photo": {
-            "url": "images/nearby/e8660b54-9a93-4e87-9bb8-6ff0cb934b19.jpg",
-            "alt": "아침고요수목원 풍경",
+            "url": "images/trips/2651625_image2_1.bmp",
             "caption": "아침고요수목원",
-            "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=e8660b54-9a93-4e87-9bb8-6ff0cb934b19",
-            "credit": "한국관광공사 대한민국 구석구석",
-            "note": "해당 여행지 소개 사진입니다. 촬영 계절과 현재 풍경은 다를 수 있어요."
+            "alt": "아침고요수목원",
+            "credit": "한국관광공사 · 아침고요수목원",
+            "source": "https://www.ktriptips.com/kor/tourspot/126668",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           },
           "walk_note": "정원 관람 뒤 차량 약 5~10분 · 행현리 · 계획용 추정"
         },
@@ -418,12 +420,15 @@
             "closed_weekdays": []
           },
           "photo": {
-            "url": "images/nearby/venue-eAxKEbtDn8a0.webp",
-            "alt": "언덕마루가평잣두부집 매장 게시 사진",
-            "caption": "언덕마루가평잣두부집 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=eAxKEbtDn8a0",
-            "credit": "다이닝코드 · 9311",
-            "note": "해당 매장 페이지에 게시된 방문 사진입니다. 촬영 시점에 따라 메뉴·공간이 현재와 다를 수 있어요."
+            "url": "images/trips/2839785_image2_1.JPG",
+            "caption": "메뉴 참고 · 김영애할머니순두부 본점",
+            "alt": "메뉴 참고 · 김영애할머니순두부 본점",
+            "credit": "한국관광공사 · 김영애할머니순두부 본점",
+            "source": "https://www.ktriptips.com/kor/food/2839793",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "같은 종류의 음식을 담은 다른 식당의 사진입니다. 실제 상차림은 달라요.",
+            "kind": "menu"
           },
           "walk_note": "차량 약 20~30분 · 청평 · 계획용 추정"
         },

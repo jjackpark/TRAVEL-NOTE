@@ -439,12 +439,14 @@
             "source": "https://www.knps.or.kr/portal/main.do"
           },
           "photo": {
-            "url": "images/sokcho-hero.jpg",
-            "alt": "안개와 단풍이 어우러진 설악산 사찰 풍경",
-            "caption": "안개와 단풍이 어우러진 설악산 사찰 풍경",
-            "credit": "shine016 · UDN",
-            "source": "https://blog.udn.com/shine016/6564181",
-            "note": "자료 사진으로 방문 시 풍경·메뉴 구성과 다를 수 있어요. 사진 출처에서 촬영 맥락을 확인할 수 있어요."
+            "url": "images/trips/4065563_image2_1.jpg",
+            "caption": "설악산소공원",
+            "alt": "설악산소공원",
+            "credit": "한국관광공사 · 설악산소공원",
+            "source": "https://www.ktriptips.com/kor/tourspot/4065554",
+            "license": "공공누리 제1유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           }
         },
         {
@@ -729,13 +731,14 @@
             "closed_weekdays": []
           },
           "photo": {
-            "url": "images/venues/IE7uWe4BGtd9.webp",
-            "alt": "김정옥 할머니순두부 본점 매장 페이지에 게시된 사진",
-            "caption": "김정옥 할머니순두부 본점 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=IE7uWe4BGtd9",
-            "credit": "다이닝코드 · 마라감바스",
-            "note": "해당 매장에 게시된 방문 사진이에요. 촬영 시점에 따라 메뉴·공간은 현재와 다를 수 있어요.",
-            "checked_at": "2026-09-18"
+            "url": "images/trips/2892354_image2_1.jpg",
+            "caption": "김정옥할머니순두부 본점",
+            "alt": "김정옥할머니순두부 본점",
+            "credit": "한국관광공사 · 김정옥할머니순두부 본점",
+            "source": "https://www.ktriptips.com/kor/food/2892357",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           }
         },
         {

@@ -170,14 +170,14 @@
           },
           "walk_note": "다음: 탈빙고 · 주소로 길찾기 확인 · 다른 권역은 차량 이동",
           "photo": {
-            "url": "images/scenic/a13f9bad3f5c.jpg",
-            "alt": "하회마을 풍경",
-            "caption": "하회마을",
-            "source": "https://commons.wikimedia.org/wiki/File:Hahoe_Folk_Village_03.jpg",
-            "credit": "Bernard Gagnon",
-            "license": "CC0",
-            "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-            "note": "출처 사진의 촬영 시점과 방문 시기의 풍경은 다를 수 있어요."
+            "url": "images/trips/3415175_image2_1.jpg",
+            "caption": "안동 하회마을 [유네스코 세계문화유산]",
+            "alt": "안동 하회마을 [유네스코 세계문화유산]",
+            "credit": "한국관광공사 · 안동 하회마을 [유네스코 세계문화유산]",
+            "source": "https://www.ktriptips.com/kor/tourspot/894027",
+            "license": "공공누리 제1유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           }
         },
         {
@@ -669,13 +669,15 @@
             "closed_weekdays": []
           },
           "photo": {
-            "url": "images/venues/Qeu0zYL9ZjTm.webp",
-            "alt": "일직식당 매장 페이지에 게시된 사진",
-            "caption": "일직식당 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=Qeu0zYL9ZjTm",
-            "credit": "다이닝코드 · 플레인리스",
-            "note": "해당 매장에 게시된 방문 사진이에요. 촬영 시점에 따라 메뉴·공간은 현재와 다를 수 있어요.",
-            "checked_at": "2026-09-18"
+            "url": "images/trips/2892456_image2_1.jpg",
+            "caption": "메뉴 참고 · 전라도식당",
+            "alt": "메뉴 참고 · 전라도식당",
+            "credit": "한국관광공사 · 전라도식당",
+            "source": "https://www.ktriptips.com/kor/food/2892463",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "같은 종류의 음식을 담은 다른 식당의 사진입니다. 실제 상차림은 달라요.",
+            "kind": "menu"
           }
         },
         {
@@ -696,14 +698,14 @@
           },
           "walk_note": "다음: 신선식당 · 주소로 길찾기 확인 · 다른 권역은 차량 이동",
           "photo": {
-            "url": "images/scenic/22dec8fd4614.jpg",
-            "alt": "안동 구시장 주변 · 시내 산책 참고 풍경",
-            "caption": "안동 구시장 주변 · 시내 산책 참고 풍경",
-            "source": "https://commons.wikimedia.org/wiki/File:Korea-Andong-Entrance_of_Andong_Market-01.jpg",
-            "credit": "Julie from Seoul, South Korea",
-            "license": "CC BY-SA 2.0",
-            "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-            "note": "출처 사진의 촬영 시점과 방문 시기의 풍경은 다를 수 있어요.",
+            "url": "images/trips/2654739_image2_1.jpg",
+            "caption": "여행지 풍경 · 안동 하회마을 [유네스코 세계문화유산]",
+            "alt": "여행지 풍경 · 안동 하회마을 [유네스코 세계문화유산]",
+            "credit": "한국관광공사 · 안동 하회마을 [유네스코 세계문화유산]",
+            "source": "https://www.ktriptips.com/kor/tourspot/894027",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "이 코스에서 만나는 지역 풍경입니다. 해당 장소의 현장 사진과 구분해 주세요.",
             "kind": "area"
           }
         },

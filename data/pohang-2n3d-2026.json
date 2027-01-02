@@ -418,14 +418,14 @@
           },
           "walk_note": "다음: 등대지기 · 주소로 길찾기 확인 · 다른 권역은 차량 이동",
           "photo": {
-            "url": "images/scenic/7684e70f9239.jpg",
-            "alt": "호미곶 해맞이광장 풍경",
+            "url": "images/trips/1700966_image2_1.jpg",
             "caption": "호미곶 해맞이광장",
-            "source": "https://commons.wikimedia.org/wiki/File:Homigot_20240113_009.jpg",
-            "credit": "Mobius6",
-            "license": "CC BY 4.0",
-            "license_url": "https://creativecommons.org/licenses/by/4.0",
-            "note": "출처 사진의 촬영 시점과 방문 시기의 풍경은 다를 수 있어요."
+            "alt": "호미곶 해맞이광장",
+            "credit": "한국관광공사 · 호미곶 해맞이광장",
+            "source": "https://www.ktriptips.com/kor/tourspot/127131",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           }
         },
         {
@@ -665,13 +665,15 @@
             "closed_weekdays": []
           },
           "photo": {
-            "url": "images/venues/4OhEnAwME1KI.webp",
-            "alt": "이화수전통육개장 매장 페이지에 게시된 사진",
-            "caption": "이화수전통육개장 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=4OhEnAwME1KI",
-            "credit": "다이닝코드 · 이진영",
-            "note": "해당 매장에 게시된 방문 사진이에요. 촬영 시점에 따라 메뉴·공간은 현재와 다를 수 있어요.",
-            "checked_at": "2026-09-18"
+            "url": "images/trips/1996952_image2_1.jpg",
+            "caption": "여행지 풍경 · 호미곶 해맞이광장",
+            "alt": "여행지 풍경 · 호미곶 해맞이광장",
+            "credit": "한국관광공사 · 호미곶 해맞이광장",
+            "source": "https://www.ktriptips.com/kor/tourspot/127131",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "이 코스에서 만나는 지역 풍경입니다. 해당 장소의 현장 사진과 구분해 주세요.",
+            "kind": "area"
           }
         },
         {

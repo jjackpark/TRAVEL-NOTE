@@ -20,12 +20,14 @@
   "distance_from_suwon": "수원 출발 약 1시간 30분~2시간 10분 · 자차·비혼잡 시간대 계획용 추정, 주말 정체 시 증가",
   "parking": "관광지·공영주차장 중심으로 계획 · 식당별 전용주차 여부와 요금은 방문 전 확인",
   "hero_photo": {
-    "url": "images/nearby/82d9a397-b8c5-454e-bb71-dff610fb9bb9.jpg",
-    "alt": "헤이리 예술마을 풍경",
-    "caption": "헤이리 예술마을",
-    "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=82d9a397-b8c5-454e-bb71-dff610fb9bb9",
-    "credit": "한국관광공사 대한민국 구석구석",
-    "note": "해당 여행지 소개 사진입니다. 촬영 계절과 현재 풍경은 다를 수 있어요."
+    "url": "images/trips/4007895_image2_1.jpg",
+    "caption": "헤이리시네마",
+    "alt": "헤이리시네마",
+    "credit": "한국관광공사 · 헤이리시네마",
+    "source": "https://www.ktriptips.com/kor/culture/2654543",
+    "license": "공공누리 제3유형",
+    "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+    "note": "한국관광공사 관광정보에 등록된 사진입니다."
   },
   "hotness": {
     "score": null,

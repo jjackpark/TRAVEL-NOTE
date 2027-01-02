@@ -1,4 +1,5 @@
 import fs from 'node:fs';
+const covers=JSON.parse(fs.readFileSync(new URL('./daytrip-photos.json',import.meta.url)));
 const trips=`
 용인|고기리막국수|광교호수공원 원천호수|용인 고기리계곡|호숫가에서 시작하는 들기름막국수 나들이|대기가 길면 오후 계곡 구경은 짧게 잡아요.
 용인|장수촌|기흥호수공원|백남준아트센터|호수 산책과 누룽지백숙|백숙 준비 시간을 미리 묻고 전시 휴관일을 확인해요.
@@ -58,14 +59,15 @@ export function nearby(courses,e,link){
  const cards=trips.map(([city,name,a,b,title,tip],i)=>{
  const c=courses.find(c=>c.city.startsWith(city)&&c.days.length===3);
  const s=c.days.flatMap(d=>d.steps).find(s=>s.name===name);
+ const {photo:store,business:v}=s;
  const [kind,m,x,n,y]=plans.get(name);
- const {photo:p,business:v}=s;
+ const p=covers[i];
  if(p.kind==="menu"||!v.address.includes(city)||!fs.existsSync('dist/'+p.url)||photos.has(p.url))throw Error(name);
  photos.add(p.url);
- return `<article id="trip-${i+1}" data-city="${city}"><a href="${e(p.url)}"><img loading="lazy" src="${e(p.url)}" alt="${e(p.alt)}"></a><div><small>${city} · ${kind} · ${String(i+1).padStart(2,'0')}</small><h2>${title}</h2><strong>${e(name)} · ${e(s.detail.menu[0])}</strong><ol><li>오전 · ${map(a,a)}<em>약 ${m}분</em><p>${x}</p></li><li>점심　${map(v.address+' '+name,name)}</li><li>오후 · ${map(b,b)}<em>약 ${n}분</em><p>${y}</p></li></ol><p>${tip}</p><details><summary>주소와 영업 정보</summary>${e(v.address)}<br>${e(v.hours)}<br>휴무 · ${e(v.closed_days)}<br>${v.phone?link('tel:'+v.phone,v.phone):''} ${link(v.source,'매장 정보')}<br>${e(v.checked_at)} 기준</details><footer>${link(p.source,'사진 · '+p.credit)}<a href="#trip-${i+1}">코스 링크</a></footer></div></article>`;
+ return `<article id="trip-${i+1}" data-city="${city}"><a href="${e(p.url)}"><img loading="lazy" src="${e(p.url)}" alt="${e(p.alt)}"></a><div><small>${city} · ${kind} · ${String(i+1).padStart(2,'0')}</small><h2>${title}</h2><strong>${e(name)} · ${e(s.detail.menu[0])}</strong><ol><li>오전 · ${map(a,a)}<em>약 ${m}분</em><p>${x}</p></li><li>점심　${map(v.address+' '+name,name)}</li><li>오후 · ${map(b,b)}<em>약 ${n}분</em><p>${y}</p></li></ol><p>${tip}</p><details><summary>주소와 영업 정보</summary>${e(v.address)}<br>${e(v.hours)}<br>휴무 · ${e(v.closed_days)}<br>${v.phone?link('tel:'+v.phone,v.phone):''} ${link(v.source,'매장 정보')} ${link(store.url,'매장 사진')}<br>${e(v.checked_at)} 기준</details><footer>${link(p.source,'사진 · '+p.credit)} ${link(p.license_url,p.license)}<a href="#trip-${i+1}">코스 링크</a></footer></div></article>`;
  }).join('');
  if(photos.size!==20)throw Error('20개 코스 확인 필요');
- return `<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>수원 근교 맛집과 당일치기 20선 · 먹고 걷고</title><link rel="stylesheet" href="nearby.css?v=walk1"><header><a href="index.html#courses">← 먹고 걷고</a>수원 출발 · 자차</header><main><h1>수원 근교 맛집 여행 20선</h1><p>수원 출발 당일치기예요. 시간은 이동과 대기를 제외한 추천 활동 시간이에요. 장소를 누르면 지도가 열려요. 사진은 매장에 올라온 방문 사진이며 추천 메뉴와 다를 수 있어요. 출발 전 영업과 휴관 여부를 확인하세요.</p><nav>${['전체',...cities].map((x,i)=>`<button aria-pressed="${!i}">${x} ${i?4:20}</button>`).join('')}</nav><section>${cards}</section></main><script>
+ return `<!doctype html><html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>수원 근교 맛집과 당일치기 20선 · 먹고 걷고</title><link rel="stylesheet" href="nearby.css?v=walk1"><header><a href="index.html#courses">← 먹고 걷고</a><a href="index.html#nearby">근교 1박 2일 20선 →</a></header><main><h1>수원 근교 맛집 여행 20선</h1><p>시간은 이동과 대기를 제외한 추천 활동 시간이에요. 오전에 한 곳, 점심에 맛집, 오후에 한 곳을 들러 수원으로 돌아오는 당일치기예요. 장소를 누르면 지도가 열려요. 카드에는 방문지 풍경을 담았어요. 식당 사진은 주소와 영업 정보에서 열 수 있어요. 출발 전 영업과 휴관 여부를 확인하세요.</p><nav>${['전체',...cities].map((x,i)=>`<button aria-pressed="${!i}">${x} ${i?4:20}</button>`).join('')}</nav><section>${cards}</section></main><script>
 const buttons=document.querySelectorAll('button');
 buttons.forEach(btn=>btn.onclick=()=>{history.replaceState(null,'',location.pathname);buttons.forEach(b=>b.setAttribute('aria-pressed',b===btn));document.querySelectorAll('article').forEach(el=>el.hidden=btn!==buttons[0]&&!btn.textContent.startsWith(el.dataset.city))});
 </script></html>`;

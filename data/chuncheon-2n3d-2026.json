@@ -169,12 +169,14 @@
             "source": "https://www.chuncheon.go.kr/tour/"
           },
           "photo": {
-            "url": "images/chuncheon-hero.jpg",
-            "alt": "소양강 스카이워크",
-            "caption": "소양강 스카이워크",
-            "credit": "동아일보",
-            "source": "https://www.donga.com/news/Opinion/article/all/20200106/99092065/1",
-            "note": "자료 사진으로 방문 시 풍경·메뉴 구성과 다를 수 있어요. 사진 출처에서 촬영 맥락을 확인할 수 있어요."
+            "url": "images/trips/4087664_image2_1.jpg",
+            "caption": "소양강스카이워크",
+            "alt": "소양강스카이워크",
+            "credit": "한국관광공사 · 소양강스카이워크",
+            "source": "https://www.ktriptips.com/kor/tourspot/2396037",
+            "license": "공공누리 제1유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           }
         },
         {
@@ -715,13 +717,15 @@
             "closed_weekdays": []
           },
           "photo": {
-            "url": "images/venues/Z1ZKOgiOhtoN.webp",
-            "alt": "광치해장국 매장 페이지에 게시된 사진",
-            "caption": "광치해장국 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=Z1ZKOgiOhtoN",
-            "credit": "다이닝코드 · 나무늘보",
-            "note": "해당 매장에 게시된 방문 사진이에요. 촬영 시점에 따라 메뉴·공간은 현재와 다를 수 있어요.",
-            "checked_at": "2026-09-18"
+            "url": "images/trips/2874132_image2_1.jpg",
+            "caption": "메뉴 참고 · 유가네원조양평해장국",
+            "alt": "메뉴 참고 · 유가네원조양평해장국",
+            "credit": "한국관광공사 · 유가네원조양평해장국",
+            "source": "https://www.ktriptips.com/kor/food/2874155",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "같은 종류의 음식을 담은 다른 식당의 사진입니다. 실제 상차림은 달라요.",
+            "kind": "menu"
           }
         },
         {
@@ -818,13 +822,14 @@
             ]
           },
           "photo": {
-            "url": "images/venues/ZPpCnCfIDaQ6.webp",
-            "alt": "실비막국수 매장 페이지에 게시된 사진",
-            "caption": "실비막국수 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=ZPpCnCfIDaQ6",
-            "credit": "다이닝코드 · 하남커비",
-            "note": "해당 매장에 게시된 방문 사진이에요. 촬영 시점에 따라 메뉴·공간은 현재와 다를 수 있어요.",
-            "checked_at": "2026-09-18"
+            "url": "images/trips/2916333_image2_1.JPG",
+            "caption": "실비막국수",
+            "alt": "실비막국수",
+            "credit": "한국관광공사 · 실비막국수",
+            "source": "https://www.ktriptips.com/kor/food/2916346",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           }
         }
       ]

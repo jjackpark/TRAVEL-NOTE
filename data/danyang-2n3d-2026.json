@@ -113,12 +113,14 @@
             "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=e131f523-e824-4e39-ab98-45c0ea7ef450"
           },
           "photo": {
-            "url": "images/danyang-hero.jpg",
-            "alt": "도담삼봉",
+            "url": "images/trips/4085729_image2_1.jpg",
             "caption": "도담삼봉",
-            "credit": "쿠니의 아웃도어 라이프 · 뷰스",
-            "source": "https://view.nate.com/travel/view/64296/",
-            "note": "자료 사진으로 방문 시 풍경·메뉴 구성과 다를 수 있어요. 사진 출처에서 촬영 맥락을 확인할 수 있어요."
+            "alt": "도담삼봉",
+            "credit": "한국관광공사 · 도담삼봉",
+            "source": "https://www.ktriptips.com/kor/tourspot/125913",
+            "license": "공공누리 제1유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           }
         },
         {
@@ -761,13 +763,15 @@
             "closed_weekdays": []
           },
           "photo": {
-            "url": "images/venues/t1YYngjmWRe3.webp",
-            "alt": "원조마늘순대 매장 페이지에 게시된 사진",
-            "caption": "원조마늘순대 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=t1YYngjmWRe3",
-            "credit": "다이닝코드 · 민트맛마시멜로우",
-            "note": "해당 매장에 게시된 방문 사진이에요. 촬영 시점에 따라 메뉴·공간은 현재와 다를 수 있어요.",
-            "checked_at": "2026-09-18"
+            "url": "images/trips/4095618_image2_1.jpg",
+            "caption": "메뉴 참고 · 하늘내린 막국수",
+            "alt": "메뉴 참고 · 하늘내린 막국수",
+            "credit": "한국관광공사 · 하늘내린 막국수",
+            "source": "https://www.ktriptips.com/kor/food/4095616",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "같은 종류의 음식을 담은 다른 식당의 사진입니다. 실제 상차림은 달라요.",
+            "kind": "menu"
           }
         },
         {
