@@ -1,0 +1,9 @@
+.cold{background:#eaf1f7;color:#18384b;padding:clamp(16px,3vw,30px);border-radius:20px;margin:22px 0;word-break:keep-all;line-height:1.6}
+.cold h2{margin:4px 0;font-size:clamp(21px,3vw,30px)}
+.cold>div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,255px),1fr));gap:14px}
+.cold article{background:white;padding:18px;border:0;border-radius:14px}
+.cold h3{margin:0;font-size:19px}.cold p{font-size:15px;margin:10px 0 14px;color:#334f61}
+.cold b{color:#12605c;margin-right:5px}.cold a{color:#205976;text-decoration:underline;font-size:14px}
+.cold>a{display:inline-block;background:#20465c;color:white;border-radius:10px;padding:10px 14px;text-decoration:none}
+.cold:not(:target) .all,.cold:target .only,.cold:target~*,main:has(.cold:target) .intro{display:none!important}
+.cold:target .all{display:inline-block!important}
