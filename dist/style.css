@@ -27,3 +27,13 @@
 .dawn nav a{background:#285448;color:white;padding:10px 14px;border-radius:10px;font-size:14px}
 .dawn small a{text-decoration:underline}
 .near-link{display:block;padding:15px 18px;background:#285448;color:white;border-radius:12px;margin:0 0 22px;font-weight:700}@media(max-width:560px){header nav{gap:10px;font-size:12px}header nav a:first-child{display:none}}
+.walks{background:#f2f6f1;padding:20px;border-radius:18px;margin-bottom:28px;word-break:keep-all}
+.walks>a{font-weight:800;font-size:19px;color:#245648}
+.walks p{font-size:14px;margin:6px 0 14px}
+.walks div{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:12px}
+.walks div a{display:block;background:white;padding:16px;border-radius:12px;font-size:14px;color:#485950}
+.walks b,.walks span{display:block;color:#224e40}
+.walks b{font-size:17px}
+.walks span{font-weight:700;margin-top:8px}
+.walks summary{cursor:pointer;font-weight:bold;padding:14px 0 2px}
+.walks details{border:0}.walks summary{display:block;color:#245648}.walks summary:before{content:"＋ "}.walks details[open] summary:before{content:"− "}
