@@ -7,3 +7,16 @@
 .cold>a{display:inline-block;background:#20465c;color:white;border-radius:10px;padding:10px 14px;text-decoration:none}
 .cold:not(:target) .all,.cold:target .only,.cold:target~*,main:has(.cold:target) .intro{display:none!important}
 .cold:target .all{display:inline-block!important}
+.cold:not(:target) .indoor article:nth-child(n+4),.cold:not(:target) .choices{display:none}
+.cold .choices{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}
+.choices label{background:white;padding:9px 15px;border-radius:24px;font-size:14px;cursor:pointer}
+.choices input{position:absolute;opacity:0;width:1px}
+.choices label:has(:checked){background:#20465c;color:white}
+.choices label:focus-within{outline:3px solid #c9812c}
+.cold .indoor{margin-top:14px}
+.cold article h3{margin:6px 0}.cold article strong{font-size:14px;color:#14635e}
+.cold:target:has(input[value="1"]:checked) article:not([data-kind="1"]),
+.cold:target:has(input[value="2"]:checked) article:not([data-kind="2"]),
+.cold:target:has(input[value="3"]:checked) article:not([data-kind="3"]),
+.cold:target:has(input[value="4"]:checked) article:not([data-kind="4"]),
+.cold:target:has(input[value="5"]:checked) article:not([data-kind="5"]){display:none}
