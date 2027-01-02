@@ -177,12 +177,14 @@
             "source": "https://forest.gg.go.kr/forest/10320"
           },
           "photo": {
-            "url": "images/nearby/a63fc20e-3553-476d-8440-fc86715c4a02.jpg",
-            "alt": "물향기수목원 풍경",
+            "url": "images/trips/1103147_image2_1.jpg",
             "caption": "물향기수목원",
-            "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=a63fc20e-3553-476d-8440-fc86715c4a02",
-            "credit": "한국관광공사 대한민국 구석구석",
-            "note": "해당 여행지 소개 사진입니다. 촬영 계절과 현재 풍경은 다를 수 있어요."
+            "alt": "물향기수목원",
+            "credit": "한국관광공사 · 물향기수목원",
+            "source": "https://www.ktriptips.com/kor/tourspot/128986",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           },
           "walk_note": "차량 약 20~30분 · 두곡동 · 계획용 추정"
         },
@@ -639,12 +641,15 @@
             ]
           },
           "photo": {
-            "url": "images/nearby/venue-WVzwwatsoGk6.webp",
-            "alt": "대흥식당 매장 게시 사진",
-            "caption": "대흥식당 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=WVzwwatsoGk6",
-            "credit": "다이닝코드 · 미식가훈성재",
-            "note": "해당 매장 페이지에 게시된 방문 사진입니다. 촬영 시점에 따라 메뉴·공간이 현재와 다를 수 있어요."
+            "url": "images/trips/1103148_image2_1.jpg",
+            "caption": "여행지 풍경 · 물향기수목원",
+            "alt": "여행지 풍경 · 물향기수목원",
+            "credit": "한국관광공사 · 물향기수목원",
+            "source": "https://www.ktriptips.com/kor/tourspot/128986",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "이 코스에서 만나는 지역 풍경입니다. 해당 장소의 현장 사진과 구분해 주세요.",
+            "kind": "area"
           },
           "walk_note": "도보 약 5~10분 · 시장 골목 · 계획용 추정"
         },

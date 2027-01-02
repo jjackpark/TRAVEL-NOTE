@@ -1,0 +1,2782 @@
+[
+  {
+    "hero_photo": {
+      "url": "images/trips/4097700_image2_1.jpg",
+      "caption": "의왕철도박물관",
+      "alt": "의왕철도박물관",
+      "credit": "한국관광공사 · 의왕철도박물관",
+      "source": "https://www.ktriptips.com/kor/tourspot/2463812",
+      "license": "공공누리 제1유형",
+      "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+      "note": "한국관광공사 관광정보에 등록된 사진입니다."
+    },
+    "places": [
+      {
+        "name": "의왕철도박물관",
+        "source": "https://www.ktriptips.com/kor/tourspot/2463812",
+        "address": "경기도 의왕시 철도박물관로 142 (월암동)",
+        "hours": "[하절기(3월~10월)] 09:30~17:30 (입장 마감 17:00) / [동절기(11월~2월)] 09:30~17:00 (입장 마감 16:30)",
+        "closed_days": "매주 월요일 (단, 월요일이 공휴일인 경우 그 다음 첫 번째 평일 / 공휴일이 연속될 경우 마지막 공휴일 다음 첫 번째 평일) / 1월 1일 / 설·추석 연휴",
+        "phone": "031-461-3610",
+        "updated": "2026-12-18",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/3058303_image2_1.JPG",
+          "caption": "의왕철도박물관",
+          "alt": "의왕철도박물관",
+          "credit": "한국관광공사 · 의왕철도박물관",
+          "source": "https://www.ktriptips.com/kor/tourspot/2463812",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "의왕레일파크",
+        "source": "https://www.ktriptips.com/kor/leisure/2388712",
+        "address": "경기도 의왕시 왕송못동로 209",
+        "hours": "09:30~18:00",
+        "closed_days": "연중무휴",
+        "phone": "031-462-3001",
+        "updated": "2026-12-18",
+        "parking": "",
+        "photo": {
+          "url": "images/trips/2388683_image2_1.jpg",
+          "caption": "의왕레일파크",
+          "alt": "의왕레일파크",
+          "credit": "한국관광공사 · 의왕레일파크",
+          "source": "https://www.ktriptips.com/kor/leisure/2388712",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "백운호수",
+        "source": "https://www.ktriptips.com/kor/tourspot/126705",
+        "address": "경기도 의왕시 백운로 526 (학의동)",
+        "hours": "상시 개방",
+        "closed_days": "연중무휴",
+        "phone": "의왕시청 공원녹지과 031-345-3533",
+        "updated": "2026-08-13",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/3508506_image2_1.jpg",
+          "caption": "백운호수",
+          "alt": "백운호수",
+          "credit": "한국관광공사 · 백운호수",
+          "source": "https://www.ktriptips.com/kor/tourspot/126705",
+          "license": "공공누리 제1유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ],
+    "meals": [
+      {
+        "name": "정가네숯불갈비",
+        "source": "https://www.ktriptips.com/kor/food/2852891",
+        "address": "경기도 의왕시 부곡공원길 7 (월암동)",
+        "hours": "10:00~22:00",
+        "closed_days": "연중무휴",
+        "phone": "0507-1487-9194",
+        "updated": "2026-11-25",
+        "menu": "수제양념 돼지갈비",
+        "other": "수제양념 소이동갈비 / 민물장어 / 갈비탕 등",
+        "photo": {
+          "url": "images/trips/2852881_image2_1.jpeg",
+          "caption": "정가네숯불갈비",
+          "alt": "정가네숯불갈비",
+          "credit": "한국관광공사 · 정가네숯불갈비",
+          "source": "https://www.ktriptips.com/kor/food/2852891",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "파라디조",
+        "source": "https://www.ktriptips.com/kor/food/2849707",
+        "address": "경기도 의왕시 왕송못서길 38 (초평동)",
+        "hours": "[평일] 11:20~20:50 / 준비시간 15:00~17:00 / 마지막 주문 14:00 / 19:50 / [주말] 11:20~20:50 / 마지막 주문 19:50",
+        "closed_days": "설·추석 당일",
+        "phone": "0507-1492-3428",
+        "updated": "2026-11-26",
+        "menu": "2~3인 가정식 세트",
+        "other": "런치 파스타 세트 / 알리오 올리오 파스타 / 등심 스테이크 등",
+        "photo": {
+          "url": "images/trips/2849701_image2_1.jpeg",
+          "caption": "파라디조",
+          "alt": "파라디조",
+          "credit": "한국관광공사 · 파라디조",
+          "source": "https://www.ktriptips.com/kor/food/2849707",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "송이향",
+        "source": "https://www.ktriptips.com/kor/food/134704",
+        "address": "경기도 의왕시 백운로 413 (학의동)",
+        "hours": "11:30~21:00 / 준비시간 15:00~17:00 / 마지막 주문 20:00",
+        "closed_days": "연중무휴",
+        "phone": "0507-1410-9181",
+        "updated": "2026-10-12",
+        "menu": "보리굴비 정식",
+        "other": "쭈꾸미볶음 정식 / 더덕구이정식 / 매운갈비사태찜 정식",
+        "photo": {
+          "url": "images/trips/3048322_image2_1.JPG",
+          "caption": "송이향",
+          "alt": "송이향",
+          "credit": "한국관광공사 · 송이향",
+          "source": "https://www.ktriptips.com/kor/food/134704",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ]
+  },
+  {
+    "hero_photo": {
+      "url": "images/trips/2751304_image2_1.JPG",
+      "caption": "철쭉동산",
+      "alt": "철쭉동산",
+      "credit": "한국관광공사 · 철쭉동산",
+      "source": "https://www.ktriptips.com/kor/tourspot/2751298",
+      "license": "공공누리 제3유형",
+      "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+      "note": "한국관광공사 관광정보에 등록된 사진입니다."
+    },
+    "places": [
+      {
+        "name": "초막골생태공원",
+        "source": "https://www.ktriptips.com/kor/tourspot/2751296",
+        "address": "경기도 군포시 초막골길 130 (산본동)",
+        "hours": "상시 개방",
+        "closed_days": "연중무휴",
+        "phone": "문화예술과 031-390-0667",
+        "updated": "2026-12-18",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/2751313_image2_1.jpg",
+          "caption": "초막골생태공원",
+          "alt": "초막골생태공원",
+          "credit": "한국관광공사 · 초막골생태공원",
+          "source": "https://www.ktriptips.com/kor/tourspot/2751296",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "철쭉동산",
+        "source": "https://www.ktriptips.com/kor/tourspot/2751298",
+        "address": "경기도 군포시 고산로 451 (산본동)",
+        "hours": "상시 개방",
+        "closed_days": "연중무휴",
+        "phone": "군포시 생태공원녹지과 031-390-0341",
+        "updated": "2026-06-22",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/4078075_image2_1.jpg",
+          "caption": "철쭉동산",
+          "alt": "철쭉동산",
+          "credit": "한국관광공사 · 철쭉동산",
+          "source": "https://www.ktriptips.com/kor/tourspot/2751298",
+          "license": "공공누리 제1유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "반월호수",
+        "source": "https://www.ktriptips.com/kor/tourspot/2703447",
+        "address": "경기도 군포시 호수로 92 (둔대동)",
+        "hours": "상시 개방",
+        "closed_days": "연중무휴",
+        "phone": "031-390-3637",
+        "updated": "2026-12-18",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/3523672_image2_1.jpg",
+          "caption": "반월호수",
+          "alt": "반월호수",
+          "credit": "한국관광공사 · 반월호수",
+          "source": "https://www.ktriptips.com/kor/tourspot/2703447",
+          "license": "공공누리 제1유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ],
+    "meals": [
+      {
+        "name": "정든집",
+        "source": "https://www.ktriptips.com/kor/food/2862943",
+        "address": "경기도 안산시 상록구 남산평길 119 (팔곡일동)",
+        "hours": "[평일] 11:30~20:30 / 준비시간 14:30~17:00 / 마지막 주문 19:30 / [토요일] 11:30~19:00 / 준비시간 14:30~17:00 / 마지막 주문 18:00",
+        "closed_days": "매주 일요일 / 월요일",
+        "phone": "0507-1306-2678",
+        "updated": "2026-11-16",
+        "menu": "촌고기",
+        "other": "갈매기살",
+        "photo": {
+          "url": "images/trips/2862927_image2_1.jpeg",
+          "caption": "정든집",
+          "alt": "정든집",
+          "credit": "한국관광공사 · 정든집",
+          "source": "https://www.ktriptips.com/kor/food/2862943",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "수리산두꺼비집 본점",
+        "source": "https://www.ktriptips.com/kor/food/2831208",
+        "address": "경기도 군포시 속달로 286-2 (속달동)",
+        "hours": "10:30~20:00",
+        "closed_days": "연중무휴",
+        "phone": "031-502-0636",
+        "updated": "2026-12-04",
+        "menu": "고추장 숯불구이 밥상",
+        "other": "영광보리굴비 / 모두부 / 두부지짐 등",
+        "photo": {
+          "url": "images/trips/2831202_image2_1.jpg",
+          "caption": "수리산두꺼비집 본점",
+          "alt": "수리산두꺼비집 본점",
+          "credit": "한국관광공사 · 수리산두꺼비집 본점",
+          "source": "https://www.ktriptips.com/kor/food/2831208",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "허니듀",
+        "source": "https://www.ktriptips.com/kor/food/2751155",
+        "address": "경기도 군포시 호수로 124-9 (둔대동)",
+        "hours": "10:00~21:30",
+        "closed_days": "연중무휴",
+        "phone": "031-437-5003",
+        "updated": "2026-06-22",
+        "menu": "안심스테이크",
+        "other": "파스타 / 철판볶음밥 / 돈가스 등",
+        "photo": {
+          "url": "images/trips/4078049_image2_1.jpg",
+          "caption": "허니듀",
+          "alt": "허니듀",
+          "credit": "한국관광공사 · 허니듀",
+          "source": "https://www.ktriptips.com/kor/food/2751155",
+          "license": "공공누리 제1유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ]
+  },
+  {
+    "hero_photo": {
+      "url": "images/trips/3506803_image2_1.jpg",
+      "caption": "안양예술공원",
+      "alt": "안양예술공원",
+      "credit": "한국관광공사 · 안양예술공원",
+      "source": "https://www.ktriptips.com/kor/tourspot/125514",
+      "license": "공공누리 제1유형",
+      "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+      "note": "한국관광공사 관광정보에 등록된 사진입니다."
+    },
+    "places": [
+      {
+        "name": "안양박물관",
+        "source": "https://www.ktriptips.com/kor/culture/3008259",
+        "address": "경기도 안양시 만안구 예술공원로103번길 4 (석수동)",
+        "hours": "09:30~18:00 (입장 마감 17:00)",
+        "closed_days": "매주 월요일 (단, 월요일이 공휴일인 경우 익일 휴관) / 1월 1일 / 설·추석 당일",
+        "phone": "031-687-0909",
+        "updated": "2026-07-23",
+        "parking": "",
+        "photo": {
+          "url": "images/trips/3003381_image2_1.jpg",
+          "caption": "안양박물관",
+          "alt": "안양박물관",
+          "credit": "한국관광공사 · 안양박물관",
+          "source": "https://www.ktriptips.com/kor/culture/3008259",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "안양예술공원",
+        "source": "https://www.ktriptips.com/kor/tourspot/125514",
+        "address": "경기도 안양시 만안구 예술공원로131번길 7 (석수동)",
+        "hours": "상시 개방",
+        "closed_days": "연중무휴",
+        "phone": "안양시청 문화관광과 031-8045-5496",
+        "updated": "2026-12-18",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/4090517_image2_1.jpg",
+          "caption": "안양예술공원",
+          "alt": "안양예술공원",
+          "credit": "한국관광공사 · 안양예술공원",
+          "source": "https://www.ktriptips.com/kor/tourspot/125514",
+          "license": "공공누리 제1유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "안양 평촌중앙공원",
+        "source": "https://www.ktriptips.com/kor/tourspot/1624639",
+        "address": "경기도 안양시 동안구 관평로 149 (평촌동)",
+        "hours": "상시 개방",
+        "closed_days": "연중무휴",
+        "phone": "031-8045-2810",
+        "updated": "2026-12-18",
+        "parking": "가능(84대)",
+        "photo": {
+          "url": "images/trips/1589753_image2_1.jpg",
+          "caption": "안양 평촌중앙공원",
+          "alt": "안양 평촌중앙공원",
+          "credit": "한국관광공사 · 안양 평촌중앙공원",
+          "source": "https://www.ktriptips.com/kor/tourspot/1624639",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ],
+    "meals": [
+      {
+        "name": "보리수한정식",
+        "source": "https://www.ktriptips.com/kor/food/2739450",
+        "address": "경기도 안양시 만안구 예술공원로103번길 91 (석수동)",
+        "hours": "11:00~21:00 / 준비시간 15:00~17:00",
+        "closed_days": "매주 월요일",
+        "phone": "031-472-5600",
+        "updated": "2026-12-15",
+        "menu": "잣나무",
+        "other": "백일홍 / 소나무 / 보리수 등",
+        "photo": {
+          "url": "images/trips/2768370_image2_1.jpg",
+          "caption": "보리수한정식",
+          "alt": "보리수한정식",
+          "credit": "한국관광공사 · 보리수한정식",
+          "source": "https://www.ktriptips.com/kor/food/2739450",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "마벨리에",
+        "source": "https://www.ktriptips.com/kor/food/2833148",
+        "address": "경기도 안양시 동안구 관평로 175 (관양동)",
+        "hours": "11:30~21:00 / 준비시간(평일) 15:00~17:30",
+        "closed_days": "매주 월요일",
+        "phone": "0507-1438-3015",
+        "updated": "2026-12-03",
+        "menu": "뷔페",
+        "other": "",
+        "photo": {
+          "url": "images/trips/2833141_image2_1.jpg",
+          "caption": "마벨리에",
+          "alt": "마벨리에",
+          "credit": "한국관광공사 · 마벨리에",
+          "source": "https://www.ktriptips.com/kor/food/2833148",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "마부시",
+        "source": "https://www.ktriptips.com/kor/food/2864093",
+        "address": "경기도 안양시 동안구 시민대로 280 (관양동)",
+        "hours": "11:00~16:00 (마지막 주문 15:00)",
+        "closed_days": "매주 월요일 / 화요일",
+        "phone": "0507-1406-3436",
+        "updated": "2026-11-16",
+        "menu": "히츠마부시",
+        "other": "스페셜카이센동 / 모둠 카이센 / 사케동 등",
+        "photo": {
+          "url": "images/trips/2864092_image2_1.jpg",
+          "caption": "마부시",
+          "alt": "마부시",
+          "credit": "한국관광공사 · 마부시",
+          "source": "https://www.ktriptips.com/kor/food/2864093",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ]
+  },
+  {
+    "hero_photo": {
+      "url": "images/trips/620964_image2_1.jpg",
+      "caption": "국립현대미술관 과천",
+      "alt": "국립현대미술관 과천",
+      "credit": "한국관광공사 · 국립현대미술관 과천",
+      "source": "https://www.ktriptips.com/kor/culture/129764",
+      "license": "공공누리 제3유형",
+      "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+      "note": "한국관광공사 관광정보에 등록된 사진입니다."
+    },
+    "places": [
+      {
+        "name": "국립현대미술관 과천",
+        "source": "https://www.ktriptips.com/kor/culture/129764",
+        "address": "경기도 과천시 광명로 313 (막계동)",
+        "hours": "10:00~18:00",
+        "closed_days": "매주 월요일 / 1월 1일",
+        "phone": "02-2188-6000",
+        "updated": "2026-12-18",
+        "parking": "",
+        "photo": {
+          "url": "images/trips/4123586_image2_1.jpg",
+          "caption": "국립현대미술관 과천",
+          "alt": "국립현대미술관 과천",
+          "credit": "한국관광공사 · 국립현대미술관 과천",
+          "source": "https://www.ktriptips.com/kor/culture/129764",
+          "license": "공공누리 제1유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "서울대공원",
+        "source": "https://www.ktriptips.com/kor/tourspot/126712",
+        "address": "경기도 과천시 대공원광장로 102 (막계동)",
+        "hours": "[3월~4월/9월~10월] 09:00~18:00 (입장 마감 17:00) / [5월~8월]-09:00~19:00 (입장 마감 18:00) / [11월~2월]-09:00~17:00 (입장 마감 16:00) / [전시온실] 10:00~17:00 (입장 마감 16:30)",
+        "closed_days": "연중무휴",
+        "phone": "02-500-7335",
+        "updated": "2026-12-18",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/3539068_image2_1.jpg",
+          "caption": "서울대공원",
+          "alt": "서울대공원",
+          "credit": "한국관광공사 · 서울대공원",
+          "source": "https://www.ktriptips.com/kor/tourspot/126712",
+          "license": "공공누리 제1유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "국립과천과학관",
+        "source": "https://www.ktriptips.com/kor/culture/660722",
+        "address": "경기도 과천시 상하벌로 110 (과천동)",
+        "hours": "09:30~17:30 (발권 마감 16:30)",
+        "closed_days": "매주 월요일 (단, 월요일이 공휴일인 경우 다음의 첫 평일 대체 휴관) / 설∙추석 당일",
+        "phone": "02-3677-1500",
+        "updated": "2026-12-18",
+        "parking": "",
+        "photo": {
+          "url": "images/trips/4065392_image2_1.jpg",
+          "caption": "국립과천과학관",
+          "alt": "국립과천과학관",
+          "credit": "한국관광공사 · 국립과천과학관",
+          "source": "https://www.ktriptips.com/kor/culture/660722",
+          "license": "공공누리 제1유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ],
+    "meals": [
+      {
+        "name": "봉덕칼국수",
+        "source": "https://www.ktriptips.com/kor/food/2748882",
+        "address": "경기도 과천시 궁말로 6 (과천동)",
+        "hours": "11:00~21:00 / 마지막 주문 20:00",
+        "closed_days": "매주 월요일",
+        "phone": "02-502-7952",
+        "updated": "2026-12-07",
+        "menu": "샤브버섯칼국수",
+        "other": "셀프볶음밥 / 수타면사리 등",
+        "photo": {
+          "url": "images/trips/2769498_image2_1.jpg",
+          "caption": "봉덕칼국수",
+          "alt": "봉덕칼국수",
+          "credit": "한국관광공사 · 봉덕칼국수",
+          "source": "https://www.ktriptips.com/kor/food/2748882",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "팔팔낙지 과천본점",
+        "source": "https://www.ktriptips.com/kor/food/2877147",
+        "address": "경기도 과천시 관악산길 32 (관문동)",
+        "hours": "[평일] 11:00~21:00 / 준비시간 15:30~16:30 / 마지막 주문 20:25 / [주말] 11:00~21:00 / 마지막 주문 20:25",
+        "closed_days": "연중무휴",
+        "phone": "02-502-6600",
+        "updated": "2026-11-06",
+        "menu": "낙지더덕볶음",
+        "other": "산낙지 연포탕 / 낙지볶음 / 해물파전 등",
+        "photo": {
+          "url": "images/trips/2877128_image2_1.jpg",
+          "caption": "팔팔낙지 과천본점",
+          "alt": "팔팔낙지 과천본점",
+          "credit": "한국관광공사 · 팔팔낙지 과천본점",
+          "source": "https://www.ktriptips.com/kor/food/2877147",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "밀숲 과천점",
+        "source": "https://www.ktriptips.com/kor/food/2831113",
+        "address": "경기도 과천시 양지마을1로 50 (과천동)",
+        "hours": "09:00~20:30",
+        "closed_days": "연중무휴",
+        "phone": "02-3679-4376",
+        "updated": "2026-12-04",
+        "menu": "사골칼국수",
+        "other": "손수제비 / 육개장수제비 / 찐만두 등",
+        "photo": {
+          "url": "images/trips/2831105_image2_1.jpg",
+          "caption": "밀숲 과천점",
+          "alt": "밀숲 과천점",
+          "credit": "한국관광공사 · 밀숲 과천점",
+          "source": "https://www.ktriptips.com/kor/food/2831113",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ]
+  },
+  {
+    "hero_photo": {
+      "url": "images/trips/4095727_image2_1.jpg",
+      "caption": "광명동굴",
+      "alt": "광명동굴",
+      "credit": "한국관광공사 · 광명동굴",
+      "source": "https://www.ktriptips.com/kor/tourspot/2649975",
+      "license": "공공누리 제1유형",
+      "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+      "note": "한국관광공사 관광정보에 등록된 사진입니다."
+    },
+    "places": [
+      {
+        "name": "광명동굴",
+        "source": "https://www.ktriptips.com/kor/tourspot/2649975",
+        "address": "경기도 광명시 가학로85번길 142",
+        "hours": "09:00~18:00 (입장 마감 17:00) 여름 성수기 연장 운영 09:00~19:00 (입장 마감 18:00)  ※ 방문 전 전화 문의 요망",
+        "closed_days": "매주 월요일",
+        "phone": "070-4277-8902",
+        "updated": "2026-12-18",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/2649969_image2_1.jpg",
+          "caption": "광명동굴",
+          "alt": "광명동굴",
+          "credit": "한국관광공사 · 광명동굴",
+          "source": "https://www.ktriptips.com/kor/tourspot/2649975",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "광명전통시장",
+        "source": "https://www.ktriptips.com/kor/shopping/1754696",
+        "address": "경기도 광명시 광이로13번길 17-5 (광명동)",
+        "hours": "10:00~21:00 (점포별 상이함)",
+        "closed_days": "연중무휴",
+        "phone": "광명시장상인회 02-2614-0006광명3동 주민센터 02-2680-6603",
+        "updated": "2026-12-18",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/1978519_image2_1.jpg",
+          "caption": "광명전통시장",
+          "alt": "광명전통시장",
+          "credit": "한국관광공사 · 광명전통시장",
+          "source": "https://www.ktriptips.com/kor/shopping/1754696",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "도덕산 출렁다리",
+        "source": "https://www.ktriptips.com/kor/tourspot/2994172",
+        "address": "경기도 광명시 도덕로 86 (광명동)",
+        "hours": "[출렁다리]상시 개방[인공폭포]09:00~17:30 ※ 동절기 미가동 ※ 기상악화 및 기온 0℃ 이하 시 가동 중지",
+        "closed_days": "연중무휴",
+        "phone": "광명시청 정원도시과 02-2680-6462",
+        "updated": "2026-12-22",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/3527203_image2_1.jpg",
+          "caption": "도덕산 출렁다리",
+          "alt": "도덕산 출렁다리",
+          "credit": "한국관광공사 · 도덕산 출렁다리",
+          "source": "https://www.ktriptips.com/kor/tourspot/2994172",
+          "license": "공공누리 제1유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ],
+    "meals": [
+      {
+        "name": "서해박속낙지전문점",
+        "source": "https://www.ktriptips.com/kor/food/3440532",
+        "address": "경기도 광명시 오리로 1034-1 (광명동) 1층",
+        "hours": "10:00~22:00",
+        "closed_days": "연중무휴",
+        "phone": "0507-1438-5234",
+        "updated": "2026-03-23",
+        "menu": "박속낙지탕",
+        "other": "낙지볶음 / 산낙지 / 볶음밥 / 칼국수 등",
+        "photo": {
+          "url": "images/trips/3440523_image2_1.png",
+          "caption": "서해박속낙지전문점",
+          "alt": "서해박속낙지전문점",
+          "credit": "한국관광공사 · 서해박속낙지전문점",
+          "source": "https://www.ktriptips.com/kor/food/3440532",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "선릉매운트럭떡볶이",
+        "source": "https://www.ktriptips.com/kor/food/2772171",
+        "address": "경기도 광명시 광명로 823 (광명동)",
+        "hours": "11:00~22:00 / 마지막 주문 21:00",
+        "closed_days": "매주 월요일",
+        "phone": "0507-1373-1771",
+        "updated": "2026-12-10",
+        "menu": "떡볶이",
+        "other": "순대 / 튀김 / 꼬마김밥 / 어묵 등",
+        "photo": {
+          "url": "images/trips/2772408_image2_1.JPG",
+          "caption": "선릉매운트럭떡볶이",
+          "alt": "선릉매운트럭떡볶이",
+          "credit": "한국관광공사 · 선릉매운트럭떡볶이",
+          "source": "https://www.ktriptips.com/kor/food/2772171",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "서원안동국시",
+        "source": "https://www.ktriptips.com/kor/food/2848403",
+        "address": "경기도 광명시 가학로85번길 44 (가학동)",
+        "hours": "11:00~20:00 / 준비시간 16:00~17:00 / 마지막 주문 19:30",
+        "closed_days": "매주 월요일",
+        "phone": "02-2611-1133",
+        "updated": "2026-11-26",
+        "menu": "안동국시",
+        "other": "비빔국시 / 소고기국밥 / 떡만두국 등",
+        "photo": {
+          "url": "images/trips/2848402_image2_1.jpeg",
+          "caption": "서원안동국시",
+          "alt": "서원안동국시",
+          "credit": "한국관광공사 · 서원안동국시",
+          "source": "https://www.ktriptips.com/kor/food/2848403",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ]
+  },
+  {
+    "hero_photo": {
+      "url": "images/trips/4119296_image2_1.jpg",
+      "caption": "상동호수공원",
+      "alt": "상동호수공원",
+      "credit": "한국관광공사 · 상동호수공원",
+      "source": "https://www.ktriptips.com/kor/tourspot/756618",
+      "license": "공공누리 제1유형",
+      "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+      "note": "한국관광공사 관광정보에 등록된 사진입니다."
+    },
+    "places": [
+      {
+        "name": "한국만화박물관",
+        "source": "https://www.ktriptips.com/kor/tourspot/2470347",
+        "address": "경기도 부천시 원미구 길주로 1 (상동)",
+        "hours": "10:00~18:00 (입장 마감 17:00)",
+        "closed_days": "매주 월요일 / 1월 1일 / 설·추석 연휴",
+        "phone": "032-310-3090~1",
+        "updated": "2026-12-18",
+        "parking": "가능요금 (무료)",
+        "photo": {
+          "url": "images/trips/4119291_image2_1.jpg",
+          "caption": "한국만화박물관",
+          "alt": "한국만화박물관",
+          "credit": "한국관광공사 · 한국만화박물관",
+          "source": "https://www.ktriptips.com/kor/tourspot/2470347",
+          "license": "공공누리 제1유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "상동호수공원",
+        "source": "https://www.ktriptips.com/kor/tourspot/756618",
+        "address": "경기도 부천시 원미구 길주로 16 (상동)",
+        "hours": "상시 개방",
+        "closed_days": "연중무휴",
+        "phone": "032-324-2019",
+        "updated": "2026-12-18",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/760068_image2_1.jpg",
+          "caption": "상동호수공원",
+          "alt": "상동호수공원",
+          "credit": "한국관광공사 · 상동호수공원",
+          "source": "https://www.ktriptips.com/kor/tourspot/756618",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "부천호수식물원 수피아",
+        "source": "https://www.ktriptips.com/kor/tourspot/3075271",
+        "address": "경기도 부천시 조마루로 15 (상동)",
+        "hours": "하절기(3월~11월) 10:00~18:00 / 동절기(12월~2월) 10:00~17:00",
+        "closed_days": "매주 월요일 (단, 월요일이 법정공휴일일 경우 다음 평일에 휴무) / 1월 1일 / 설·추석 당일",
+        "phone": "032-327-5777",
+        "updated": "2026-12-18",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/3075222_image2_1.jpg",
+          "caption": "부천호수식물원 수피아",
+          "alt": "부천호수식물원 수피아",
+          "credit": "한국관광공사 · 부천호수식물원 수피아",
+          "source": "https://www.ktriptips.com/kor/tourspot/3075271",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ],
+    "meals": [
+      {
+        "name": "외길수산 상동점",
+        "source": "https://www.ktriptips.com/kor/food/2742243",
+        "address": "경기도 부천시 원미구 길주로77번길 19-45 (상동)",
+        "hours": "10:00~22:00",
+        "closed_days": "매주 일요일",
+        "phone": "0507-1412-4588",
+        "updated": "2026-12-15",
+        "menu": "광어",
+        "other": "도다리 / 매운탕 / 육회 등",
+        "photo": {
+          "url": "images/trips/2742385_image2_1.jpg",
+          "caption": "외길수산 상동점",
+          "alt": "외길수산 상동점",
+          "credit": "한국관광공사 · 외길수산 상동점",
+          "source": "https://www.ktriptips.com/kor/food/2742243",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "백세장어마을",
+        "source": "https://www.ktriptips.com/kor/food/2848384",
+        "address": "경기도 부천시 원미구 조마루로 2 (상동)",
+        "hours": "11:30~21:30 / 준비시간 15:30~16:30 / 마지막 주문 15:00, 21:00",
+        "closed_days": "설·추석 당일",
+        "phone": "0507-1303-3994",
+        "updated": "2026-11-26",
+        "menu": "장어구이",
+        "other": "들깨장어탕 / 잔치국수 / 양념게장 등",
+        "photo": {
+          "url": "images/trips/2848380_image2_1.jpg",
+          "caption": "백세장어마을",
+          "alt": "백세장어마을",
+          "credit": "한국관광공사 · 백세장어마을",
+          "source": "https://www.ktriptips.com/kor/food/2848384",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "수타원",
+        "source": "https://www.ktriptips.com/kor/food/2848378",
+        "address": "경기도 부천시 원미구 길주로 630 (춘의동)",
+        "hours": "10:30~21:00",
+        "closed_days": "연중무휴",
+        "phone": "032-673-7444",
+        "updated": "2026-11-26",
+        "menu": "짜장면",
+        "other": "짬뽕 / 삼선볶음밥 / 해물쟁반짜장 등",
+        "photo": {
+          "url": "images/trips/2848377_image2_1.jpg",
+          "caption": "수타원",
+          "alt": "수타원",
+          "credit": "한국관광공사 · 수타원",
+          "source": "https://www.ktriptips.com/kor/food/2848378",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ]
+  },
+  {
+    "hero_photo": {
+      "url": "images/trips/2370960_image2_1.JPG",
+      "caption": "신구대학교식물원",
+      "alt": "신구대학교식물원",
+      "credit": "한국관광공사 · 신구대학교식물원",
+      "source": "https://www.ktriptips.com/kor/tourspot/128167",
+      "license": "공공누리 제3유형",
+      "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+      "note": "한국관광공사 관광정보에 등록된 사진입니다."
+    },
+    "places": [
+      {
+        "name": "판교박물관",
+        "source": "https://www.ktriptips.com/kor/culture/2371204",
+        "address": "경기도 성남시 분당구 판교로 191 (판교동)",
+        "hours": "09:00~18:00 (입장 마감 17:30)",
+        "closed_days": "매주 월요일 / 공휴일",
+        "phone": "031-729-1792~4",
+        "updated": "2026-12-18",
+        "parking": "",
+        "photo": {
+          "url": "images/trips/3053407_image2_1.jpg",
+          "caption": "판교박물관",
+          "alt": "판교박물관",
+          "credit": "한국관광공사 · 판교박물관",
+          "source": "https://www.ktriptips.com/kor/culture/2371204",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "율동공원",
+        "source": "https://www.ktriptips.com/kor/tourspot/128040",
+        "address": "경기도 성남시 분당구 문정로 72 (율동)",
+        "hours": "상시 개방",
+        "closed_days": "연중무휴",
+        "phone": "율동공원 관리사무소 031-729-4387",
+        "updated": "2026-12-22",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/750335_image2_1.jpg",
+          "caption": "율동공원",
+          "alt": "율동공원",
+          "credit": "한국관광공사 · 율동공원",
+          "source": "https://www.ktriptips.com/kor/tourspot/128040",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "신구대학교식물원",
+        "source": "https://www.ktriptips.com/kor/tourspot/128167",
+        "address": "경기도 성남시 수정구 적푸리로 9 (상적동)",
+        "hours": "09:00~18:00  ※ 폐장 1시간 전 입장 마감  ※ 계절에 따라 상이할 수 있음",
+        "closed_days": "매주 월요일※ 단, 월요일이 공휴일일 경우 익일 휴원",
+        "phone": "031-724-1600 단체 및 교육프로그램 예약 031-724-1602",
+        "updated": "2026-12-18",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/3020837_image2_1.jpg",
+          "caption": "신구대학교식물원",
+          "alt": "신구대학교식물원",
+          "credit": "한국관광공사 · 신구대학교식물원",
+          "source": "https://www.ktriptips.com/kor/tourspot/128167",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ],
+    "meals": [
+      {
+        "name": "본가광양불고기",
+        "source": "https://www.ktriptips.com/kor/food/2844492",
+        "address": "경기도 성남시 분당구 판교로255번길 9-22 (삼평동)",
+        "hours": "[평일] 11:00~21:00 / 준비시간 15:00~17:00 / 마지막 주문 20:30 / [토요일] 11:00~20:30 / 준비시간 15:00~17:00 / 마지막 주문 20:00",
+        "closed_days": "매주 일요일",
+        "phone": "0507-1345-9066",
+        "updated": "2026-11-27",
+        "menu": "광양불고기",
+        "other": "양념갈비 / 숙성 생등심 / 갈비살 / 토시살 등",
+        "photo": {
+          "url": "images/trips/2844482_image2_1.jpg",
+          "caption": "본가광양불고기",
+          "alt": "본가광양불고기",
+          "credit": "한국관광공사 · 본가광양불고기",
+          "source": "https://www.ktriptips.com/kor/food/2844492",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "참다운정육식당",
+        "source": "https://www.ktriptips.com/kor/food/2760783",
+        "address": "경기도 성남시 분당구 판교로 182-7 (판교동)",
+        "hours": "매일 11:00~21:40 / 마지막 주문 21:10",
+        "closed_days": "연중무휴",
+        "phone": "031-8016-8880",
+        "updated": "2026-12-10",
+        "menu": "등심",
+        "other": "안심 / 채끝 / 육회 등",
+        "photo": {
+          "url": "images/trips/2760866_image2_1.jpg",
+          "caption": "참다운정육식당",
+          "alt": "참다운정육식당",
+          "credit": "한국관광공사 · 참다운정육식당",
+          "source": "https://www.ktriptips.com/kor/food/2760783",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "청계산담백미",
+        "source": "https://www.ktriptips.com/kor/food/2925378",
+        "address": "경기도 성남시 수정구 달래내로 22 (금토동)",
+        "hours": "11:00~21:30 / 마지막 주문 21:10",
+        "closed_days": "설·추석 연휴",
+        "phone": "031-707-0058",
+        "updated": "2026-09-22",
+        "menu": "한우모듬",
+        "other": "안창살스테이크 / 꽃등심 / 생등심 등",
+        "photo": {
+          "url": "images/trips/2925375_image2_1.jpg",
+          "caption": "청계산담백미",
+          "alt": "청계산담백미",
+          "credit": "한국관광공사 · 청계산담백미",
+          "source": "https://www.ktriptips.com/kor/food/2925378",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ]
+  },
+  {
+    "hero_photo": {
+      "url": "images/trips/3507287_image2_1.jpg",
+      "caption": "팔당물안개공원",
+      "alt": "팔당물안개공원",
+      "credit": "한국관광공사 · 팔당물안개공원",
+      "source": "https://www.ktriptips.com/kor/tourspot/2615477",
+      "license": "공공누리 제1유형",
+      "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+      "note": "한국관광공사 관광정보에 등록된 사진입니다."
+    },
+    "places": [
+      {
+        "name": "분원백자자료관",
+        "source": "https://www.ktriptips.com/kor/culture/130452",
+        "address": "경기도 광주시 남종면 산수로 1642-1",
+        "hours": "10:00~18:00 / 입장 마감 17:00",
+        "closed_days": "매주 월요일 / 1월 1일 / 설·추석 당일※ 단, 월요일이 공휴일인 경우 다음날 휴관",
+        "phone": "분원백자자료관 031-766-8465",
+        "updated": "2026-12-18",
+        "parking": "",
+        "photo": {
+          "url": "images/trips/4123996_image2_1.jpg",
+          "caption": "분원백자자료관",
+          "alt": "분원백자자료관",
+          "credit": "한국관광공사 · 분원백자자료관",
+          "source": "https://www.ktriptips.com/kor/culture/130452",
+          "license": "공공누리 제1유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "팔당물안개공원",
+        "source": "https://www.ktriptips.com/kor/tourspot/2615477",
+        "address": "경기도 광주시 남종면 귀여리",
+        "hours": "[하절기(3월~10월)] 05:00~20:00 [동절기(11월~2월)] 07:00~18:00",
+        "closed_days": "연중무휴",
+        "phone": "광주시청 문화관광과 031-760-2634",
+        "updated": "2026-03-11",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/3507294_image2_1.jpg",
+          "caption": "팔당물안개공원",
+          "alt": "팔당물안개공원",
+          "credit": "한국관광공사 · 팔당물안개공원",
+          "source": "https://www.ktriptips.com/kor/tourspot/2615477",
+          "license": "공공누리 제1유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "경안천 습지생태공원",
+        "source": "https://www.ktriptips.com/kor/tourspot/630741",
+        "address": "경기도 광주시 퇴촌면 정지리 447",
+        "hours": "하절기(3월~10월) 05:00~20:00 / 동절기(11월~2월) 07:00~18:00",
+        "closed_days": "연중무휴",
+        "phone": "광주시청 031-762-1039",
+        "updated": "2026-12-18",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/3527208_image2_1.jpg",
+          "caption": "경안천 습지생태공원",
+          "alt": "경안천 습지생태공원",
+          "credit": "한국관광공사 · 경안천 습지생태공원",
+          "source": "https://www.ktriptips.com/kor/tourspot/630741",
+          "license": "공공누리 제1유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ],
+    "meals": [
+      {
+        "name": "엄지매운탕",
+        "source": "https://www.ktriptips.com/kor/food/2877245",
+        "address": "경기도 광주시 퇴촌면 천진암로 336",
+        "hours": "10:00~21:00 (마지막 주문 20:00)",
+        "closed_days": "연중무휴",
+        "phone": "031-767-5839",
+        "updated": "2026-11-06",
+        "menu": "메기매운탕",
+        "other": "잡고기매운탕",
+        "photo": {
+          "url": "images/trips/2877243_image2_1.jpg",
+          "caption": "엄지매운탕",
+          "alt": "엄지매운탕",
+          "credit": "한국관광공사 · 엄지매운탕",
+          "source": "https://www.ktriptips.com/kor/food/2877245",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "가람",
+        "source": "https://www.ktriptips.com/kor/food/2736710",
+        "address": "경기도 광주시 남종면 산수로 1633-20",
+        "hours": "11:00~20:00 / 마지막 주문 19:00",
+        "closed_days": "매주 목요일",
+        "phone": "0507-1321-7522",
+        "updated": "2026-12-15",
+        "menu": "가람 정식",
+        "other": "베이컨 토마토 파스타 / 아라비아따 파스타 / 라구 볼로네제 미트볼 파스타 등",
+        "photo": {
+          "url": "images/trips/2750671_image2_1.jpg",
+          "caption": "가람",
+          "alt": "가람",
+          "credit": "한국관광공사 · 가람",
+          "source": "https://www.ktriptips.com/kor/food/2736710",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "감나무집",
+        "source": "https://www.ktriptips.com/kor/food/133832",
+        "address": "경기도 남양주시 조안면 다산로747번길 45",
+        "hours": "11:00~20:00 (마지막 주문 19:30)",
+        "closed_days": "매주 월요일 (단, 공휴일이 월요일인 경우 정상 영업) / 설·추석 연휴",
+        "phone": "031-576-8263",
+        "updated": "2026-11-11",
+        "menu": "장어구이",
+        "other": "메기 매운탕 / 빠가매운탕 / 영양백숙 등",
+        "photo": {
+          "url": "images/trips/3107011_image2_1.JPG",
+          "caption": "감나무집",
+          "alt": "감나무집",
+          "credit": "한국관광공사 · 감나무집",
+          "source": "https://www.ktriptips.com/kor/food/133832",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ]
+  },
+  {
+    "hero_photo": {
+      "url": "images/trips/3559933_image2_1.jpg",
+      "caption": "용담저수지",
+      "alt": "용담저수지",
+      "credit": "한국관광공사 · 용담저수지",
+      "source": "https://www.ktriptips.com/kor/tourspot/2653122",
+      "license": "공공누리 제1유형",
+      "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+      "note": "한국관광공사 관광정보에 등록된 사진입니다."
+    },
+    "places": [
+      {
+        "name": "와우정사(용인)",
+        "source": "https://www.ktriptips.com/kor/tourspot/127675",
+        "address": "경기도 용인시 처인구 해곡로 25-15",
+        "hours": "06:00~18:00",
+        "closed_days": "연중무휴",
+        "phone": "031-332-2472",
+        "updated": "2026-12-18",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/4106429_image2_1.jpg",
+          "caption": "와우정사(용인)",
+          "alt": "와우정사(용인)",
+          "credit": "한국관광공사 · 와우정사(용인)",
+          "source": "https://www.ktriptips.com/kor/tourspot/127675",
+          "license": "공공누리 제1유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "용담저수지",
+        "source": "https://www.ktriptips.com/kor/tourspot/2653122",
+        "address": "경기도 용인시 처인구 원삼면 사암리",
+        "hours": "상시 개방",
+        "closed_days": "연중무휴",
+        "phone": "용인시 콜센터 1577-1122",
+        "updated": "2026-11-02",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/1939978_image2_1.jpg",
+          "caption": "용담저수지",
+          "alt": "용담저수지",
+          "credit": "한국관광공사 · 용담저수지",
+          "source": "https://www.ktriptips.com/kor/tourspot/2653122",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "한택식물원",
+        "source": "https://www.ktriptips.com/kor/tourspot/127823",
+        "address": "경기도 용인시 처인구 백암면 한택로 2",
+        "hours": "매표 시간 09:00~17:00",
+        "closed_days": "연중무휴",
+        "phone": "031-333-3558",
+        "updated": "2026-12-18",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/1589973_image2_1.jpg",
+          "caption": "한택식물원",
+          "alt": "한택식물원",
+          "credit": "한국관광공사 · 한택식물원",
+          "source": "https://www.ktriptips.com/kor/tourspot/127823",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ],
+    "meals": [
+      {
+        "name": "원삼메밀집",
+        "source": "https://www.ktriptips.com/kor/food/2756785",
+        "address": "경기도 용인시 처인구 원삼면 죽양대로 1631",
+        "hours": "10:30~15:00",
+        "closed_days": "매주 월요일",
+        "phone": "0507-1497-0109",
+        "updated": "2026-12-04",
+        "menu": "비빔막국수",
+        "other": "동치미막국수 / 수육 / 메밀왕만두 등",
+        "photo": {
+          "url": "images/trips/2786977_image2_1.png",
+          "caption": "원삼메밀집",
+          "alt": "원삼메밀집",
+          "credit": "한국관광공사 · 원삼메밀집",
+          "source": "https://www.ktriptips.com/kor/food/2756785",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "사암오리구이",
+        "source": "https://www.ktriptips.com/kor/food/2749620",
+        "address": "경기도 용인시 처인구 원삼면 원양로 250-4",
+        "hours": "월요일 11:30~15:00 / 마지막 주문 13:30 / 수요일~금요일 11:30~20:00 / 토요일~일요일 11:00~20:00 / 준비시간 15:00~16:30 / 마지막 주문 18:30",
+        "closed_days": "매주 화요일",
+        "phone": "031-332-8261",
+        "updated": "2026-12-01",
+        "menu": "유황생오리구이",
+        "other": "유황생양념오리 / 냉면 / 날치알볶음밥 등",
+        "photo": {
+          "url": "images/trips/2749610_image2_1.jpg",
+          "caption": "사암오리구이",
+          "alt": "사암오리구이",
+          "credit": "한국관광공사 · 사암오리구이",
+          "source": "https://www.ktriptips.com/kor/food/2749620",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "신촌댁",
+        "source": "https://www.ktriptips.com/kor/food/135515",
+        "address": "경기도 용인시 처인구 원삼면 죽양대로 1774",
+        "hours": "05:00~21:00",
+        "closed_days": "연중무휴",
+        "phone": "031-339-3737",
+        "updated": "2026-12-29",
+        "menu": "설렁탕",
+        "other": "육개장 / 갈비탕 / 오겹살 등",
+        "photo": {
+          "url": "images/trips/1790769_image2_1.jpg",
+          "caption": "신촌댁",
+          "alt": "신촌댁",
+          "credit": "한국관광공사 · 신촌댁",
+          "source": "https://www.ktriptips.com/kor/food/135515",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ]
+  },
+  {
+    "hero_photo": {
+      "url": "images/trips/1593648_image2_1.jpg",
+      "caption": "용주사(화성)",
+      "alt": "용주사(화성)",
+      "credit": "한국관광공사 · 용주사(화성)",
+      "source": "https://www.ktriptips.com/kor/tourspot/125531",
+      "license": "공공누리 제3유형",
+      "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+      "note": "한국관광공사 관광정보에 등록된 사진입니다."
+    },
+    "places": [
+      {
+        "name": "화성 융건릉",
+        "source": "https://www.ktriptips.com/kor/tourspot/3456908",
+        "address": "경기도 화성시 효행로481번길 21 (안녕동)",
+        "hours": "화~일 09:00~18:00",
+        "closed_days": "매주 월요일 휴무",
+        "phone": "031-222-0142",
+        "updated": "2026-12-18",
+        "parking": "",
+        "photo": {
+          "url": "images/trips/3456430_image2_1.JPG",
+          "caption": "화성 융건릉",
+          "alt": "화성 융건릉",
+          "credit": "한국관광공사 · 화성 융건릉",
+          "source": "https://www.ktriptips.com/kor/tourspot/3456908",
+          "license": "공공누리 제1유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "용주사(화성)",
+        "source": "https://www.ktriptips.com/kor/tourspot/125531",
+        "address": "경기도 화성시 병점구 용주로 136 (송산동)",
+        "hours": "상시 개방",
+        "closed_days": "연중무휴",
+        "phone": "031-234-0040",
+        "updated": "2026-12-18",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/4080993_image2_1.jpg",
+          "caption": "용주사(화성)",
+          "alt": "용주사(화성)",
+          "credit": "한국관광공사 · 용주사(화성)",
+          "source": "https://www.ktriptips.com/kor/tourspot/125531",
+          "license": "공공누리 제1유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "동탄호수공원",
+        "source": "https://www.ktriptips.com/kor/tourspot/2654624",
+        "address": "경기도 화성시 동탄구 동탄대로8길 6 (산척동)",
+        "hours": "상시 개방",
+        "closed_days": "매주 월,화 시설물 점검으로 미운영",
+        "phone": "화성시 공원관리과 031-5189-6232, 6632",
+        "updated": "2026-12-18",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/3058413_image2_1.jpg",
+          "caption": "동탄호수공원",
+          "alt": "동탄호수공원",
+          "credit": "한국관광공사 · 동탄호수공원",
+          "source": "https://www.ktriptips.com/kor/tourspot/2654624",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ],
+    "meals": [
+      {
+        "name": "해장촌",
+        "source": "https://www.ktriptips.com/kor/food/2741027",
+        "address": "경기도 화성시 병점구 효행로 509 (안녕동)",
+        "hours": "04:30~20:00",
+        "closed_days": "매주 수요일 (단, 수요일이 공휴일이면 정상 영업)",
+        "phone": "031-223-2922",
+        "updated": "2026-12-01",
+        "menu": "갈비선지 해장국",
+        "other": "뼈해장국 / 곱창해장국 / 감자탕 등",
+        "photo": {
+          "url": "images/trips/2775248_image2_1.jpg",
+          "caption": "해장촌",
+          "alt": "해장촌",
+          "credit": "한국관광공사 · 해장촌",
+          "source": "https://www.ktriptips.com/kor/food/2741027",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "안녕불백",
+        "source": "https://www.ktriptips.com/kor/food/2741019",
+        "address": "경기도 화성시 병점구 세자로 483-4 (안녕동) (안녕동)",
+        "hours": "10:00~20:30 (20:00 라스트 오더)",
+        "closed_days": "연중무휴",
+        "phone": "031-221-8811",
+        "updated": "2026-11-25",
+        "menu": "김치불백",
+        "other": "부대불백 / 냉면불백 / 참숯석쇠불고기 / 냉면 단품 / 계란말이 등",
+        "photo": {
+          "url": "images/trips/2775439_image2_1.jpg",
+          "caption": "안녕불백",
+          "alt": "안녕불백",
+          "credit": "한국관광공사 · 안녕불백",
+          "source": "https://www.ktriptips.com/kor/food/2741019",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "상황진삼계탕",
+        "source": "https://www.ktriptips.com/kor/food/2902714",
+        "address": "경기도 화성시 병점구 세자로 483-6 (안녕동)",
+        "hours": "09:00~21:00",
+        "closed_days": "매주 월요일",
+        "phone": "031-221-2452",
+        "updated": "2026-11-25",
+        "menu": "상황버섯 삼계탕",
+        "other": "상황버섯 반계탕 / 모둠순대",
+        "photo": {
+          "url": "images/trips/2902437_image2_1.jpg",
+          "caption": "상황진삼계탕",
+          "alt": "상황진삼계탕",
+          "credit": "한국관광공사 · 상황진삼계탕",
+          "source": "https://www.ktriptips.com/kor/food/2902714",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ]
+  },
+  {
+    "hero_photo": {
+      "url": "images/trips/4122134_image2_1.jpg",
+      "caption": "화랑유원지",
+      "alt": "화랑유원지",
+      "credit": "한국관광공사 · 화랑유원지",
+      "source": "https://www.ktriptips.com/kor/tourspot/2615489",
+      "license": "공공누리 제1유형",
+      "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+      "note": "한국관광공사 관광정보에 등록된 사진입니다."
+    },
+    "places": [
+      {
+        "name": "경기도미술관",
+        "source": "https://www.ktriptips.com/kor/culture/631278",
+        "address": "경기도 안산시 단원구 동산로 268 (초지동)",
+        "hours": "10:00~18:00 (입장 마감 17:00)",
+        "closed_days": "매주 월요일 / 1월 1일 / 설·추석 당일",
+        "phone": "031-481-7000",
+        "updated": "2026-12-18",
+        "parking": "",
+        "photo": {
+          "url": "images/trips/3020536_image2_1.jpg",
+          "caption": "경기도미술관",
+          "alt": "경기도미술관",
+          "credit": "한국관광공사 · 경기도미술관",
+          "source": "https://www.ktriptips.com/kor/culture/631278",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "화랑유원지",
+        "source": "https://www.ktriptips.com/kor/tourspot/2615489",
+        "address": "경기도 안산시 단원구 동산로 270 (초지동)",
+        "hours": "상시 개방",
+        "closed_days": "연중무휴",
+        "phone": "031-487-7780",
+        "updated": "2026-12-18",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/4122138_image2_1.jpg",
+          "caption": "화랑유원지",
+          "alt": "화랑유원지",
+          "credit": "한국관광공사 · 화랑유원지",
+          "source": "https://www.ktriptips.com/kor/tourspot/2615489",
+          "license": "공공누리 제1유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "안산갈대습지공원",
+        "source": "https://www.ktriptips.com/kor/tourspot/128066",
+        "address": "경기도 안산시 상록구 갈대습지로 76 (사동)",
+        "hours": "하절기(3월~10월) 10:00~18:00 / 동절기(11월~2월) 10:00~16:30 / 바람소리길 06:00~22:00",
+        "closed_days": "매주 월요일",
+        "phone": "031-599-9400",
+        "updated": "2026-12-18",
+        "parking": "가능요금 (무료)",
+        "photo": {
+          "url": "images/trips/1589662_image2_1.jpg",
+          "caption": "안산갈대습지공원",
+          "alt": "안산갈대습지공원",
+          "credit": "한국관광공사 · 안산갈대습지공원",
+          "source": "https://www.ktriptips.com/kor/tourspot/128066",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ],
+    "meals": [
+      {
+        "name": "일식어화",
+        "source": "https://www.ktriptips.com/kor/food/2904720",
+        "address": "경기도 안산시 단원구 광덕대로 206 (고잔동)",
+        "hours": "11:30~22:00 / 준비시간 14:00~16:00 / 마지막 주문 21:00",
+        "closed_days": "매주 일요일 / 설·추석 당일",
+        "phone": "031-402-2271",
+        "updated": "2026-05-27",
+        "menu": "스페셜 사시미",
+        "other": "시그니쳐 / 오마카세 / 황제 물회 등",
+        "photo": {
+          "url": "images/trips/2904701_image2_1.JPG",
+          "caption": "일식어화",
+          "alt": "일식어화",
+          "credit": "한국관광공사 · 일식어화",
+          "source": "https://www.ktriptips.com/kor/food/2904720",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "김제한우",
+        "source": "https://www.ktriptips.com/kor/food/2761196",
+        "address": "경기도 안산시 단원구 광덕서로 48 (고잔동)",
+        "hours": "11:00~23:00 / 준비시간 15:00~16:00",
+        "closed_days": "연중무휴",
+        "phone": "0507-1379-2188",
+        "updated": "2026-12-01",
+        "menu": "한우한마리",
+        "other": "한우특수모듬 / 한우꽃등심 / 한우살치살 / 한우주물럭 등",
+        "photo": {
+          "url": "images/trips/2761193_image2_1.jpeg",
+          "caption": "김제한우",
+          "alt": "김제한우",
+          "credit": "한국관광공사 · 김제한우",
+          "source": "https://www.ktriptips.com/kor/food/2761196",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "해주옥",
+        "source": "https://www.ktriptips.com/kor/food/4234398",
+        "address": "경기도 안산시 단원구 중앙대로 362 (신길동) 1층",
+        "hours": "11:00~22:00 (마지막 주문 20:50)",
+        "closed_days": "연중무휴※ 명절은 전화 문의 요망",
+        "phone": "0507-1490-3989",
+        "updated": "2026-12-10",
+        "menu": "5가지 풀코스 메밀샤브칼국수",
+        "other": "갓삶은황기수육+메밀샤브칼국수 / 돌판 오징어 볶음 / 통영 굴보쌈 등",
+        "photo": {
+          "url": "images/trips/4234399_image2_1.jpg",
+          "caption": "해주옥",
+          "alt": "해주옥",
+          "credit": "한국관광공사 · 해주옥",
+          "source": "https://www.ktriptips.com/kor/food/4234398",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ]
+  },
+  {
+    "hero_photo": {
+      "url": "images/trips/2653984_image2_1.jpg",
+      "caption": "안성팜랜드",
+      "alt": "안성팜랜드",
+      "credit": "한국관광공사 · 안성팜랜드",
+      "source": "https://www.ktriptips.com/kor/tourspot/2463653",
+      "license": "공공누리 제3유형",
+      "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+      "note": "한국관광공사 관광정보에 등록된 사진입니다."
+    },
+    "places": [
+      {
+        "name": "안성맞춤박물관",
+        "source": "https://www.ktriptips.com/kor/culture/130440",
+        "address": "경기도 안성시 대덕면 서동대로 4726-15",
+        "hours": "09:00~18:00 (입장 마감 17:00)",
+        "closed_days": "매주 월요일(단, 월요일이 공휴일인 경우 익일 휴관) / 1월 1일 / 설·추석 당일",
+        "phone": "031-676-4352",
+        "updated": "2026-12-24",
+        "parking": "",
+        "photo": {
+          "url": "images/trips/2996017_image2_1.jpg",
+          "caption": "안성맞춤박물관",
+          "alt": "안성맞춤박물관",
+          "credit": "한국관광공사 · 안성맞춤박물관",
+          "source": "https://www.ktriptips.com/kor/culture/130440",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "안성팜랜드",
+        "source": "https://www.ktriptips.com/kor/tourspot/2463653",
+        "address": "경기도 안성시 공도읍 대신두길 28",
+        "hours": "평일 10:00~18:00 - 주말/공휴일 09:30~18:00",
+        "closed_days": "설날",
+        "phone": "031-8053-7979",
+        "updated": "2026-12-18",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/4056644_image2_1.jpg",
+          "caption": "안성팜랜드",
+          "alt": "안성팜랜드",
+          "credit": "한국관광공사 · 안성팜랜드",
+          "source": "https://www.ktriptips.com/kor/tourspot/2463653",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "미리내 성지",
+        "source": "https://www.ktriptips.com/kor/tourspot/127556",
+        "address": "경기도 안성시 양성면 미리내성지로 420",
+        "hours": "09:00~17:00 (휴게 시간 12:00~13:00) [평일미사] 화요일~토요일 11:30 [주일미사] 11:00, 14:00  ※ 특별미사 등 자세한 사항은 홈페이지 참조",
+        "closed_days": "매주 월요일",
+        "phone": "031-674-1256",
+        "updated": "2026-12-24",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/486103_image2_1.jpg",
+          "caption": "미리내 성지",
+          "alt": "미리내 성지",
+          "credit": "한국관광공사 · 미리내 성지",
+          "source": "https://www.ktriptips.com/kor/tourspot/127556",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ],
+    "meals": [
+      {
+        "name": "아메리카나 안성점",
+        "source": "https://www.ktriptips.com/kor/food/2836892",
+        "address": "경기도 안성시 공도읍 정봉길 49",
+        "hours": "평일 11:30~21:00(마지막 주문 20:40) / 주말 11:30~20:00(마지막 주문 19:40)",
+        "closed_days": "연중무휴",
+        "phone": "031-655-5057",
+        "updated": "2026-12-02",
+        "menu": "양키치즈버거",
+        "other": "리얼 더블베이컨 치즈버거 / 클래식아메리칸피자 / 후라이드치킨 등",
+        "photo": {
+          "url": "images/trips/2836889_image2_1.jpg",
+          "caption": "아메리카나 안성점",
+          "alt": "아메리카나 안성점",
+          "credit": "한국관광공사 · 아메리카나 안성점",
+          "source": "https://www.ktriptips.com/kor/food/2836892",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "중앙가든",
+        "source": "https://www.ktriptips.com/kor/food/135046",
+        "address": "경기도 안성시 공도읍 서동대로 4557",
+        "hours": "11:00~22:00",
+        "closed_days": "연중무휴",
+        "phone": "0507-1416-9144",
+        "updated": "2026-12-29",
+        "menu": "한우생갈비",
+        "other": "돼지갈비 / 육회 / 불고기 / 갈비탕 / 냉면 외",
+        "photo": {
+          "url": "images/trips/1789537_image2_1.jpg",
+          "caption": "중앙가든",
+          "alt": "중앙가든",
+          "credit": "한국관광공사 · 중앙가든",
+          "source": "https://www.ktriptips.com/kor/food/135046",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "진희네생선구이",
+        "source": "https://www.ktriptips.com/kor/food/2851445",
+        "address": "경기도 안성시 공도읍 서동대로 4545",
+        "hours": "11:00~20:00 ※ 재료 소진 시 조기 마감",
+        "closed_days": "매주 토요일",
+        "phone": "031-657-5595",
+        "updated": "2026-08-04",
+        "menu": "고등어구이",
+        "other": "가자미구이 / 열기구이 / 이면수구이 / 모듬구이 / 동태탕 등",
+        "photo": {
+          "url": "images/trips/3567973_image2_1.jpg",
+          "caption": "진희네생선구이",
+          "alt": "진희네생선구이",
+          "credit": "한국관광공사 · 진희네생선구이",
+          "source": "https://www.ktriptips.com/kor/food/2851445",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ]
+  },
+  {
+    "hero_photo": {
+      "url": "images/trips/4295993_image2_1.jpg",
+      "caption": "아산만방조제",
+      "alt": "아산만방조제",
+      "credit": "한국관광공사 · 아산만방조제",
+      "source": "https://www.ktriptips.com/kor/tourspot/2606913",
+      "license": "공공누리 제1유형",
+      "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+      "note": "한국관광공사 관광정보에 등록된 사진입니다."
+    },
+    "places": [
+      {
+        "name": "평택호관광단지",
+        "source": "https://www.ktriptips.com/kor/tourspot/127562",
+        "address": "경기도 평택시 현덕면 평택호길 159",
+        "hours": "상시 개방",
+        "closed_days": "연중무휴",
+        "phone": "031-8024-8687",
+        "updated": "2026-12-18",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/2482995_image2_1.jpg",
+          "caption": "평택호관광단지",
+          "alt": "평택호관광단지",
+          "credit": "한국관광공사 · 평택호관광단지",
+          "source": "https://www.ktriptips.com/kor/tourspot/127562",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "평택호예술공원",
+        "source": "https://www.ktriptips.com/kor/tourspot/2741612",
+        "address": "경기도 평택시 현덕면 권관리 315-2",
+        "hours": "상시 개방",
+        "closed_days": "연중무휴",
+        "phone": "031-8024-8687",
+        "updated": "2026-12-18",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/3096782_image2_1.jpg",
+          "caption": "평택호예술공원",
+          "alt": "평택호예술공원",
+          "credit": "한국관광공사 · 평택호예술공원",
+          "source": "https://www.ktriptips.com/kor/tourspot/2741612",
+          "license": "공공누리 제1유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "아산만방조제",
+        "source": "https://www.ktriptips.com/kor/tourspot/2606913",
+        "address": "충청남도 아산시 인주면 공세리",
+        "hours": "상시 개방",
+        "closed_days": "연중무휴",
+        "phone": "아산시관광안내소 041-540-2517",
+        "updated": "2026-12-30",
+        "parking": "불가능",
+        "photo": {
+          "url": "images/trips/2726232_image2_1.jpg",
+          "caption": "아산만방조제",
+          "alt": "아산만방조제",
+          "credit": "한국관광공사 · 아산만방조제",
+          "source": "https://www.ktriptips.com/kor/tourspot/2606913",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ],
+    "meals": [
+      {
+        "name": "백두수산",
+        "source": "https://www.ktriptips.com/kor/food/2854137",
+        "address": "경기도 평택시 오성면 강변로 409",
+        "hours": "08:00~21:00 (마지막 주문 20:30)",
+        "closed_days": "연중무휴",
+        "phone": "",
+        "updated": "2026-11-24",
+        "menu": "국내산 장어",
+        "other": "국내산 장어 탕수육 / 장어탕 / 눈꽃살 구이세트 등",
+        "photo": {
+          "url": "images/trips/2854129_image2_1.jpg",
+          "caption": "백두수산",
+          "alt": "백두수산",
+          "credit": "한국관광공사 · 백두수산",
+          "source": "https://www.ktriptips.com/kor/food/2854137",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "이화식당",
+        "source": "https://www.ktriptips.com/kor/food/2858417",
+        "address": "충청남도 아산시 영인면 신현로23번길 62",
+        "hours": "05:20~20:00 (마지막 주문 19:00)",
+        "closed_days": "매주 월요일",
+        "phone": "0507-1355-3587",
+        "updated": "2026-10-30",
+        "menu": "능이백숙(닭/오리)",
+        "other": "묵은지찜닭 / 엄나무백숙(닭/오리) / 흑염소전골 등",
+        "photo": {
+          "url": "images/trips/2858411_image2_1.jpg",
+          "caption": "이화식당",
+          "alt": "이화식당",
+          "credit": "한국관광공사 · 이화식당",
+          "source": "https://www.ktriptips.com/kor/food/2858417",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "영인산마루",
+        "source": "https://www.ktriptips.com/kor/food/2734923",
+        "address": "충청남도 아산시 영인면 아산온천로 16-8",
+        "hours": "10:00~20:30 / 준비시간 15:30~16:30 - 마지막 주문 20:00",
+        "closed_days": "매주 월요일 (단, 월요일이 공휴일인 경우 정상영업)",
+        "phone": "0507-1304-4778",
+        "updated": "2026-12-04",
+        "menu": "우렁쌈밥정식",
+        "other": "우렁쌈밥 / 어린이돈까스 / 연잎냉면 등",
+        "photo": {
+          "url": "images/trips/2735027_image2_1.jpg",
+          "caption": "영인산마루",
+          "alt": "영인산마루",
+          "credit": "한국관광공사 · 영인산마루",
+          "source": "https://www.ktriptips.com/kor/food/2734923",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ]
+  },
+  {
+    "hero_photo": {
+      "url": "images/trips/2524330_image2_1.jpg",
+      "caption": "연꽃테마파크",
+      "alt": "연꽃테마파크",
+      "credit": "한국관광공사 · 연꽃테마파크",
+      "source": "https://www.ktriptips.com/kor/tourspot/710258",
+      "license": "공공누리 제3유형",
+      "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+      "note": "한국관광공사 관광정보에 등록된 사진입니다."
+    },
+    "places": [
+      {
+        "name": "연꽃테마파크",
+        "source": "https://www.ktriptips.com/kor/tourspot/710258",
+        "address": "경기도 시흥시 관곡지로 139 (하중동)",
+        "hours": "상시 개방",
+        "closed_days": "연중무휴",
+        "phone": "시흥시 관광과 031-310-2907",
+        "updated": "2026-12-18",
+        "parking": "불가능",
+        "photo": {
+          "url": "images/trips/3558695_image2_1.jpg",
+          "caption": "연꽃테마파크",
+          "alt": "연꽃테마파크",
+          "credit": "한국관광공사 · 연꽃테마파크",
+          "source": "https://www.ktriptips.com/kor/tourspot/710258",
+          "license": "공공누리 제1유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "관곡지",
+        "source": "https://www.ktriptips.com/kor/tourspot/756629",
+        "address": "경기도 시흥시 하중동 208",
+        "hours": "09:00~17:00",
+        "closed_days": "매주 월요일",
+        "phone": "시흥시청 농업기술과 031-310-6222",
+        "updated": "2026-06-18",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/3553772_image2_1.jpg",
+          "caption": "관곡지",
+          "alt": "관곡지",
+          "credit": "한국관광공사 · 관곡지",
+          "source": "https://www.ktriptips.com/kor/tourspot/756629",
+          "license": "공공누리 제1유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "은계호수공원",
+        "source": "https://www.ktriptips.com/kor/tourspot/2751564",
+        "address": "경기도 시흥시 은계중앙로 220 (은행동)",
+        "hours": "상시 개방",
+        "closed_days": "연중무휴",
+        "phone": "시흥시 공원관리과 031-310-3893",
+        "updated": "2026-12-18",
+        "parking": "",
+        "photo": {
+          "url": "images/trips/2762630_image2_1.jpg",
+          "caption": "은계호수공원",
+          "alt": "은계호수공원",
+          "credit": "한국관광공사 · 은계호수공원",
+          "source": "https://www.ktriptips.com/kor/tourspot/2751564",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ],
+    "meals": [
+      {
+        "name": "발해짬뽕 본점",
+        "source": "https://www.ktriptips.com/kor/food/2845831",
+        "address": "경기도 시흥시 은계로338번길 30 (대야동)",
+        "hours": "[화요일~토요일] 11:00~20:00(마지막 주문 19:40) / [일요일] 10:00~16:00(마지막 주문 15:40)",
+        "closed_days": "매주 월요일",
+        "phone": "031-504-1223",
+        "updated": "2026-12-07",
+        "menu": "탕수육",
+        "other": "차돌짬뽕 / 짜장면 / 볶음밥 / 군만두 등",
+        "photo": {
+          "url": "images/trips/2845823_image2_1.JPG",
+          "caption": "발해짬뽕 본점",
+          "alt": "발해짬뽕 본점",
+          "credit": "한국관광공사 · 발해짬뽕 본점",
+          "source": "https://www.ktriptips.com/kor/food/2845831",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "100년 장어촌",
+        "source": "https://www.ktriptips.com/kor/food/2838222",
+        "address": "경기도 시흥시 계수로 70 (계수동)",
+        "hours": "10:00~22:00 (마지막 주문 21:00)",
+        "closed_days": "연중무휴",
+        "phone": "0507-1490-0361",
+        "updated": "2026-12-02",
+        "menu": "100년토종숯불장어",
+        "other": "100년 장수탕 / 우렁 된장찌개 / 얼큰 민물새우탕 / 잔치국수 등",
+        "photo": {
+          "url": "images/trips/2838214_image2_1.jpeg",
+          "caption": "100년 장어촌",
+          "alt": "100년 장어촌",
+          "credit": "한국관광공사 · 100년 장어촌",
+          "source": "https://www.ktriptips.com/kor/food/2838222",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "용설리토종순대국",
+        "source": "https://www.ktriptips.com/kor/food/2751422",
+        "address": "경기도 시흥시 계수로 167 (계수동)",
+        "hours": "08:00~20:30",
+        "closed_days": "연중무휴",
+        "phone": "031-404-1257",
+        "updated": "2026-12-14",
+        "menu": "순대국",
+        "other": "토종순대 / 찰순대 / 모듬순대 등",
+        "photo": {
+          "url": "images/trips/2763275_image2_1.jpg",
+          "caption": "용설리토종순대국",
+          "alt": "용설리토종순대국",
+          "credit": "한국관광공사 · 용설리토종순대국",
+          "source": "https://www.ktriptips.com/kor/food/2751422",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ]
+  },
+  {
+    "hero_photo": {
+      "url": "images/trips/4147673_image2_1.jpg",
+      "caption": "테르메덴",
+      "alt": "테르메덴",
+      "credit": "한국관광공사 · 테르메덴",
+      "source": "https://www.ktriptips.com/kor/tourspot/128870",
+      "license": "공공누리 제1유형",
+      "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+      "note": "한국관광공사 관광정보에 등록된 사진입니다."
+    },
+    "places": [
+      {
+        "name": "이천농업테마공원",
+        "source": "https://www.ktriptips.com/kor/tourspot/2763788",
+        "address": "경기도 이천시 모가면 공원로 48",
+        "hours": "하절기(4월~10월) 09:30~18:30 / 동절기(11월~3월) 09:30~17:00",
+        "closed_days": "숙박 시설 및 체험시설 - 매주 화요일 (성수기 7~8월 제외)",
+        "phone": "공원 031-632-6607 숙박 031-632-6430",
+        "updated": "2026-12-18",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/3559551_image2_1.jpg",
+          "caption": "이천농업테마공원",
+          "alt": "이천농업테마공원",
+          "credit": "한국관광공사 · 이천농업테마공원",
+          "source": "https://www.ktriptips.com/kor/tourspot/2763788",
+          "license": "공공누리 제1유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "테르메덴",
+        "source": "https://www.ktriptips.com/kor/tourspot/128870",
+        "address": "경기도 이천시 모가면 사실로 984",
+        "hours": "풀앤스파(실내) 09:00~17:00 / 풀앤스파(실외) 10:00~17:00 / 온천(찜질스파별도) 09:00~18:00 ※ 이용 시즌·기간에 따라 이용 시간 상이하므로 홈페이지 참조",
+        "closed_days": "매주 화요일, 수요일",
+        "phone": "풀＆스파 문의 031-645-2000 숙박 문의 031-645-2001",
+        "updated": "2026-11-06",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/3566475_image2_1.jpg",
+          "caption": "테르메덴",
+          "alt": "테르메덴",
+          "credit": "한국관광공사 · 테르메덴",
+          "source": "https://www.ktriptips.com/kor/tourspot/128870",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "덕평공룡수목원",
+        "source": "https://www.ktriptips.com/kor/tourspot/2514731",
+        "address": "경기도 이천시 마장면 작촌로 282",
+        "hours": "[하절기] 10:00~18:00 [동절기] 10:00~17:00",
+        "closed_days": "매주 화요일, 수요일 (단, 명절 및 공휴일은 정상 운영)",
+        "phone": "031-633-5029",
+        "updated": "2026-12-21",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/4172665_image2_1.jpg",
+          "caption": "덕평공룡수목원",
+          "alt": "덕평공룡수목원",
+          "credit": "한국관광공사 · 덕평공룡수목원",
+          "source": "https://www.ktriptips.com/kor/tourspot/2514731",
+          "license": "공공누리 제1유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ],
+    "meals": [
+      {
+        "name": "남이천막국수",
+        "source": "https://www.ktriptips.com/kor/food/2842240",
+        "address": "경기도 이천시 모가면 사실로 979-8",
+        "hours": "11:00~21:00",
+        "closed_days": "매주 화요일",
+        "phone": "0507-1342-9808",
+        "updated": "2026-12-02",
+        "menu": "물막국수",
+        "other": "비빔막국수 / 명태회막국수/ 편육 / 칼국수 등",
+        "photo": {
+          "url": "images/trips/2842232_image2_1.jpg",
+          "caption": "남이천막국수",
+          "alt": "남이천막국수",
+          "credit": "한국관광공사 · 남이천막국수",
+          "source": "https://www.ktriptips.com/kor/food/2842240",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "모가명품한우촌",
+        "source": "https://www.ktriptips.com/kor/food/2767810",
+        "address": "경기도 이천시 모가면 사실로1012번길 20-11",
+        "hours": "매일 11:00~21:00 / 준비시간 16:00~17:00 / 마지막 주문 20:30",
+        "closed_days": "연중무휴",
+        "phone": "031-631-6032",
+        "updated": "2026-12-04",
+        "menu": "한우특수모듬부위",
+        "other": "한우등심 / 한우불고기 / 생고기김치찌개 등",
+        "photo": {
+          "url": "images/trips/2767839_image2_1.jpg",
+          "caption": "모가명품한우촌",
+          "alt": "모가명품한우촌",
+          "credit": "한국관광공사 · 모가명품한우촌",
+          "source": "https://www.ktriptips.com/kor/food/2767810",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "유정이네통영굴밥",
+        "source": "https://www.ktriptips.com/kor/food/2843615",
+        "address": "경기도 용인시 처인구 양지면 중부대로 2656",
+        "hours": "10:00~20:00 / 준비시간 15:00~17:00 ※ 토요일~일요일 준비시간 없음",
+        "closed_days": "매주 월요일",
+        "phone": "031-333-0377",
+        "updated": "2026-11-30",
+        "menu": "통영굴밥",
+        "other": "굴정식 / 곤드레정식 / 간장게장정식 등",
+        "photo": {
+          "url": "images/trips/2843602_image2_1.jpg",
+          "caption": "유정이네통영굴밥",
+          "alt": "유정이네통영굴밥",
+          "credit": "한국관광공사 · 유정이네통영굴밥",
+          "source": "https://www.ktriptips.com/kor/food/2843615",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ]
+  },
+  {
+    "hero_photo": {
+      "url": "images/trips/3450021_image2_1.jpg",
+      "caption": "독립기념관",
+      "alt": "독립기념관",
+      "credit": "한국관광공사 · 독립기념관",
+      "source": "https://www.ktriptips.com/kor/culture/129790",
+      "license": "공공누리 제1유형",
+      "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+      "note": "한국관광공사 관광정보에 등록된 사진입니다."
+    },
+    "places": [
+      {
+        "name": "독립기념관",
+        "source": "https://www.ktriptips.com/kor/culture/129790",
+        "address": "충청남도 천안시 동남구 목천읍 독립기념관로 1",
+        "hours": "[하절기(3월~10월)] 09:30~18:00 (입장 마감 17:00) / [동절기(11월~2월)] 09:30~17:00 (입장 마감 16:00)",
+        "closed_days": "매주 월요일 (단, 월요일이 공휴일인 경우 개관)※ 상설전시관외 야외전시, 쉼터 등은 개방",
+        "phone": "041-560-0114",
+        "updated": "2026-12-18",
+        "parking": "",
+        "photo": {
+          "url": "images/trips/2601498_image2_1.jpg",
+          "caption": "독립기념관",
+          "alt": "독립기념관",
+          "credit": "한국관광공사 · 독립기념관",
+          "source": "https://www.ktriptips.com/kor/culture/129790",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "유관순열사기념관",
+        "source": "https://www.ktriptips.com/kor/culture/130495",
+        "address": "충청남도 천안시 동남구 병천면 유관순길 38",
+        "hours": "[하절기(3월~10월)]09:00~18:00 (입장 마감 17:30) / [동절기(11월~2월)]09:00~17:00 (입장 마감 16:30)",
+        "closed_days": "별도 확인",
+        "phone": "041-564-1223",
+        "updated": "2026-12-18",
+        "parking": "",
+        "photo": {
+          "url": "images/trips/3519610_image2_1.jpg",
+          "caption": "유관순열사기념관",
+          "alt": "유관순열사기념관",
+          "credit": "한국관광공사 · 유관순열사기념관",
+          "source": "https://www.ktriptips.com/kor/culture/130495",
+          "license": "공공누리 제1유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "각원사",
+        "source": "https://www.ktriptips.com/kor/tourspot/125885",
+        "address": "충청남도 천안시 동남구 각원사길 245 (안서동)",
+        "hours": "상시 개방",
+        "closed_days": "연중무휴",
+        "phone": "041-561-3545",
+        "updated": "2026-12-18",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/2648686_image2_1.jpg",
+          "caption": "각원사",
+          "alt": "각원사",
+          "credit": "한국관광공사 · 각원사",
+          "source": "https://www.ktriptips.com/kor/tourspot/125885",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ],
+    "meals": [
+      {
+        "name": "청화집",
+        "source": "https://www.ktriptips.com/kor/food/699586",
+        "address": "충청남도 천안시 동남구 병천면 충절로 1749",
+        "hours": "평일 09:00~16:00 / 주말 08:30~16:00",
+        "closed_days": "매주 월요일(월요일 공휴일인 경우 정상영업 및 다음날 휴무)",
+        "phone": "041-564-1558",
+        "updated": "2026-10-27",
+        "menu": "순대국밥",
+        "other": "모듬순대",
+        "photo": {
+          "url": "images/trips/3582687_image2_1.jpg",
+          "caption": "청화집",
+          "alt": "청화집",
+          "credit": "한국관광공사 · 청화집",
+          "source": "https://www.ktriptips.com/kor/food/699586",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "들꽃",
+        "source": "https://www.ktriptips.com/kor/food/821089",
+        "address": "충청남도 천안시 동남구 호서대길 110 (유량동)",
+        "hours": "11:00~21:00 (마지막 주문 20:00)",
+        "closed_days": "연중무휴",
+        "phone": "0507-1366-0469",
+        "updated": "2026-12-14",
+        "menu": "한상차림 (A/B/C 코스)",
+        "other": "곤드레나물밥+쭈꾸미정식 / 곤드레나물밥+소불고기정식 / 숯불훈제요리 등",
+        "photo": {
+          "url": "images/trips/819331_image2_1.jpg",
+          "caption": "들꽃",
+          "alt": "들꽃",
+          "credit": "한국관광공사 · 들꽃",
+          "source": "https://www.ktriptips.com/kor/food/821089",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "짬뽕지존",
+        "source": "https://www.ktriptips.com/kor/food/2734951",
+        "address": "충청남도 천안시 서북구 서부대로 719 (두정동)",
+        "hours": "상시 운영",
+        "closed_days": "연중무휴",
+        "phone": "041-555-5161",
+        "updated": "2026-12-04",
+        "menu": "지존짬뽕",
+        "other": "지존짜장 / 찹쌀탕수육 / 새우볶음밥 등",
+        "photo": {
+          "url": "images/trips/2735072_image2_1.jpg",
+          "caption": "짬뽕지존",
+          "alt": "짬뽕지존",
+          "credit": "한국관광공사 · 짬뽕지존",
+          "source": "https://www.ktriptips.com/kor/food/2734951",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ]
+  },
+  {
+    "hero_photo": {
+      "url": "images/trips/3485925_image2_1.jpg",
+      "caption": "피나클랜드 수목원",
+      "alt": "피나클랜드 수목원",
+      "credit": "한국관광공사 · 피나클랜드 수목원",
+      "source": "https://www.ktriptips.com/kor/tourspot/662268",
+      "license": "공공누리 제3유형",
+      "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+      "note": "한국관광공사 관광정보에 등록된 사진입니다."
+    },
+    "places": [
+      {
+        "name": "피나클랜드 수목원",
+        "source": "https://www.ktriptips.com/kor/tourspot/662268",
+        "address": "충청남도 아산시 영인면 월선길 20-42",
+        "hours": "※ 이용 시기 및 축제 상황에 따라 변동되므로 홈페이지 참조 또는 전화 문의 요망",
+        "closed_days": "연중무휴",
+        "phone": "0507-1495-2584",
+        "updated": "2026-12-18",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/2748761_image2_1.jpg",
+          "caption": "피나클랜드 수목원",
+          "alt": "피나클랜드 수목원",
+          "credit": "한국관광공사 · 피나클랜드 수목원",
+          "source": "https://www.ktriptips.com/kor/tourspot/662268",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "아산 공세리성당",
+        "source": "https://www.ktriptips.com/kor/tourspot/128127",
+        "address": "충청남도 아산시 인주면 공세리성당길 10",
+        "hours": "[순례자 미사] 월요일~토요일 11:00 / 주일 11:30 / [신심 미사] 성체강복 미사 매주 목요일 11:00 / 성시간 미사 매월 첫 금요일 11:00 / 성모 신심 미사 매월 첫 토요일 11:00 / [본당 미사] 화요일 저녁 미사 19:00 / 토요일 특전 미사 17:00 / 주일 새벽 미사 06:00 / 주일 교중 미사 10:00 ※ 미사 시간은 전례 일정과 성당 사정에 따라 변경될 수 있음",
+        "closed_days": "연중무휴",
+        "phone": "041-533-8181",
+        "updated": "2026-12-18",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/3558572_image2_1.jpg",
+          "caption": "아산 공세리성당",
+          "alt": "아산 공세리성당",
+          "credit": "한국관광공사 · 아산 공세리성당",
+          "source": "https://www.ktriptips.com/kor/tourspot/128127",
+          "license": "공공누리 제1유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "신정호관광지",
+        "source": "https://www.ktriptips.com/kor/tourspot/125867",
+        "address": "충청남도 아산시 신정로 616 (방축동)",
+        "hours": "[공원] 상시 개방[피크닉장] 1회차 11:00~15:00 / 클린타임 15:00~17:00-2회차 17:00~20:50",
+        "closed_days": "[공원]- 연중무휴[피크닉장]- 매주 월요일 (단, 월요일이 공휴일인 경우 정상 운영하며, 화요일 휴장)",
+        "phone": "아산시청 정원조성과 정원관리팀 041-540-2518",
+        "updated": "2026-12-18",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/4070919_image2_1.jpg",
+          "caption": "신정호관광지",
+          "alt": "신정호관광지",
+          "credit": "한국관광공사 · 신정호관광지",
+          "source": "https://www.ktriptips.com/kor/tourspot/125867",
+          "license": "공공누리 제1유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ],
+    "meals": [
+      {
+        "name": "서천굴칼국수",
+        "source": "https://www.ktriptips.com/kor/food/2858804",
+        "address": "충청남도 아산시 시민로244번길 7-11 (용화동)",
+        "hours": "10:00~16:00",
+        "closed_days": "매주 월요일",
+        "phone": "041-548-1300",
+        "updated": "2026-10-30",
+        "menu": "굴칼국수",
+        "other": "굴파전 / 콩국수",
+        "photo": {
+          "url": "images/trips/2858801_image2_1.jpg",
+          "caption": "서천굴칼국수",
+          "alt": "서천굴칼국수",
+          "credit": "한국관광공사 · 서천굴칼국수",
+          "source": "https://www.ktriptips.com/kor/food/2858804",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "은행나무집",
+        "source": "https://www.ktriptips.com/kor/food/135872",
+        "address": "충청남도 아산시 신정로 681",
+        "hours": "11:00~21:30 (마지막 주문 20:30)",
+        "closed_days": "연중무휴",
+        "phone": "041-541-5292",
+        "updated": "2026-11-03",
+        "menu": "황토진흙구이",
+        "other": "유황오리백숙 / 오리훈제 / 오리주물럭 등",
+        "photo": {
+          "url": "images/trips/219924_image2_1.jpg",
+          "caption": "은행나무집",
+          "alt": "은행나무집",
+          "credit": "한국관광공사 · 은행나무집",
+          "source": "https://www.ktriptips.com/kor/food/135872",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "연춘",
+        "source": "https://www.ktriptips.com/kor/food/234215",
+        "address": "충청남도 아산시 신정호길 67 (득산동)",
+        "hours": "11:30~20:40 / 준비시간 15:00~17:00 / 마지막 주문 19:30",
+        "closed_days": "매주 월요일 / 설·추석",
+        "phone": "0507-1348-2866",
+        "updated": "2026-12-14",
+        "menu": "장어구이",
+        "other": "시래기 장어탕 / 새우매운탕 / 장어죽 등",
+        "photo": {
+          "url": "images/trips/219919_image2_1.jpg",
+          "caption": "연춘",
+          "alt": "연춘",
+          "credit": "한국관광공사 · 연춘",
+          "source": "https://www.ktriptips.com/kor/food/234215",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ]
+  },
+  {
+    "hero_photo": {
+      "url": "images/trips/2907610_image2_1.jpg",
+      "caption": "송파나루공원(석촌호수)",
+      "alt": "송파나루공원(석촌호수)",
+      "credit": "한국관광공사 · 송파나루공원(석촌호수)",
+      "source": "https://www.ktriptips.com/kor/tourspot/754052",
+      "license": "공공누리 제1유형",
+      "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+      "note": "한국관광공사 관광정보에 등록된 사진입니다."
+    },
+    "places": [
+      {
+        "name": "한성백제박물관",
+        "source": "https://www.ktriptips.com/kor/culture/1916296",
+        "address": "서울특별시 송파구 위례성대로 71 (방이동)",
+        "hours": "09:00~18:00",
+        "closed_days": "매주 월요일 (단, 월요일이 공휴일인 경우 정상 운영) / 1월 1일 / 시장이 정하는 휴관일",
+        "phone": "02-2152-5800",
+        "updated": "2026-12-21",
+        "parking": "",
+        "photo": {
+          "url": "images/trips/3502855_image2_1.jpg",
+          "caption": "한성백제박물관",
+          "alt": "한성백제박물관",
+          "credit": "한국관광공사 · 한성백제박물관",
+          "source": "https://www.ktriptips.com/kor/culture/1916296",
+          "license": "공공누리 제1유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "올림픽공원",
+        "source": "https://www.ktriptips.com/kor/tourspot/126532",
+        "address": "서울특별시 송파구 올림픽로 424 (방이동)",
+        "hours": "[도보/자전거] - 05:00~22:00 (광장지역 24:00) [차량] - 06:00~22:00  ※ 심야 행사 시에는 출입문 개방 조정",
+        "closed_days": "연중무휴",
+        "phone": "02-410-1114",
+        "updated": "2026-12-18",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/4129633_image2_1.jpg",
+          "caption": "올림픽공원",
+          "alt": "올림픽공원",
+          "credit": "한국관광공사 · 올림픽공원",
+          "source": "https://www.ktriptips.com/kor/tourspot/126532",
+          "license": "공공누리 제1유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "송파나루공원(석촌호수)",
+        "source": "https://www.ktriptips.com/kor/tourspot/754052",
+        "address": "서울특별시 송파구 잠실동",
+        "hours": "상시 개방",
+        "closed_days": "연중무휴",
+        "phone": "서울 송파구청 공원녹지과 02-2147-3380",
+        "updated": "2026-12-18",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/1567868_image2_1.jpg",
+          "caption": "송파나루공원(석촌호수)",
+          "alt": "송파나루공원(석촌호수)",
+          "credit": "한국관광공사 · 송파나루공원(석촌호수)",
+          "source": "https://www.ktriptips.com/kor/tourspot/754052",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ],
+    "meals": [
+      {
+        "name": "청와옥올림픽공원점",
+        "source": "https://www.ktriptips.com/kor/food/2758163",
+        "address": "서울특별시 송파구 위례성대로 48 (방이동) 반도빌딩 1층 402호",
+        "hours": "08:00~22:00 / 마지막 주문 21:00",
+        "closed_days": "연중무휴",
+        "phone": "0507-1365-3488",
+        "updated": "2026-12-11",
+        "menu": "순대국밥",
+        "other": "오징어숯불구이 / 청와옥 편백정식 / 육회 등",
+        "photo": {
+          "url": "images/trips/2789785_image2_1.jpg",
+          "caption": "청와옥올림픽공원점",
+          "alt": "청와옥올림픽공원점",
+          "credit": "한국관광공사 · 청와옥올림픽공원점",
+          "source": "https://www.ktriptips.com/kor/food/2758163",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "한아람",
+        "source": "https://www.ktriptips.com/kor/food/2840103",
+        "address": "서울특별시 송파구 위례성대로 34 (방이동)",
+        "hours": "11:30~21:30 (마지막 주문 21:00)",
+        "closed_days": "연중무휴",
+        "phone": "0507-1347-7277",
+        "updated": "2026-12-30",
+        "menu": "한우꽃등심",
+        "other": "한우안심 / 한우더블치즈버거 / 한우등심불고기 등",
+        "photo": {
+          "url": "images/trips/2840098_image2_1.jpg",
+          "caption": "한아람",
+          "alt": "한아람",
+          "credit": "한국관광공사 · 한아람",
+          "source": "https://www.ktriptips.com/kor/food/2840103",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "어가",
+        "source": "https://www.ktriptips.com/kor/food/2849605",
+        "address": "서울특별시 송파구 송파대로49길 48 (석촌동)",
+        "hours": "11:20~21:20 (마지막 주문 20:50)",
+        "closed_days": "설·추석 당일",
+        "phone": "02-419-7333",
+        "updated": "2026-11-26",
+        "menu": "해물아귀찜",
+        "other": "아귀찜 / 불향낙지볶음 / 바지락칼국수 등",
+        "photo": {
+          "url": "images/trips/2849603_image2_1.jpg",
+          "caption": "어가",
+          "alt": "어가",
+          "credit": "한국관광공사 · 어가",
+          "source": "https://www.ktriptips.com/kor/food/2849605",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ]
+  },
+  {
+    "hero_photo": {
+      "url": "images/trips/3002940_image2_1.jpg",
+      "caption": "오산 미니어처빌리지",
+      "alt": "오산 미니어처빌리지",
+      "credit": "한국관광공사 · 오산 미니어처빌리지",
+      "source": "https://www.ktriptips.com/kor/tourspot/3012431",
+      "license": "공공누리 제3유형",
+      "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+      "note": "한국관광공사 관광정보에 등록된 사진입니다."
+    },
+    "places": [
+      {
+        "name": "오산 미니어처빌리지",
+        "source": "https://www.ktriptips.com/kor/tourspot/3012431",
+        "address": "경기도 오산시 북삼미로 12 (내삼미동)",
+        "hours": "10:00~18:00 (입장 마감 17:00)",
+        "closed_days": "매주 월요일 (단, 월요일이 공휴일인 경우 익일 휴관) / 1월 1일 / 설∙추석 당일",
+        "phone": "031-372-8894",
+        "updated": "2026-12-18",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/3002938_image2_1.jpg",
+          "caption": "오산 미니어처빌리지",
+          "alt": "오산 미니어처빌리지",
+          "credit": "한국관광공사 · 오산 미니어처빌리지",
+          "source": "https://www.ktriptips.com/kor/tourspot/3012431",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "궐리사",
+        "source": "https://www.ktriptips.com/kor/tourspot/128060",
+        "address": "경기도 오산시 매홀로 3 (궐동)",
+        "hours": "평일 09:30~16:30 / 주말 10:00~15:00",
+        "closed_days": "연중무휴",
+        "phone": "031-373-0151",
+        "updated": "2026-11-11",
+        "parking": "",
+        "photo": {
+          "url": "images/trips/3077209_image2_1.JPG",
+          "caption": "궐리사",
+          "alt": "궐리사",
+          "credit": "한국관광공사 · 궐리사",
+          "source": "https://www.ktriptips.com/kor/tourspot/128060",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "오산버드파크",
+        "source": "https://www.ktriptips.com/kor/tourspot/3057781",
+        "address": "경기도 오산시 성호대로 141 (오산동)",
+        "hours": "10:00~19:00 (입장 마감 18:00)",
+        "closed_days": "연중무휴",
+        "phone": "031-935-5757",
+        "updated": "2026-04-07",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/3002914_image2_1.jpg",
+          "caption": "오산버드파크",
+          "alt": "오산버드파크",
+          "credit": "한국관광공사 · 오산버드파크",
+          "source": "https://www.ktriptips.com/kor/tourspot/3057781",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ],
+    "meals": [
+      {
+        "name": "운암명가부대지개철판구이전문점",
+        "source": "https://www.ktriptips.com/kor/food/2846755",
+        "address": "경기도 오산시 대원로 65 (원동)",
+        "hours": "11:30~21:00 / 준비시간 15:30~16:30 / 마지막 주문 20:10",
+        "closed_days": "매주 화요일",
+        "phone": "031-373-0307",
+        "updated": "2026-11-11",
+        "menu": "부대찌개",
+        "other": "",
+        "photo": {
+          "url": "images/trips/2846746_image2_1.jpg",
+          "caption": "운암명가부대지개철판구이전문점",
+          "alt": "운암명가부대지개철판구이전문점",
+          "credit": "한국관광공사 · 운암명가부대지개철판구이전문점",
+          "source": "https://www.ktriptips.com/kor/food/2846755",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "우장군아싸갈비 오산직영점",
+        "source": "https://www.ktriptips.com/kor/food/2846739",
+        "address": "경기도 오산시 부산동길 10 (부산동)",
+        "hours": "11:30~22:00 / 준비시간 15:00~16:30 / 마지막 주문 21:00",
+        "closed_days": "매주 화요일 ※ 명절 연휴는 방문 전 전화 문의",
+        "phone": "031-375-1103",
+        "updated": "2026-11-26",
+        "menu": "생갈비살모듬",
+        "other": "양념소갈비살 / 반반갈비살 / 양념돼지갈비 등",
+        "photo": {
+          "url": "images/trips/2846735_image2_1.jpg",
+          "caption": "우장군아싸갈비 오산직영점",
+          "alt": "우장군아싸갈비 오산직영점",
+          "credit": "한국관광공사 · 우장군아싸갈비 오산직영점",
+          "source": "https://www.ktriptips.com/kor/food/2846739",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "새말해장국",
+        "source": "https://www.ktriptips.com/kor/food/2752660",
+        "address": "경기도 오산시 현충로 95 (은계동)",
+        "hours": "매일 06:00~22:00",
+        "closed_days": "연중무휴",
+        "phone": "031-373-5929",
+        "updated": "2026-12-01",
+        "menu": "얼큰내장탕",
+        "other": "우거지갈비탕 / 한우 등심 / 선지해장국 등",
+        "photo": {
+          "url": "images/trips/2761386_image2_1.jpg",
+          "caption": "새말해장국",
+          "alt": "새말해장국",
+          "credit": "한국관광공사 · 새말해장국",
+          "source": "https://www.ktriptips.com/kor/food/2752660",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ]
+  },
+  {
+    "hero_photo": {
+      "url": "images/trips/4092785_image2_1.JPG",
+      "caption": "일월수목원",
+      "alt": "일월수목원",
+      "credit": "한국관광공사 · 일월수목원",
+      "source": "https://www.ktriptips.com/kor/tourspot/3076051",
+      "license": "공공누리 제3유형",
+      "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+      "note": "한국관광공사 관광정보에 등록된 사진입니다."
+    },
+    "places": [
+      {
+        "name": "해우재",
+        "source": "https://www.ktriptips.com/kor/culture/1925403",
+        "address": "경기도 수원시 장안구 장안로458번길 9 (이목동)",
+        "hours": "하절기(3월~10월) 10:00~18:00( 입장 마감 17:30) / 동절기(11월~2월) 10:00~17:00 (입장 마감 16:30)",
+        "closed_days": "매주 월요일 (단, 월요일이 공휴일인 경우 다음날 휴관) / 1월 1일 / 설·추석 연휴",
+        "phone": "031-271-9777",
+        "updated": "2026-12-18",
+        "parking": "",
+        "photo": {
+          "url": "images/trips/4056588_image2_1.jpg",
+          "caption": "해우재",
+          "alt": "해우재",
+          "credit": "한국관광공사 · 해우재",
+          "source": "https://www.ktriptips.com/kor/culture/1925403",
+          "license": "공공누리 제1유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "일월수목원",
+        "source": "https://www.ktriptips.com/kor/tourspot/3076051",
+        "address": "경기도 수원시 장안구 일월로 61 (천천동)",
+        "hours": "09:30~17:30 (매표 및 입장 마감 17:00)",
+        "closed_days": "매주 월요일 (단, 월요일이 공휴일인 경우 그 다음날)",
+        "phone": "031-369-2380",
+        "updated": "2026-12-18",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/3386920_image2_1.JPG",
+          "caption": "일월수목원",
+          "alt": "일월수목원",
+          "credit": "한국관광공사 · 일월수목원",
+          "source": "https://www.ktriptips.com/kor/tourspot/3076051",
+          "license": "공공누리 제1유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "영흥수목원",
+        "source": "https://www.ktriptips.com/kor/tourspot/2998800",
+        "address": "경기도 수원시 영통구 영통로 435 (영통동)",
+        "hours": "09:30~17:30 (매표 마감 17:00)",
+        "closed_days": "매주 월요일 (단, 월요일이 공휴일인 경우 그 다음 첫 번째 평일)",
+        "phone": "031-369-2390",
+        "updated": "2026-12-18",
+        "parking": "가능",
+        "photo": {
+          "url": "images/trips/4093547_image2_1.jpg",
+          "caption": "영흥수목원",
+          "alt": "영흥수목원",
+          "credit": "한국관광공사 · 영흥수목원",
+          "source": "https://www.ktriptips.com/kor/tourspot/2998800",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ],
+    "meals": [
+      {
+        "name": "장터설렁탕",
+        "source": "https://www.ktriptips.com/kor/food/2753968",
+        "address": "경기도 수원시 권선구 수인로 257 (구운동)",
+        "hours": "매일 00:00~24:00",
+        "closed_days": "연중무휴",
+        "phone": "031-293-1006",
+        "updated": "2026-12-14",
+        "menu": "설렁탕",
+        "other": "해장국 / 갈비탕 / 도가니탕 등",
+        "photo": {
+          "url": "images/trips/2932314_image2_1.jpg",
+          "caption": "장터설렁탕",
+          "alt": "장터설렁탕",
+          "credit": "한국관광공사 · 장터설렁탕",
+          "source": "https://www.ktriptips.com/kor/food/2753968",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "최씨화로",
+        "source": "https://www.ktriptips.com/kor/food/2831393",
+        "address": "경기도 수원시 권선구 일월천로4번길 43-9 (구운동)",
+        "hours": "11:30~22:00 / 준비시간(평일) 15:00~17:00 / 마지막 주문 21:00",
+        "closed_days": "연중무휴",
+        "phone": "0507-1459-9300",
+        "updated": "2026-12-04",
+        "menu": "최씨 스페셜 한우 모둠",
+        "other": "최씨 스페셜 한돈 모둠 / 소갈비살 정식 / 최씨 스페셜 생갈비 등",
+        "photo": {
+          "url": "images/trips/2831388_image2_1.jpg",
+          "caption": "최씨화로",
+          "alt": "최씨화로",
+          "credit": "한국관광공사 · 최씨화로",
+          "source": "https://www.ktriptips.com/kor/food/2831393",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      },
+      {
+        "name": "삼풍가든",
+        "source": "https://www.ktriptips.com/kor/food/133041",
+        "address": "경기도 수원시 장안구 서부로 2388",
+        "hours": "11:00~21:00",
+        "closed_days": "연중무휴",
+        "phone": "031-255-1331",
+        "updated": "2026-11-20",
+        "menu": "생갈비",
+        "other": "양념갈비 / 갈비정식 / 불고기 / 갈비탕 등",
+        "photo": {
+          "url": "images/trips/1789928_image2_1.jpg",
+          "caption": "삼풍가든",
+          "alt": "삼풍가든",
+          "credit": "한국관광공사 · 삼풍가든",
+          "source": "https://www.ktriptips.com/kor/food/133041",
+          "license": "공공누리 제3유형",
+          "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+          "note": "한국관광공사 관광정보에 등록된 사진입니다."
+        }
+      }
+    ]
+  }
+]

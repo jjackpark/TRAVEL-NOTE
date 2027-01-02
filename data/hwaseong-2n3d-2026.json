@@ -729,13 +729,15 @@
             ]
           },
           "photo": {
-            "url": "images/venues/RCINidzHFMzM.webp",
-            "alt": "진한우국밥 매장 페이지에 게시된 사진",
-            "caption": "진한우국밥 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=RCINidzHFMzM",
-            "credit": "다이닝코드 · 이즈리얼",
-            "note": "해당 매장에 게시된 방문 사진이에요. 촬영 시점에 따라 메뉴·공간은 현재와 다를 수 있어요.",
-            "checked_at": "2026-09-18"
+            "url": "images/trips/2892952_image2_1.jpg",
+            "caption": "메뉴 참고 · 양평해장국 금산 매생이국",
+            "alt": "메뉴 참고 · 양평해장국 금산 매생이국",
+            "credit": "한국관광공사 · 양평해장국 금산 매생이국",
+            "source": "https://www.ktriptips.com/kor/food/2892955",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "같은 종류의 음식을 담은 다른 식당의 사진입니다. 실제 상차림은 달라요.",
+            "kind": "menu"
           }
         },
         {
@@ -756,12 +758,14 @@
           },
           "walk_note": "다음: 서해바다 · 주소로 길찾기 확인 · 다른 권역은 차량 이동",
           "photo": {
-            "url": "images/scenic/tour-c09e8f77a1f4.jpg",
-            "alt": "전곡항 관광정보 사진",
+            "url": "images/trips/1978923_image2_1.jpg",
             "caption": "전곡항",
-            "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=d15fd353-7679-4ba7-9bdf-954170d4b0f4",
-            "credit": "한국관광공사 관광정보",
-            "note": "관광정보에 공개된 장소 사진이에요. 촬영 시점에 따라 현재 풍경과 다를 수 있어요."
+            "alt": "전곡항",
+            "credit": "한국관광공사 · 전곡항",
+            "source": "https://www.ktriptips.com/kor/tourspot/2514428",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           }
         },
         {

@@ -21,12 +21,14 @@
   "distance_from_suwon": "차량 약 2.5–3.5시간 · 휴게·정체 시 추가",
   "parking": "숙소 주차 + 관광지 공영주차장 중심 · 실제 이용 가능 여부 미확인",
   "hero_photo": {
-    "url": "images/jeonju-hero.jpg",
-    "alt": "전주 한옥마을",
-    "caption": "전주 한옥마을",
-    "credit": "전주시 비짓전주",
-    "source": "https://tour.jeonju.go.kr/",
-    "note": "자료 사진으로 방문 시 풍경·메뉴 구성과 다를 수 있어요. 사진 출처에서 촬영 맥락을 확인할 수 있어요."
+    "url": "images/trips/4094271_image2_1.jpg",
+    "caption": "전주전동성당",
+    "alt": "전주전동성당",
+    "credit": "한국관광공사 · 전주전동성당",
+    "source": "https://www.ktriptips.com/kor/tourspot/250331",
+    "license": "공공누리 제1유형",
+    "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+    "note": "한국관광공사 관광정보에 등록된 사진입니다."
   },
   "hotness": {
     "score": null,
@@ -759,13 +761,15 @@
             "closed_weekdays": []
           },
           "photo": {
-            "url": "images/venues/a8MWVde7X9rS.webp",
-            "alt": "현대옥 남부시장점 매장 페이지에 게시된 사진",
-            "caption": "현대옥 남부시장점 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=a8MWVde7X9rS",
-            "credit": "다이닝코드 · 고구마스틱",
-            "note": "해당 매장에 게시된 방문 사진이에요. 촬영 시점에 따라 메뉴·공간은 현재와 다를 수 있어요.",
-            "checked_at": "2026-09-18"
+            "url": "images/trips/2899917_image2_1.jpg",
+            "caption": "메뉴 참고 · 비사벌 전주 콩나물 국밥",
+            "alt": "메뉴 참고 · 비사벌 전주 콩나물 국밥",
+            "credit": "한국관광공사 · 비사벌 전주 콩나물 국밥",
+            "source": "https://www.ktriptips.com/kor/food/2899926",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "같은 종류의 음식을 담은 다른 식당의 사진입니다. 실제 상차림은 달라요.",
+            "kind": "menu"
           }
         },
         {

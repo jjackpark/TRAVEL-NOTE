@@ -174,14 +174,15 @@
           },
           "walk_note": "다음: 돌핀커피로스터스 · 주소로 길찾기 확인 · 다른 권역은 차량 이동",
           "photo": {
-            "url": "images/scenic/627033ecadd9.jpg",
-            "alt": "송도 센트럴파크 풍경",
-            "caption": "송도 센트럴파크",
-            "source": "https://commons.wikimedia.org/wiki/File:Songdo_Central_Park_and_Posco_Tower_Songdo.jpg",
-            "credit": "Jaehyuk Lee",
-            "license": "CC BY-SA 2.0",
-            "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-            "note": "출처 사진의 촬영 시점과 방문 시기의 풍경은 다를 수 있어요."
+            "url": "images/trips/4006318_image2_1.jpg",
+            "caption": "여행지 풍경 · 송도센트럴공원 수상택시선착장",
+            "alt": "여행지 풍경 · 송도센트럴공원 수상택시선착장",
+            "credit": "한국관광공사 · 송도센트럴공원 수상택시선착장",
+            "source": "https://www.ktriptips.com/kor/tourspot/2768205",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "이 코스에서 만나는 지역 풍경입니다. 해당 장소의 현장 사진과 구분해 주세요.",
+            "kind": "area"
           }
         },
         {
@@ -713,13 +714,15 @@
             "closed_weekdays": []
           },
           "photo": {
-            "url": "images/venues/ZusyLQa9zz8N.webp",
-            "alt": "진미옥콩나물해장국 매장 페이지에 게시된 사진",
-            "caption": "진미옥콩나물해장국 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=ZusyLQa9zz8N",
-            "credit": "다이닝코드 · 다진마늘",
-            "note": "해당 매장에 게시된 방문 사진이에요. 촬영 시점에 따라 메뉴·공간은 현재와 다를 수 있어요.",
-            "checked_at": "2026-09-18"
+            "url": "images/trips/2899918_image2_1.jpg",
+            "caption": "메뉴 참고 · 비사벌 전주 콩나물 국밥",
+            "alt": "메뉴 참고 · 비사벌 전주 콩나물 국밥",
+            "credit": "한국관광공사 · 비사벌 전주 콩나물 국밥",
+            "source": "https://www.ktriptips.com/kor/food/2899926",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "같은 종류의 음식을 담은 다른 식당의 사진입니다. 실제 상차림은 달라요.",
+            "kind": "menu"
           }
         },
         {
@@ -740,15 +743,14 @@
           },
           "walk_note": "다음: 국밥충 · 주소로 길찾기 확인 · 다른 권역은 차량 이동",
           "photo": {
-            "url": "images/scenic/627033ecadd9.jpg",
-            "alt": "송도 센트럴파크 전경 · 선셋정원 구간과 다를 수 있어요",
-            "caption": "송도 센트럴파크 전경 · 선셋정원 구간과 다를 수 있어요",
-            "source": "https://commons.wikimedia.org/wiki/File:Songdo_Central_Park_and_Posco_Tower_Songdo.jpg",
-            "credit": "Jaehyuk Lee",
-            "license": "CC BY-SA 2.0",
-            "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-            "note": "출처 사진의 촬영 시점과 방문 시기의 풍경은 다를 수 있어요.",
-            "kind": "area"
+            "url": "images/trips/4006314_image2_1.jpg",
+            "caption": "송도센트럴공원 수상택시선착장",
+            "alt": "송도센트럴공원 수상택시선착장",
+            "credit": "한국관광공사 · 송도센트럴공원 수상택시선착장",
+            "source": "https://www.ktriptips.com/kor/tourspot/2768205",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           }
         },
         {

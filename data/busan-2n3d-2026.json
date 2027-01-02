@@ -337,13 +337,15 @@
             "closed_weekdays": []
           },
           "photo": {
-            "url": "images/venues/6giP1BV3d8KD.webp",
-            "alt": "본전돼지국밥 매장 페이지에 게시된 사진",
-            "caption": "본전돼지국밥 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=6giP1BV3d8KD",
-            "credit": "다이닝코드 · 맛집헌터",
-            "note": "해당 매장에 게시된 방문 사진이에요. 촬영 시점에 따라 메뉴·공간은 현재와 다를 수 있어요.",
-            "checked_at": "2026-09-18"
+            "url": "images/trips/2798207_image2_1.JPG",
+            "caption": "메뉴 참고 · 밀양순대돼지국밥",
+            "alt": "메뉴 참고 · 밀양순대돼지국밥",
+            "credit": "한국관광공사 · 밀양순대돼지국밥",
+            "source": "https://www.ktriptips.com/kor/food/2787112",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "같은 종류의 음식을 담은 다른 식당의 사진입니다. 실제 상차림은 달라요.",
+            "kind": "menu"
           }
         },
         {
@@ -364,12 +366,14 @@
             "source": "https://www.visitbusan.net/index.do?lang_cd=ko&menuCd=DOM_000000602002001000&uc_seq=488"
           },
           "photo": {
-            "url": "images/busan-hero.jpg",
-            "alt": "부산 흰여울문화마을",
-            "caption": "부산 흰여울문화마을",
-            "credit": "Agoda",
-            "source": "https://www.agoda.com/travel-guides/south-korea/busan/discover-the-charm-of-huinnyeoul-culture-village-a-hidden-gem-in-busan/",
-            "note": "자료 사진으로 방문 시 풍경·메뉴 구성과 다를 수 있어요. 사진 출처에서 촬영 맥락을 확인할 수 있어요."
+            "url": "images/trips/4111423_image2_1.jpg",
+            "caption": "흰여울문화마을",
+            "alt": "흰여울문화마을",
+            "credit": "한국관광공사 · 흰여울문화마을",
+            "source": "https://www.ktriptips.com/kor/tourspot/2684712",
+            "license": "공공누리 제1유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           }
         },
         {

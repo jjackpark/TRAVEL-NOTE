@@ -172,14 +172,14 @@
           },
           "walk_note": "다음: 애플문 · 주소로 길찾기 확인 · 다른 권역은 차량 이동",
           "photo": {
-            "url": "images/scenic/bc321e16ebc8.jpg",
-            "alt": "문경새재도립공원 풍경",
+            "url": "images/trips/3317582_image2_1.jpg",
             "caption": "문경새재도립공원",
-            "source": "https://commons.wikimedia.org/wiki/File:%EB%AC%B8%EA%B2%BD%EC%83%88%EC%9E%AC_%EC%B4%88%EC%9E%85%EB%B6%80%EB%B6%84.jpg",
-            "credit": "P.YEJI",
-            "license": "CC BY-SA 4.0",
-            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-            "note": "출처 사진의 촬영 시점과 방문 시기의 풍경은 다를 수 있어요."
+            "alt": "문경새재도립공원",
+            "credit": "한국관광공사 · 문경새재도립공원",
+            "source": "https://www.ktriptips.com/kor/tourspot/126017",
+            "license": "공공누리 제1유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           }
         },
         {
@@ -670,13 +670,15 @@
             "closed_weekdays": []
           },
           "photo": {
-            "url": "images/venues/ca9FNGtOafUY.webp",
-            "alt": "황태마을 매장 페이지에 게시된 사진",
-            "caption": "황태마을 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=ca9FNGtOafUY",
-            "credit": "다이닝코드 · 소나무벤치",
-            "note": "해당 매장에 게시된 방문 사진이에요. 촬영 시점에 따라 메뉴·공간은 현재와 다를 수 있어요.",
-            "checked_at": "2026-09-18"
+            "url": "images/trips/2005737_image2_1.jpg",
+            "caption": "여행지 풍경 · 문경새재도립공원",
+            "alt": "여행지 풍경 · 문경새재도립공원",
+            "credit": "한국관광공사 · 문경새재도립공원",
+            "source": "https://www.ktriptips.com/kor/tourspot/126017",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "이 코스에서 만나는 지역 풍경입니다. 해당 장소의 현장 사진과 구분해 주세요.",
+            "kind": "area"
           }
         },
         {
@@ -697,15 +699,14 @@
           },
           "walk_note": "다음: 채가네 들깨국수 · 주소로 길찾기 확인 · 다른 권역은 차량 이동",
           "photo": {
-            "url": "images/scenic/bc321e16ebc8.jpg",
-            "alt": "문경새재 입구 풍경",
-            "caption": "문경새재 입구 풍경",
-            "source": "https://commons.wikimedia.org/wiki/File:%EB%AC%B8%EA%B2%BD%EC%83%88%EC%9E%AC_%EC%B4%88%EC%9E%85%EB%B6%80%EB%B6%84.jpg",
-            "credit": "P.YEJI",
-            "license": "CC BY-SA 4.0",
-            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-            "note": "출처 사진의 촬영 시점과 방문 시기의 풍경은 다를 수 있어요.",
-            "kind": "area"
+            "url": "images/trips/3009762_image2_1.jpg",
+            "caption": "문경새재도립공원",
+            "alt": "문경새재도립공원",
+            "credit": "한국관광공사 · 문경새재도립공원",
+            "source": "https://www.ktriptips.com/kor/tourspot/126017",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           }
         },
         {

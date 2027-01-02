@@ -174,14 +174,14 @@
           },
           "walk_note": "다음: 퍼시먼트 · 주소로 길찾기 확인 · 다른 권역은 차량 이동",
           "photo": {
-            "url": "images/scenic/34b53e0b0040.jpg",
-            "alt": "설봉공원 풍경",
+            "url": "images/trips/4056989_image2_1.jpg",
             "caption": "설봉공원",
-            "source": "https://commons.wikimedia.org/wiki/File:Seolbong_Park,_Icheon.jpg",
-            "credit": "Mikhail Kim",
-            "license": "CC BY-SA 2.0",
-            "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
-            "note": "출처 사진의 촬영 시점과 방문 시기의 풍경은 다를 수 있어요."
+            "alt": "설봉공원",
+            "credit": "한국관광공사 · 설봉공원",
+            "source": "https://www.ktriptips.com/kor/tourspot/1624755",
+            "license": "공공누리 제1유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           }
         },
         {
@@ -716,13 +716,15 @@
             "closed_weekdays": []
           },
           "photo": {
-            "url": "images/venues/4FF5o5XND8za.webp",
-            "alt": "두물머리양평해장국 이천점 매장 페이지에 게시된 사진",
-            "caption": "두물머리양평해장국 이천점 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=4FF5o5XND8za",
-            "credit": "다이닝코드 · 카모마일",
-            "note": "해당 매장에 게시된 방문 사진이에요. 촬영 시점에 따라 메뉴·공간은 현재와 다를 수 있어요.",
-            "checked_at": "2026-09-18"
+            "url": "images/trips/2906955_image2_1.jpg",
+            "caption": "메뉴 참고 · 송도양평해장국",
+            "alt": "메뉴 참고 · 송도양평해장국",
+            "credit": "한국관광공사 · 송도양평해장국",
+            "source": "https://www.ktriptips.com/kor/food/2907390",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "같은 종류의 음식을 담은 다른 식당의 사진입니다. 실제 상차림은 달라요.",
+            "kind": "menu"
           }
         },
         {

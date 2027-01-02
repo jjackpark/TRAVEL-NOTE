@@ -176,14 +176,14 @@
           },
           "walk_note": "다음: 카페 머무르 · 주소로 길찾기 확인 · 다른 권역은 차량 이동",
           "photo": {
-            "url": "images/scenic/8425245540b7.jpg",
-            "alt": "신륵사 풍경",
-            "caption": "신륵사",
-            "source": "https://commons.wikimedia.org/wiki/File:%EC%8B%A0%EB%A5%B5%EC%82%AC_%EC%A0%84%EA%B2%BD_2.jpg",
-            "credit": "여주시",
-            "license": "KOGL Type 1",
-            "license_url": "http://www.kogl.or.kr/info/licenseType1.do",
-            "note": "출처 사진의 촬영 시점과 방문 시기의 풍경은 다를 수 있어요."
+            "url": "images/trips/3078439_image2_1.jpg",
+            "caption": "신륵사관광지",
+            "alt": "신륵사관광지",
+            "credit": "한국관광공사 · 신륵사관광지",
+            "source": "https://www.ktriptips.com/kor/tourspot/126557",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           }
         },
         {
@@ -728,13 +728,15 @@
             ]
           },
           "photo": {
-            "url": "images/venues/oKefVOIXyGcw.webp",
-            "alt": "사직골손두부 매장 페이지에 게시된 사진",
-            "caption": "사직골손두부 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=oKefVOIXyGcw",
-            "credit": "다이닝코드 · 오니얌",
-            "note": "해당 매장에 게시된 방문 사진이에요. 촬영 시점에 따라 메뉴·공간은 현재와 다를 수 있어요.",
-            "checked_at": "2026-09-18"
+            "url": "images/trips/3568070_image2_1.jpg",
+            "caption": "메뉴 참고 · 또먹세순두부",
+            "alt": "메뉴 참고 · 또먹세순두부",
+            "credit": "한국관광공사 · 또먹세순두부",
+            "source": "https://www.ktriptips.com/kor/food/1219879",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "같은 종류의 음식을 담은 다른 식당의 사진입니다. 실제 상차림은 달라요.",
+            "kind": "menu"
           }
         },
         {
@@ -755,15 +757,14 @@
           },
           "walk_note": "다음: 천서리막국수 본점 · 주소로 길찾기 확인 · 다른 권역은 차량 이동",
           "photo": {
-            "url": "images/scenic/8425245540b7.jpg",
-            "alt": "남한강변 신륵사 전경",
-            "caption": "남한강변 신륵사 전경",
-            "source": "https://commons.wikimedia.org/wiki/File:%EC%8B%A0%EB%A5%B5%EC%82%AC_%EC%A0%84%EA%B2%BD_2.jpg",
-            "credit": "여주시",
-            "license": "KOGL Type 1",
-            "license_url": "http://www.kogl.or.kr/info/licenseType1.do",
-            "note": "출처 사진의 촬영 시점과 방문 시기의 풍경은 다를 수 있어요.",
-            "kind": "area"
+            "url": "images/trips/486540_image2_1.jpg",
+            "caption": "신륵사관광지",
+            "alt": "신륵사관광지",
+            "credit": "한국관광공사 · 신륵사관광지",
+            "source": "https://www.ktriptips.com/kor/tourspot/126557",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           }
         },
         {

@@ -171,12 +171,14 @@
           },
           "walk_note": "다음: KKO pati · 주소로 길찾기 확인 · 다른 권역은 차량 이동",
           "photo": {
-            "url": "images/scenic/tour-eefb03424504.jpg",
-            "alt": "시흥갯골생태공원과 흔들전망대",
-            "caption": "시흥갯골생태공원과 흔들전망대",
-            "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=6fe7ab8c-0621-4ce8-956f-eba5f24d1a98",
-            "credit": "한국관광공사 관광정보",
-            "note": "관광정보에 공개된 장소 사진이에요. 촬영 시점에 따라 현재 풍경과 다를 수 있어요."
+            "url": "images/trips/4137970_image2_1.jpg",
+            "caption": "시흥 갯골생태공원",
+            "alt": "시흥 갯골생태공원",
+            "credit": "한국관광공사 · 시흥 갯골생태공원",
+            "source": "https://www.ktriptips.com/kor/tourspot/756625",
+            "license": "공공누리 제1유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           }
         },
         {
@@ -670,13 +672,15 @@
             ]
           },
           "photo": {
-            "url": "images/venues/CxSdI1KIZOgx.webp",
-            "alt": "한방전주콩나물국밥 배곧신도시점 매장 페이지에 게시된 사진",
-            "caption": "한방전주콩나물국밥 배곧신도시점 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=CxSdI1KIZOgx",
-            "credit": "다이닝코드 · 김탕수육",
-            "note": "해당 매장에 게시된 방문 사진이에요. 촬영 시점에 따라 메뉴·공간은 현재와 다를 수 있어요.",
-            "checked_at": "2026-09-18"
+            "url": "images/trips/2903857_image2_1.jpg",
+            "caption": "메뉴 참고 · 콩나물교실해장국 울산본점",
+            "alt": "메뉴 참고 · 콩나물교실해장국 울산본점",
+            "credit": "한국관광공사 · 콩나물교실해장국 울산본점",
+            "source": "https://www.ktriptips.com/kor/food/2903860",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "같은 종류의 음식을 담은 다른 식당의 사진입니다. 실제 상차림은 달라요.",
+            "kind": "menu"
           }
         },
         {

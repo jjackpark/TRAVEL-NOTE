@@ -500,13 +500,15 @@
             ]
           },
           "photo": {
-            "url": "images/venues/F7AEESvait7X.webp",
-            "alt": "디비비 칼국수 매장 페이지에 게시된 사진",
-            "caption": "디비비 칼국수 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=F7AEESvait7X",
-            "credit": "다이닝코드 · 성양",
-            "note": "해당 매장에 게시된 방문 사진이에요. 촬영 시점에 따라 메뉴·공간은 현재와 다를 수 있어요.",
-            "checked_at": "2026-09-18"
+            "url": "images/trips/2867409_image2_1.jpg",
+            "caption": "메뉴 참고 · 예이제해물듬뿍칼국수 게장",
+            "alt": "메뉴 참고 · 예이제해물듬뿍칼국수 게장",
+            "credit": "한국관광공사 · 예이제해물듬뿍칼국수 게장",
+            "source": "https://www.ktriptips.com/kor/food/2867414",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "같은 종류의 음식을 담은 다른 식당의 사진입니다. 실제 상차림은 달라요.",
+            "kind": "menu"
           }
         },
         {
@@ -720,13 +722,15 @@
             "closed_weekdays": []
           },
           "photo": {
-            "url": "images/venues/B9YL00vwBocl.webp",
-            "alt": "육전국밥 대부도점 매장 페이지에 게시된 사진",
-            "caption": "육전국밥 대부도점 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=B9YL00vwBocl",
-            "credit": "다이닝코드 · 알쭌원압쥐",
-            "note": "해당 매장에 게시된 방문 사진이에요. 촬영 시점에 따라 메뉴·공간은 현재와 다를 수 있어요.",
-            "checked_at": "2026-09-18"
+            "url": "images/trips/2903354_image2_1.jpg",
+            "caption": "메뉴 참고 · 송정해변막국수",
+            "alt": "메뉴 참고 · 송정해변막국수",
+            "credit": "한국관광공사 · 송정해변막국수",
+            "source": "https://www.ktriptips.com/kor/food/2903367",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "같은 종류의 음식을 담은 다른 식당의 사진입니다. 실제 상차림은 달라요.",
+            "kind": "menu"
           }
         },
         {
@@ -747,14 +751,15 @@
           },
           "walk_note": "다음: 11호 횟집 · 주소로 길찾기 확인 · 다른 권역은 차량 이동",
           "photo": {
-            "url": "images/scenic/db559c3482fe.jpg",
-            "alt": "탄도항 풍경",
-            "caption": "탄도항",
-            "source": "https://commons.wikimedia.org/wiki/File:Tando_Port.jpg",
-            "credit": "ChaeEunYoon",
-            "license": "CC BY-SA 4.0",
-            "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
-            "note": "출처 사진의 촬영 시점과 방문 시기의 풍경은 다를 수 있어요."
+            "url": "images/trips/3548763_image2_1.jpg",
+            "caption": "여행지 풍경 · 탄도항누에섬",
+            "alt": "여행지 풍경 · 탄도항누에섬",
+            "credit": "한국관광공사 · 탄도항누에섬",
+            "source": "https://www.ktriptips.com/kor/tourspot/2782627",
+            "license": "공공누리 제1유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "note": "이 코스에서 만나는 지역 풍경입니다. 해당 장소의 현장 사진과 구분해 주세요.",
+            "kind": "area"
           }
         },
         {

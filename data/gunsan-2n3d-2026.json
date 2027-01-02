@@ -189,12 +189,14 @@
             "source": "https://korean.visitkorea.or.kr/detail/rem_detail.do?cotid=eeedc96a-3e8b-419d-89eb-b8966e73fd41"
           },
           "photo": {
-            "url": "images/gunsan-hero.jpg",
-            "alt": "군산 초원사진관",
-            "caption": "군산 초원사진관",
-            "credit": "Trip.com 여행자 사진",
-            "source": "https://kr.trip.com/moments/detail/gunsan-14766-14016163/",
-            "note": "자료 사진으로 방문 시 풍경·메뉴 구성과 다를 수 있어요. 사진 출처에서 촬영 맥락을 확인할 수 있어요."
+            "url": "images/trips/3052357_image2_1.jpg",
+            "caption": "초원사진관",
+            "alt": "초원사진관",
+            "credit": "한국관광공사 · 초원사진관",
+            "source": "https://www.ktriptips.com/kor/tourspot/2605927",
+            "license": "공공누리 제1유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           }
         },
         {
@@ -406,13 +408,15 @@
             "closed_weekdays": []
           },
           "photo": {
-            "url": "images/venues/HXq15tUyTGxP.webp",
-            "alt": "한일옥 매장 페이지에 게시된 사진",
-            "caption": "한일옥 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=HXq15tUyTGxP",
-            "credit": "다이닝코드 · 왕눈이",
-            "note": "해당 매장에 게시된 방문 사진이에요. 촬영 시점에 따라 메뉴·공간은 현재와 다를 수 있어요.",
-            "checked_at": "2026-09-18"
+            "url": "images/trips/2368914_image2_1.jpg",
+            "caption": "여행지 풍경 · 초원사진관",
+            "alt": "여행지 풍경 · 초원사진관",
+            "credit": "한국관광공사 · 초원사진관",
+            "source": "https://www.ktriptips.com/kor/tourspot/2605927",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "이 코스에서 만나는 지역 풍경입니다. 해당 장소의 현장 사진과 구분해 주세요.",
+            "kind": "area"
           }
         },
         {
@@ -788,13 +792,14 @@
             "source": "https://www.diningcode.com/profile.php?rid=U2kQDdVl5XBj"
           },
           "photo": {
-            "url": "images/venues/U2kQDdVl5XBj.webp",
-            "alt": "이성당 매장 페이지에 게시된 사진",
-            "caption": "이성당 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=U2kQDdVl5XBj",
-            "credit": "다이닝코드 · jnj102",
-            "note": "해당 매장에 게시된 방문 사진이에요. 촬영 시점에 따라 메뉴·공간은 현재와 다를 수 있어요.",
-            "checked_at": "2026-09-18"
+            "url": "images/trips/1870446_image2_1.jpg",
+            "caption": "이성당",
+            "alt": "이성당",
+            "credit": "한국관광공사 · 이성당",
+            "source": "https://www.ktriptips.com/kor/food/2010199",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           },
           "business": {
             "hours": "월·화·수·목·일 08:00–21:30 / 금·토 08:00–22:00",

@@ -275,13 +275,14 @@
             "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=67e459d1-7cab-41e6-a651-32020ae1ed80"
           },
           "photo": {
-            "url": "images/nearby/67e459d1-7cab-41e6-a651-32020ae1ed80.jpg",
-            "alt": "수원화성 풍경",
-            "caption": "수원화성 팔달문 · 성곽 참고 풍경",
-            "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=67e459d1-7cab-41e6-a651-32020ae1ed80",
-            "credit": "한국관광공사 대한민국 구석구석",
-            "note": "사진은 수원화성의 팔달문입니다. 일정에서는 북쪽 장안문·화홍문 구간을 걸어요.",
-            "kind": "area"
+            "url": "images/trips/3478557_image2_1.jpg",
+            "caption": "수원화성 성곽길",
+            "alt": "수원화성 성곽길",
+            "credit": "한국관광공사 · 수원화성 성곽길",
+            "source": "https://www.ktriptips.com/kor/tourspot/4067984",
+            "license": "공공누리 제1유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType1.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           },
           "walk_note": "도보 약 15~25분 · 통닭거리 · 계획용 추정"
         },
@@ -666,12 +667,14 @@
             "closed_weekdays": []
           },
           "photo": {
-            "url": "images/nearby/venue-KXXmbQrhHrOA.webp",
-            "alt": "유치회관 본점 매장 게시 사진",
-            "caption": "유치회관 본점 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=KXXmbQrhHrOA",
-            "credit": "다이닝코드 · JORNAH",
-            "note": "해당 매장 페이지에 게시된 방문 사진입니다. 촬영 시점에 따라 메뉴·공간이 현재와 다를 수 있어요."
+            "url": "images/trips/2754248_image2_1.jpg",
+            "caption": "유치회관",
+            "alt": "유치회관",
+            "credit": "한국관광공사 · 유치회관",
+            "source": "https://www.ktriptips.com/kor/food/2753972",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           },
           "walk_note": "도보 또는 차량 약 10~15분 · 효원공원 · 계획용 추정"
         },

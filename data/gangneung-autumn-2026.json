@@ -421,12 +421,14 @@
             "source": "https://ontrip.kr/travel-guides/details/127722"
           },
           "photo": {
-            "url": "anmok.jpg",
-            "alt": "안목해변의 모래사장과 바다",
-            "caption": "안목해변의 모래사장과 바다",
-            "credit": "한국관광공사 TourAPI",
-            "source": "https://ontrip.kr/travel-guides/details/127722",
-            "note": "방문 후기·관광 자료 사진으로, 현재 모습·상차림과 다를 수 있어요."
+            "url": "images/trips/1631351_image2_1.jpg",
+            "caption": "안목해변",
+            "alt": "안목해변",
+            "credit": "한국관광공사 · 안목해변",
+            "source": "https://www.ktriptips.com/kor/tourspot/127722",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           }
         },
         {

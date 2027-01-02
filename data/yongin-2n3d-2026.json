@@ -348,12 +348,14 @@
             "source": "https://koreanfolk.co.kr/"
           },
           "photo": {
-            "url": "images/nearby/bbb988ee-f8e9-43e7-8fdf-691cd78a68ba.jpg",
-            "alt": "한국민속촌 풍경",
+            "url": "images/trips/2552851_image2_1.bmp",
             "caption": "한국민속촌",
-            "source": "https://korean.visitkorea.or.kr/detail/ms_detail.do?cotid=bbb988ee-f8e9-43e7-8fdf-691cd78a68ba",
-            "credit": "한국관광공사 대한민국 구석구석",
-            "note": "해당 여행지 소개 사진입니다. 촬영 계절과 현재 풍경은 다를 수 있어요."
+            "alt": "한국민속촌",
+            "credit": "한국관광공사 · 한국민속촌",
+            "source": "https://www.ktriptips.com/kor/tourspot/125578",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "한국관광공사 관광정보에 등록된 사진입니다."
           },
           "walk_note": "민속촌 관람 약 3시간 후 도보·차량 약 5~10분 · 계획용 추정"
         },
@@ -589,12 +591,15 @@
             "closed_weekdays": []
           },
           "photo": {
-            "url": "images/nearby/venue-M80i6TIfVneO.webp",
-            "alt": "양평해장국 기흥IC점 매장 게시 사진",
-            "caption": "양평해장국 기흥IC점 · 매장 사진",
-            "source": "https://www.diningcode.com/profile.php?rid=M80i6TIfVneO",
-            "credit": "다이닝코드 · JORNAH",
-            "note": "해당 매장 페이지에 게시된 방문 사진입니다. 촬영 시점에 따라 메뉴·공간이 현재와 다를 수 있어요."
+            "url": "images/trips/2892953_image2_1.jpg",
+            "caption": "메뉴 참고 · 양평해장국 금산 매생이국",
+            "alt": "메뉴 참고 · 양평해장국 금산 매생이국",
+            "credit": "한국관광공사 · 양평해장국 금산 매생이국",
+            "source": "https://www.ktriptips.com/kor/food/2892955",
+            "license": "공공누리 제3유형",
+            "license_url": "https://www.kogl.or.kr/info/licenseType3.do",
+            "note": "같은 종류의 음식을 담은 다른 식당의 사진입니다. 실제 상차림은 달라요.",
+            "kind": "menu"
           },
           "walk_note": "차량 약 40~60분 · 고기리, 주말 대기 별도 · 계획용 추정"
         },
