@@ -20,3 +20,7 @@
 .cold:target:has(input[value="3"]:checked) article:not([data-kind="3"]),
 .cold:target:has(input[value="4"]:checked) article:not([data-kind="4"]),
 .cold:target:has(input[value="5"]:checked) article:not([data-kind="5"]){display:none}
+.cold aside{position:static;width:auto;height:auto;padding:14px 16px;border-radius:12px;background:#fff9ed;color:#644827;font-size:14px;margin-bottom:14px}
+.cold article footer{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;background:none;padding:12px 0 0;margin:12px 0 0;border-top:1px solid #ddd}
+.cold article p{display:grid;grid-template-columns:48px 1fr;gap:5px;line-height:1.55}
+.cold article small{color:#346256;font-weight:bold}
