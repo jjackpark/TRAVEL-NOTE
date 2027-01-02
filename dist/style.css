@@ -26,3 +26,4 @@
 .dawn nav{display:flex;flex-wrap:wrap;gap:8px;margin:18px 0}
 .dawn nav a{background:#285448;color:white;padding:10px 14px;border-radius:10px;font-size:14px}
 .dawn small a{text-decoration:underline}
+.near-link{display:block;padding:15px 18px;background:#285448;color:white;border-radius:12px;margin:0 0 22px;font-weight:700}@media(max-width:560px){header nav{gap:10px;font-size:12px}header nav a:first-child{display:none}}
