@@ -24,3 +24,4 @@
 .cold article footer{display:flex;flex-wrap:wrap;gap:8px;justify-content:space-between;background:none;padding:12px 0 0;margin:12px 0 0;border-top:1px solid #ddd}
 .cold article p{display:grid;grid-template-columns:48px 1fr;gap:5px;line-height:1.55}
 .cold article small{color:#346256;font-weight:bold}
+.cold .winter-note{font-size:14px;padding:12px;border-radius:10px;background:#f3f5f8;color:#405264}.cold article p{grid-template-columns:36px 1fr}
